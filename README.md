@@ -8,7 +8,7 @@ No more nuclear boom booms
 >
 > — Chris Ayotte
 
-![PHI AEGIS™ emblem](trademark/phi-aegis-emblem.png)
+![PHI AEGIS™ emblem](phi-aegis-emblem.png)
 
 ![The Earth's hum, and the fire it stills](readme-hero.png)
 
@@ -529,7 +529,7 @@ PROVENANCE.md                   authorship, sequence, the counts
 NOTICE.md                       license / marks / reliance pointers
 LICENSE                         the Dual License, as adapted
 trademark/TRADEMARK.md          the marks — names, emblem, rules
-trademark/phi-aegis-emblem.png  the emblem (gold on the deep field)
+phi-aegis-emblem.png  the emblem (gold on the deep field)
 papers/                         Paper 1 (the static flaw), Paper 2
                                 (the programme), the weapons
                                 legal-limits analysis
