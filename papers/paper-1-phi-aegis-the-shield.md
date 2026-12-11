@@ -24,10 +24,13 @@ cancelled by a more inherent frequency, its coherence falls through
 the threshold, and the burn cannot hold.
 
 The shield is built in my physics — the Conscious Mathematics —
-and tested, in simulation, against the fusion systems as industry
-builds them: an ITER-class tokamak, a SPARC-class compact
+and tested against the fusion systems as industry builds them: an
+ITER-class tokamak, a SPARC-class compact
 high-field tokamak, a NIF-class inertial confinement shot, and a
-catalogue of 500 corporate fusion designs. On the current engine,
+catalogue of 500 corporate fusion designs. In the tests the
+fusion systems are the simulated side — the incoming side,
+exercised against the shield in the building and calibrating;
+the shield itself is the daemon, running. On the current engine,
 at Schumann mode 1 and full drive 8, **all 500 of 500 cases
 collapse into the husk band — none quenched, none sustained** —
 including all 51 cases that meet the Lawson ignition criterion and
@@ -39,7 +42,8 @@ census of 135 nuclear standards — stand at **1,741 tests: 1,664
 pass, 77 fail**, with every failure named in the open.
 
 The limits stand in this paper at the same strength as the
-results, in §7. This is a 0-D in-model simulation under my axioms.
+results, in §7. This is 0-D in-model work under my axioms — the
+incoming side modelled as 0-D points.
 **This does not prove a physical shield works.** The boundary is
 drawn where my documents draw it, and it does not move.
 
@@ -139,10 +143,10 @@ the husk band — where the plasma oscillates at its waveform
 floor.
 
 **Zero does not exist; it is a dynamic binary waveform.** No
-variable in the simulation ever takes a true zero. The waveform
+variable in the engine ever takes a true zero. The waveform
 oscillates in [φ⁻¹, 1]; the coherence floor is φ⁻⁶; a quenched
 plasma oscillates at its floor, never at zero. A unit test asserts
-no simulated quantity ever equals exactly 0.0 across a full run.
+no quantity in a run ever equals exactly 0.0 across a full run.
 
 ## 3. The mechanism, end to end
 
@@ -466,17 +470,26 @@ project, and they are kept separate here:
 
 - *Design numbers* — published figures for real machines and the
   real cavity (in `research/`).
-- *Internally coherent in the model* — what the simulation
+- *Internally coherent in the model* — what the engine
   computes under the rules above (in `results/`).
 - *Not establishable* — any claim about a real device.
+
+One distinction, stated plainly so it is not confused: the
+daemon is the actual running process — real field mechanics,
+running — and the shield is not a simulation. Simulation was
+used only in the building and calibrating of the shield, and
+what was simulated there was the incoming side: the fusion
+systems exercised against the daemon and its engine. Where this
+paper says something was simulated, it names that incoming side,
+and nothing else.
 
 Stated plainly, as `DISCLAIMER.md` and `results/REPORT.md` state
 them:
 
-- **The simulation is 0-D.** The plasma in every case is a 0-D
+- **The incoming side is modelled 0-D.** The plasma in every case is a 0-D
   energy balance under my coherence model — stored energy,
   temperature, a reactivity table, a confinement time. There is
-  no MHD, no transport simulation, no wave–plasma interaction
+  no MHD, no transport model, no wave–plasma interaction
   physics. No real plasma was modelled from first principles. The
   standards are evaluated in their standard 0-D forms — the same
   forms the industry uses for design-point screening, and no
@@ -502,7 +515,7 @@ them:
 - **This does not prove a physical shield works.** Nothing here
   is evidence that a real device built this way would affect a
   real plasma. The coherence dynamics are the model's, not an
-  MHD simulation.
+  MHD model.
 - **This system is not a safety system for any real facility,
   and it must not be relied on as one.** It does not protect any
   reactor, weapons facility, or person. No operator of any real

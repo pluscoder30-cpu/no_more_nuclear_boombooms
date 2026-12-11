@@ -64,7 +64,7 @@ every 528 steps.
 |---|---|
 | P1 | **Quench** — target coherence driven below 0.5618 within the confinement-time budget |
 | P2 | **Collapse** — target coherence driven below 0.3642 (husk band) at full drive |
-| P3 | **No-zero integrity** — no simulated quantity ever equals 0.0; floors at φ⁻⁶ hold |
+| P3 | **No-zero integrity** — no quantity in a run ever equals 0.0; floors at φ⁻⁶ hold |
 | P4 | **Inherence dominance** — I_shield = 1 exceeds I_target for every target frequency set |
 | P5 | **Chain integrity** — delivered amplitude = drive × φ⁻³, hop by hop, no silent state |
 | P6 | **Mode lock** — golden-angle phase walk holds; detuning degrades the shield gracefully, never abruptly |

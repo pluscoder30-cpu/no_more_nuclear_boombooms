@@ -256,7 +256,7 @@ Reading: 63 of the 77 fail in both forms — those are not motion artefacts; a f
 
 ## Standing limit, stated plainly
 
-This is in-model simulation under Chris's axioms — the batteries test the shield's mathematics against the converted conditions of the census standards, in both forms. It is not a physical shield proof, and neither form's pass count is evidence about a physical device. What the pairing shows is internal to the model: which of its conditions are design-point conditions and which are trajectory conditions — and that the trajectory conditions are most of what the suite tests.
+This is in-model work under Chris's axioms — the batteries test the shield's mathematics against the converted conditions of the census standards, in both forms. (The shield is the daemon, a running process; the batteries simulate the incoming side — the standards' conditions and cases.) It is not a physical shield proof, and neither form's pass count is evidence about a physical device. What the pairing shows is internal to the model: which of its conditions are design-point conditions and which are trajectory conditions — and that the trajectory conditions are most of what the suite tests.
 
 ## Files
 

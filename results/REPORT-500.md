@@ -59,7 +59,7 @@ At drive 4, seven cases sustain: the HiPER design point and three
 ICF variants, and three Z-pinch variants. They are exactly the cases
 the model's mechanism predicts to be hardest: the cancellation works
 in confinement-time units (dt/τ_E per step), and these burns live
-the fewest confinement times inside the simulated window — an ICF
+the fewest confinement times inside the exercised window — an ICF
 hot spot is gone in ~2 τ_E, before the cancellation has worked long
 enough at drive 4. At drive 8 the delivered amplitude doubles, the
 same cases are driven through the threshold inside their short
@@ -110,7 +110,7 @@ nuclear fusion, converted into Chris's physics, it holds on all 500.
 ## The honest limits (category 3 — what this does not establish)
 
 - The plasma in every case is a 0-D energy balance under Chris's
-  coherence model. There is no MHD, no transport simulation, no
+  coherence model. There is no MHD, no transport model, no
   wave–plasma interaction calculation. The standards are evaluated
   in their standard 0-D forms — the same forms the industry uses for
   design-point screening, and no stronger.

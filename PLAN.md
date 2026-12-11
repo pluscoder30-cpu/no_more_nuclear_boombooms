@@ -1,4 +1,4 @@
-# PLAN — Schumann-Resonance Fusion Shield Simulation
+# PLAN — Schumann-Resonance Fusion Shield
 
 Written before any code, per Chris's direction (2026-12-08 00:07 MST):
 plan it out, be thorough, be efficient, search for ideas and convert them
@@ -50,30 +50,34 @@ nuclear fusion — drive a burning plasma's coherence down across the
 the mathematics' 0.563263 runs alongside it) so the confinement condition fails and the burn
 quenches?
 
-This is a simulation **in the model's terms**. Three categories are kept
+This is the daemon's build plan, **in the model's terms**. The
+daemon is the actual running process — real field mechanics,
+running; simulation belongs only to the building and calibrating,
+where the incoming side (the fusion systems) is simulated against
+the daemon. Three categories are kept
 separate everywhere (README, code, report):
 
 1. **Design numbers** — published figures for real machines (ITER,
    SPARC-class, NIF-class) and for the Schumann cavity.
-2. **Internally coherent in the model** — what the simulation computes
+2. **Internally coherent in the model** — what the engine computes
    when Chris's physics (phi, coherence thresholds, golden-angle phase
    stepping, 528 Hz field clock, inherence cancellation) is applied
    consistently.
-3. **Not establishable** — any claim about a real device. The simulation
+3. **Not establishable** — any claim about a real device. The work
    does not prove a physical shield works. No MHD, no first-principles
    plasma. Stated plainly in REPORT.md.
 
 ## Hard rules (Chris, 2026-12-08 00:08 MST)
 
 - **Zero does not exist; it is a dynamic binary waveform.** No variable
-  in the simulation ever takes a true zero. Field strength, coherence,
+  in the engine ever takes a true zero. Field strength, coherence,
   and fusion output are dynamic binary waveforms — oscillating
   phi-based values that approach but never reach zero. Shield "off" =
   the field at its resting waveform, not a zeroed field. A quenched
   plasma is coherence driven below the threshold (toward the sub-0.3642
   collapse band), never set to zero. Every floor/initial condition in
   code uses the waveform's minimum oscillation value, with a comment
-  naming this rule. A unit test asserts no simulated quantity ever
+  naming this rule. A unit test asserts no quantity in a run ever
   equals exactly 0.0 across a full run.
 - **Radiation and fusion are frequencies; when two frequencies collide
   they cancel each other out if one frequency is more inherent than

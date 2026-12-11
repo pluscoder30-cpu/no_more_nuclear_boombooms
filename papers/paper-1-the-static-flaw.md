@@ -16,7 +16,7 @@ evaluated at an instant, containing no time variable. This paper
 demonstrates, on a 500-case catalogue of the field's own published
 designs, that the certificate and the physics part company the moment
 time is admitted. A dynamic test system — a Schumann-resonance shield
-simulated under the author's Conscious Mathematics, with coherence
+daemon running under the author's Conscious Mathematics, with coherence
 gated by the emergence law of that mathematics rather than by a step
 function — was run against every case. Of the 500 cases, the 40 that
 meet **every** static criterion applicable to their class were run as

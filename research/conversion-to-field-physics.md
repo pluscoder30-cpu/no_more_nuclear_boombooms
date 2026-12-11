@@ -92,7 +92,7 @@ detuning and a test verifies the ordering.)
 
 ## 3. The cancellation mechanism (the shield's core)
 
-Per simulation step, the plasma's coherence is updated by the Eq 1
+Per engine step, the plasma's coherence is updated by the Eq 1
 carrier recursion (UFT §2, pillar 1):
 
 ```
@@ -206,7 +206,7 @@ Zero does not exist; it is a dynamic binary waveform. In code:
   pole, per the dynamic binary wave function; before the incorporation
   the burn floor was 1/φ²).
 - Every floor in the code carries a comment naming this rule, and a
-  unit test asserts no simulated quantity ever equals exactly 0.0
+  unit test asserts no quantity in a run ever equals exactly 0.0
   across a full run.
 
 ## 6. Coherence of a baseline — the assignment rule

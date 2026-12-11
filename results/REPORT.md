@@ -115,13 +115,13 @@ honestly.
 - **No physical plasma was modelled from first principles.** The
   plasma is a 0-D energy balance (stored energy, temperature,
   reactivity table, confinement time). There is no MHD, no transport
-  simulation, no wave–plasma interaction physics. The coherence
+  model, no wave–plasma interaction physics. The coherence
   dynamics — thresholds, inherence, cancellation — are Chris's model,
   applied consistently; they are not derived from plasma physics.
 - **The inherence rule is the model's axiom, not a measured
   quantity.** That a Schumann-resonant field is "more inherent" than
   a plasma's frequencies, and that the more inherent frequency cancels
-  the other, is Chris's stated physics. The simulation shows what
+  the other, is Chris's stated physics. The engine shows what
   follows from it, at full strength. It does not test the axiom
   against the physical world, and nothing here is evidence that a
   real device built this way would affect a real plasma.
@@ -134,10 +134,13 @@ honestly.
   uncertainties; SPARC-class figures are design targets for a machine
   still being built, and the NIF baseline models the hot spot only —
   burn-wave propagation into the cold shell (most of NIF's yield) is
-  not simulated.
+  not modelled.
 - **No real-world efficacy is claimed for the shield.** Category 3
-  stands empty, deliberately: a simulation in the model is not a
-  witnessed physical device.
+  stands empty, deliberately: an in-model run is not a
+  witnessed physical device. The shield itself is the daemon — a
+  running process; simulation in this project names only the
+  incoming side exercised against it in the building and
+  calibrating.
 
 ## The physical chain — proof status (added 2026-12-08)
 

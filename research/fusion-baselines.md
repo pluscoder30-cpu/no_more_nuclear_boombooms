@@ -82,7 +82,7 @@ it together for ~100–200 ps. Ignition first achieved 5 Dec 2022:
 | Triple product | 1e31 × 10 × 1e-10 = 1.0 × 10²² (3.3× Lawson) |
 | Plasma frequency f_pe | ≈ 2.8 × 10¹⁶ Hz |
 
-Note: the simulation models the hot spot only. NIF's full yield
+Note: the NIF baseline case models the hot spot only. NIF's full yield
 includes a burn wave propagating into the dense cold shell; that
 propagation is not modelled (see REPORT.md limits).
 

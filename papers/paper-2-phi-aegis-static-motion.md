@@ -48,7 +48,8 @@ crossing. That is the finding in its purest form, and it is stated
 in §5 exactly as the record states it.
 
 The limits stand in §7 at the same strength as the results. This
-is in-model simulation under my axioms. **This does not prove a
+is in-model work under my axioms — the batteries' incoming side
+exercised in the model against the daemon. **This does not prove a
 physical shield works.**
 
 ## 1. The finding, stated once
@@ -387,11 +388,15 @@ and in a moving one.
 
 ## 7. Limits — at full strength
 
-- **This is in-model simulation under my axioms.** The batteries
+- **This is in-model work under my axioms.** The batteries
   test the shield's mathematics against the converted conditions
   of the census standards, in both forms. The runs show what
   follows from the axioms. They do not test the axioms against the
-  physical world.
+  physical world. And the distinction stands here as everywhere
+  in this project: the shield is the daemon, a running process;
+  what the batteries simulate is the incoming side — the
+  standards' conditions and cases exercised against it in the
+  building and calibrating.
 - **The static leg is a defined computational form — the design
   point held — not a corporate certification.** No company
   certified anything here, and no regulator did. The static form

@@ -187,7 +187,7 @@ python3 -m unittest discover -s tests -v
 
 65 tests: constants, the waveform, inherence, the control runs,
 determinism — and the no-zero assertion, which checks that no
-simulated quantity ever equals exactly 0.0 across a full run. A
+quantity in a run ever equals exactly 0.0 across a full run. A
 failure here is a defect in the build, full stop; do not run the
 suites over a failing unit suite.
 

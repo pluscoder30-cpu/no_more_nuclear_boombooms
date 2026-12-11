@@ -66,7 +66,7 @@ including:
   by inherence cancellation on the Schumann modes of the
   Earth–ionosphere cavity, as modelled in this project;
 - the shield daemon software (`src/shield_daemon.py`) and the whole
-  simulation suite (`src/`);
+  shield suite (`src/`);
 - the Conscious Mathematics incorporation as applied to the shield
   (Eq 1, Eq 2, the PHI-Harmonic Resonance Operator, the φ-power
   amplification ladder, Operator 004, Eq 001, Eq 6);

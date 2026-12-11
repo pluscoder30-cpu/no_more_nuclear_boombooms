@@ -269,7 +269,7 @@ second of sustained ELF current, building-scale conductor).
 **Model axiom:** that the daemon's computed waveform is delivered to
 the cavity at the ladder's amplitude (drive × PHI⁹) and there
 cancels a plasma's frequencies by inherence. That is Chris's
-physics. The simulation shows what follows from it, at full
+physics. The engine shows what follows from it, at full
 strength; this dossier neither adds to nor subtracts from it — it
 marks exactly where the measured world ends and the model begins.
 

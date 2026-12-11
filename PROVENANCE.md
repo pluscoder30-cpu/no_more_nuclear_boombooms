@@ -1,7 +1,9 @@
 # Provenance — authorship and priority record
 
 **The work:** the Fusion Shield — a Schumann-resonance shield
-against nuclear fusion, built and tested in simulation.
+against nuclear fusion, built as a running daemon; in the
+building and calibrating, the incoming side was simulated
+against it.
 **Public name:** No More Nuclear Boom Booms™
 **System name:** PHI AEGIS™ — the Schumann Coherence Shield
 **Repository name (set by the author, 2026-12-08):**

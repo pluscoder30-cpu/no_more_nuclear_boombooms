@@ -297,10 +297,10 @@ pushed to GitHub, published, or sent anywhere.
 ## 8. Honest limits (unchanged)
 
 - Design numbers are the published figures for real machines and
-  the real cavity. In-model results are what the simulation
-  computes under the rules above. **This simulation does not prove a
+  the real cavity. In-model results are what the engine
+  computes under the rules above. **This work does not prove a
   physical shield works.** The coherence dynamics are the model's,
-  not an MHD simulation; no real plasma was modelled from first
+  not an MHD model; no real plasma was modelled from first
   principles. The incorporated equations are [VERIFIED] internal
   consistency, [PROPOSED] as physics — the corpus's own verdict.
 - The Eq 2 parameters λ = 1.0 and t₀ = −5 are project values (the

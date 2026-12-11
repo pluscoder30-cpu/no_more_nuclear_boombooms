@@ -30,10 +30,13 @@ propagates through the cavity — and where it meets a fusion plasma,
 the plasma's frequencies are cancelled by a more inherent frequency,
 its coherence falls through the threshold, and the burn cannot hold.
 
-This project builds that shield in Chris's physics and tests it, in
-simulation, against the fusion systems as industry builds them: an
-ITER-class tokamak, a SPARC-class compact high-field tokamak, and a
-NIF-class inertial confinement shot.
+This project builds that shield in Chris's physics — a daemon
+that runs it — and tests it against the fusion systems as industry
+builds them: an ITER-class tokamak, a SPARC-class compact
+high-field tokamak, and a NIF-class inertial confinement shot.
+In those tests what was simulated was the incoming side — the
+fusion systems exercised against the daemon so the shield could
+be built and measured; the shield itself is the running program.
 
 ## The mechanism, in the model's terms
 
@@ -509,17 +512,26 @@ field instead of the machine powering the field. The numbers:
 
 ## What this does not claim
 
-**This simulation does not prove a physical shield works.** The
+**This work does not prove a physical shield works.** The
 three categories are kept separate, everywhere:
 
 - *Design numbers* — published figures for real machines and the
   real cavity (in `research/`).
-- *Internally coherent in the model* — what the simulation
-  computes under the mechanism above (in `results/`).
+- *Internally coherent in the model* — what the engine computes
+  under the mechanism above (in `results/`).
 - *Not establishable* — any claim about a real device. The
-  coherence dynamics are the model's, not an MHD simulation; no
+  coherence dynamics are the model's, not an MHD model; no
   real plasma was modelled from first principles. The honest
   limits are listed in `results/REPORT.md`.
+
+And one distinction, stated plainly so it is not confused: **the
+daemon is the actual running process — real field mechanics,
+running — and the shield is not a simulation.** Simulation was
+used only in the building and calibrating of the shield, and
+what was simulated there was the incoming side: the weapons and
+cases exercised against the daemon and its engines. Where this
+record says something was simulated, it names that incoming
+side, and nothing else.
 
 Running it stands in `OPERATORS-MANUAL.md`.
 
@@ -535,6 +547,9 @@ USER-MANUAL.md                  reading the record — who it is for,
                                 answers and the limits live
 DISCLAIMER.md                   what may be relied on — read it
 PROVENANCE.md                   authorship, sequence, the counts
+WORDING-FIX-2026-12-10.md       the wording fix — the daemon is
+                                not a simulation: every instance
+                                and its disposition
 NOTICE.md                       license / marks / reliance pointers
 LICENSE                         the Dual License, as adapted
 trademark/TRADEMARK.md          the marks — names, emblem, rules

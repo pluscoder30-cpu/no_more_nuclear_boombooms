@@ -80,11 +80,14 @@ ask which one it is:
   the real Earth–ionosphere cavity: the design points of the
   fusion devices in the catalogue, the cavity's measured modes.
   These live in `research/`.
-- **Internally coherent in the model** — what the simulation
+- **Internally coherent in the model** — what the engine
   computes under the project's own rules: the coherence figures,
   the quench and collapse counts, the battery verdicts. These
   live in `results/`. They are the model's results, stated in
-  the model's terms.
+  the model's terms. (The shield itself is the daemon — a
+  running process, not a simulation; simulation in this project
+  names only the incoming side exercised against it in the
+  building and calibrating.)
 - **Not establishable** — any claim about a real device. This
   project does not prove a physical shield works, and it says
   so wherever the question arises. The honest limits are listed

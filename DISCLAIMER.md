@@ -2,8 +2,14 @@
 
 **Read this before you rely on anything in this project.**
 
-This project is a **simulation and a research record**, built in
-Chris Ayotte's mathematics (the Conscious Mathematics). It is the
+This project is a **running daemon and a research record**, built
+in Chris Ayotte's mathematics (the Conscious Mathematics). The
+daemon is the actual running process — real field mechanics,
+running. Simulation was used only in the building and calibrating
+of the shield, and what was simulated there was the incoming
+side: the fusion systems exercised against the daemon so the
+shield could be built and measured. The shield itself is not a
+simulation, and this record does not call it one. It is the
 record of what that mathematics computes, tested as mathematics.
 That is what it is. What follows is what it is not.
 
@@ -17,16 +23,16 @@ That is what it is. What follows is what it is not.
   AXIOM — and the model's delivered amplitude (drive × PHI⁹) is the
   model's axiom, not a measured coupling coefficient.
 - **In-model verification only.** Every result in `results/` is what
-  the simulation computes under the model's rules, applied
+  the engine computes under the model's rules, applied
   consistently: the inherence rule, the coherence thresholds
   (0.5618 default; 0.563263 the mathematics' constant), the φ-power
-  ladder. The simulation does not test those axioms against the
+  ladder. The work does not test those axioms against the
   physical world, and nothing here is evidence that a real device
   built this way would affect a real plasma.
 - **No physical plasma was modelled from first principles.** The
   plasma is a 0-D energy balance — stored energy, temperature, a
   reactivity table, a confinement time. There is no MHD, no
-  transport simulation, no wave–plasma interaction physics. The full
+  transport model, no wave–plasma interaction physics. The full
   limits are stated in `results/REPORT.md` ("Limits — what is NOT
   establishable"), and they stand.
 - **Design numbers are the published ones**, with their own

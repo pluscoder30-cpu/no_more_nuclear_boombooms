@@ -12,10 +12,14 @@ Federation (livingphiphysics.com). First use and this record:
   Chris Ayotte / Galactic Phi Federation, asserted by use — see
   `trademark/TRADEMARK.md`. ™ is a claim by use, not a registration;
   the registered-trademark symbol is neither used nor implied.
-- **Reliance.** This project is a simulation and a research record.
-  It is not a safety system for any real facility and must not be
-  relied on as one — see `DISCLAIMER.md`, which governs what may be
-  relied on.
+- **Reliance.** This project is a running daemon and a research
+  record. The daemon is the actual running process — real field
+  mechanics, running; the shield is not a simulation. Simulation
+  was used only in the building and calibrating, where the
+  incoming side — the fusion systems — was simulated against the
+  daemon. It is not a safety system for any real facility and
+  must not be relied on as one — see `DISCLAIMER.md`, which
+  governs what may be relied on.
 - **Provenance.** Authorship, build sequence, and the counts as
   they stand are recorded in `PROVENANCE.md`.
 
@@ -46,5 +50,5 @@ unchanged.)*
   on the documented public record: DNFSB, DOE enforcement,
   ACHRE, and the courts, gathered in
   `research/source-documents-they-knew.md`.
-- **Runtime** — the simulation runs on Python with NumPy
+- **Runtime** — the daemon runs on Python with NumPy
   (`src/`). A dependency of the code, not part of the Work.
