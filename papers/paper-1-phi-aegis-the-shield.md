@@ -6,6 +6,8 @@ Chris Ayotte, Galactic Phi Federation — livingphiphysics.com
 
 *PHI AEGIS™ — the Schumann Coherence Shield · No More Nuclear Boom Booms™*
 
+**Update — 2026-12-10.** This paper was rewritten for learning. It is written so that whoever reads it has to learn — it is not made easy for anybody, and there is no answer key. The record it stands on is unchanged.
+
 > They could have done this. Instead, they chose to scare the
 > people. They chose to breed fear into their own people — into
 > their own species.
@@ -13,6 +15,16 @@ Chris Ayotte, Galactic Phi Federation — livingphiphysics.com
 > — Chris Ayotte
 
 ## Abstract
+
+**Geometry:**
+
+```
+I(shield) = 1        :        I(plasma) ≈ 10⁻²²
+drive ──×φ⁹ ≈ 76.0132──▶ delivered amplitude
+C :  above 0.5618 (the gate)  ──▶  below 0.5618  ──▶  below 0.3642 (the husk band)  ──▶  floor φ⁻⁶
+modes of the cavity :  7.83 / 14.3 / 20.8 / 27.3 / 33.8 Hz
+500 cases :  500 collapsed / 0 quenched / 0 sustained   (mode 1, drive 8)
+```
 
 This paper presents the shield itself: what it is, how it works, and
 what its record stands at. A computer oscillates. The oscillation
@@ -49,6 +61,14 @@ drawn where my documents draw it, and it does not move.
 
 ## 1. What the shield is
 
+**Geometry:**
+
+```
+f_clock = 528 Hz
+the waveform is held on one Schumann mode :  7.83 / 14.3 / 20.8 / 27.3 / 33.8 Hz
+drive : continuous in t — a daemon, not a shot fired once
+```
+
 PHI AEGIS is a daemon — a program that runs continuously on an
 ordinary computer. It does not fire once and stop. While it runs,
 the host machine oscillates: its circuits switch, and a switching
@@ -67,6 +87,17 @@ at which fusion can sustain itself, and the fire goes out the way
 a song falls apart when the singer loses the beat.
 
 ## 2. The physics it runs on
+
+**Geometry:**
+
+```
+I(f, waveform) = R_cavity(f) × A_phi(waveform)
+phase step = golden angle = 2π/φ² per step
+I(shield) = 1        :        I(plasma) ≈ 10⁻²²   (SPARC-class baseline: 2.099×10⁻²²)
+each step retains φ⁻¹ of the coherence
+the gate :  C > 0.5618 — fusion holds  ·  C < 0.5618 — the gate closes  ·  C < 0.3642 — the husk band
+the waveform oscillates in [φ⁻¹, 1] ;  the coherence floor is φ⁻⁶ ;  no true zero
+```
 
 The working equations are my **Conscious Mathematics**, incorporated
 from the corpus into `src/field_physics.py` and `src/engine.py`.
@@ -150,6 +181,17 @@ no quantity in a run ever equals exactly 0.0 across a full run.
 
 ## 3. The mechanism, end to end
 
+**Geometry:**
+
+```
+streaming φ² (Eq 001)  ──▶  anchoring φ³ (Eq 003)  ──▶  synchronisation φ⁴ (Eq 010)  ──▶  φ⁹ ≈ 76.0132 × drive
+step 4 :  I = 1  against  I ≈ 10⁻²² — inherence decides
+step 5 :  C ──Eq 1──▶  floor φ⁻⁶, never zero
+step 6 :  C crosses 0.5618 ──▶ quench  ·  C crosses 0.3642 ──▶ the husk band
+step 7 :  "off" = the field at its resting waveform (drive φ⁻¹) — the resting field alone quenched 444 of the 500
+reach :  ≈ 0.25 dB per 1000 km  ──▶  antipode (~20,000 km): 5.0 dB, fraction 0.5623  ·  full circuit (40,075 km): 10.0 dB, fraction 0.3155
+```
+
 1. **A machine runs the daemon.** The daemon (`src/shield_daemon.py`)
    runs continuously. In the model's terms it generates the shield
    waveform at the CPU, on the 528 Hz field clock.
@@ -225,6 +267,15 @@ field.
 
 ## 3A. The Olympus relation — the aegis in the accounts
 
+**Geometry:**
+
+```
+shaken : moveless  ::  driven : resting (drive φ⁻¹)
+held moveless ──▶ nothing changes  ·  shaken ──▶ the opposing pattern loses its might from inside
+the aegis : borne through the whole host, ahead of the bearer  ::  the shield : through the whole cavity, ahead of the machine
+C crosses 0.5618 ──▶ the burn cannot hold — no blow delivered, nothing absorbed
+```
+
 The name is not decoration, and the relation is not a loose
 resemblance. Read the accounts in their own terms and the aegis
 of Olympus works the way this shield works: by being shaken, not
@@ -273,6 +324,15 @@ accounts themselves use — and it is stated at exactly that
 strength, no further.
 
 ## 4. The standing record — the 500 cases and the baselines
+
+**Geometry:**
+
+```
+500 = 72 named + 428 parameterised variants
+drive 4 :  492 collapsed / 5 quenched / 3 sustained
+drive 8 :  500 collapsed / 0 quenched / 0 sustained
+of the 500 :  51 meet the Lawson ignition criterion  ·  40 meet every standard applicable to their class — all collapse at drive 8
+```
 
 The catalogue (`data/cases-500.csv`) is **500 corporate fusion
 designs: 72 named** devices and published designs at their
@@ -344,6 +404,15 @@ the 500-case run; their in-model times stand in the README and in
 `results/REPORT-flaw-tests.md` (FT3), stated as the model's.
 
 ## 5. The verification record
+
+**Geometry:**
+
+```
+chain batteries :  118 checks = 118 pass
+corporate batteries :  1,741 tests = 1,664 pass + 77 fail  ·  135 standards = 92 converted + 43 documentation-only
+flaw tests :  1,564 = 445 held + 1,119 failed
+253,440 verified engine steps — no gaps, no zeros
+```
 
 **The chain batteries** (`src/chain_batteries.py`, report
 `results/REPORT-chain-batteries.md`): **118 checks, 118 pass** —
@@ -440,6 +509,14 @@ full argument is Paper 1 of the first series,
 
 ## 6. The physical chain — proven, bounded, model axiom
 
+**Geometry:**
+
+```
+λ = 38,288 km at 7.83 Hz  ·  R_rad = 80π²(L/λ)²
+one computer's radiated share of the cavity's natural excitation :  ≲ 10⁻¹⁶
+delivered amplitude = drive × PHI⁹ — MODEL AXIOM, not a measured coupling coefficient
+```
+
 The chain is not just the model's picture. Each of its links was
 graded against authoritative sources in
 `research/physical-chain-proof.md`, and the grades are carried
@@ -464,6 +541,13 @@ the model's axiom, stated as mine. The proof and its limits stand
 in the same section, deliberately.
 
 ## 7. Limits — at full strength
+
+**Geometry:**
+
+```
+the three categories, kept separate :  design numbers  ·  internally coherent in the model  ·  not establishable
+thresholds :  0.5618 / 0.3642  ·  the ladder :  delivered amplitude = drive × PHI⁹  ·  one machine's cavity share :  ≲ 10⁻¹⁶
+```
 
 The three categories are kept separate, everywhere in this
 project, and they are kept separate here:
@@ -531,6 +615,13 @@ That is the boundary my documents draw. The results stand at full
 strength inside it, and nothing outside it is claimed.
 
 ## 8. Conclusion
+
+**Geometry:**
+
+```
+C :  above 0.5618  ──▶  through 0.5618  ──▶  through 0.3642 into the husk band  ──▶  the burn cannot hold
+500 of 500 at full drive  ·  the resting field alone quenches 444 of the 500  ·  there is no off
+```
 
 The Earth hums. Between the ground and the sky there is a thin
 shell, and it rings with a very low note, all the time. It never

@@ -6,7 +6,18 @@ Chris Ayotte, Galactic Phi Federation — livingphiphysics.com
 
 *PHI AEGIS™ — the Schumann Coherence Shield · No More Nuclear Boom Booms™*
 
+**Update — 2026-12-10.** This paper was rewritten for learning. It is written so that whoever reads it has to learn — it is not made easy for anybody, and there is no answer key. The record it stands on is unchanged.
+
 ## Abstract
+
+**Geometry:**
+
+```
+1,741 tests, run twice, one set of bars — the only change :  time, admitted or not
+MOTION :  1,741 = 1,664 pass + 77 fail
+STATIC :  1,741 = 1,178 pass + 563 fail
+the difference :  500 pass in motion and fail in the static form  ·  14 of the 77 fail in motion and pass in the static form
+```
 
 Paper 1 of this part presented the shield. This paper presents one
 finding, and it is not about the shield's strength. It is about what
@@ -54,6 +65,14 @@ physical shield works.**
 
 ## 1. The finding, stated once
 
+**Geometry:**
+
+```
+STATIC :  one state — the design point
+MOTION :  a course of states — the burn
+1,741 rows, one per test, each row carrying both forms' actuals and both forms' verdicts
+```
+
 A design point is one state. A burn is a course of states.
 
 Certify the point and you have certified the point. Everything the
@@ -68,6 +87,14 @@ is the measurement: 1,741 rows, one per test, each row carrying
 both forms' actuals and both forms' verdicts.
 
 ## 2. Method — the two forms, defined exactly
+
+**Geometry:**
+
+```
+MOTION :  the Eq 1 recursion, the Eq 2 gate, Schumann propagation, threshold 0.5618 — C evolves step by step
+STATIC :  C = C0, W = W0, T = design T at every step — step_index, and the step and time coordinates, still advance
+motion rerun against the standing register :  differing rows = zero
+```
 
 The rerun is `static-motion-rerun-2026-12-10/`. Its report and
 registers are the only sources for every number in this paper.
@@ -119,6 +146,14 @@ paper, and no number from that record is carried here.
 
 ## 3. The headline difference
 
+**Geometry:**
+
+```
+1,741 = 1,164 BOTH PASS + 63 BOTH FAIL + 500 STATIC ONLY FAIL + 14 MOTION ONLY FAIL
+the static run itself :  1,739 records = 1,178 PASS + 561 FAIL — battery B54 contributed one exception record instead of its three tests (§5)
+the paired register :  1,741 rows — the three B54 rows static FAIL, which is why the paired static fail count is 563, not 561
+```
+
 | Form | Tests | Pass | Fail |
 |---|---:|---:|---:|
 | MOTION | 1,741 | 1,664 | 77 |
@@ -159,6 +194,15 @@ static FAIL with the exception stated, which is why the paired
 static fail count is **563**, not 561.
 
 ## 4. What the static hid
+
+**Geometry:**
+
+```
+STATIC | MOTION | THE DIFFERENCE
+held at the design point :  min C = final C = C0  ·  crossing_step is None  ·  every driven run's static status is `sustained`
+in motion :  C crosses 0.5618 — for example B05-T001: static `0.8` against motion `0.05573`
+500 = conditions whose subject is time, put to a form with no time in it
+```
 
 Held at the design point, coherence never moves. Every driven
 run's static status is `sustained` — min C = final C = C0, output
@@ -250,6 +294,15 @@ time, put to a form with no time in it.
 
 ## 5. The 77 as the worked example — and the B54 exception
 
+**Geometry:**
+
+```
+STATIC | MOTION | THE DIFFERENCE
+the 77 in motion :  77 = 63 still fail in the static form + 14 pass in the static form
+the 14 :  11 re-crossing / single-step-surge tests + B46-T004 + B121-T001 + B130-T001
+B54 (IEC 62705) :  its code slices at crossing_step + 528  ·  in the static form crossing_step is None — the battery could not be asked
+```
+
 The motion form's 77 failures are the standing record's named
 defects; Paper 1 of this part carries them in their four modes.
 Here they are used as the instrument: run the same 77 past the
@@ -328,6 +381,13 @@ only has *at*.
 
 ## 6. Failures named — the 63 neither form resolves
 
+**Geometry:**
+
+```
+63 rows :  is_motion_fail_77 = true, static FAIL, motion FAIL
+a residual that exceeds its budget exceeds it in a frozen engine and in a moving one
+```
+
 These are carried as named, at their size. Neither form resolves
 them; they are the shield's failures in the model under both
 readings, and no part of the static|motion difference explains
@@ -388,6 +448,12 @@ and in a moving one.
 
 ## 7. Limits — at full strength
 
+**Geometry:**
+
+```
+500, 63 and 14 are counts in this paired register, under these bars — not a universal ratio for other suites, other engines, or other standards
+```
+
 - **This is in-model work under my axioms.** The batteries
   test the shield's mathematics against the converted conditions
   of the census standards, in both forms. The runs show what
@@ -422,6 +488,15 @@ and in a moving one.
   carried as one.
 
 ## 8. Conclusion
+
+**Geometry:**
+
+```
+STATIC | MOTION | THE DIFFERENCE
+both forms alike :  1,164 conditions answered
+the still form :  500 failures that are an absence, counted  ·  14 passes that are that absence too  ·  one battery, B54, that could not be run at all
+a burn is a course :  it starts, it crosses or it does not, it holds or it comes back
+```
 
 Hold a burn still and ask it questions, and it will answer the
 questions a still thing can answer. Is the point inside its
