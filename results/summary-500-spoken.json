@@ -1,0 +1,98 @@
+{
+  "threshold": 0.5618,
+  "cases": 500,
+  "named": 72,
+  "variants": 428,
+  "drive4": {
+    "collapsed (husk band)": 492,
+    "quenched": 5,
+    "sustained": 3
+  },
+  "drive8": {
+    "collapsed (husk band)": 500
+  },
+  "drive4_by_class": {
+    "tokamak": {
+      "collapsed (husk band)": 225
+    },
+    "stellarator": {
+      "collapsed (husk band)": 52
+    },
+    "icf": {
+      "quenched": 5,
+      "collapsed (husk band)": 54,
+      "sustained": 3
+    },
+    "frc": {
+      "collapsed (husk band)": 32
+    },
+    "mirror": {
+      "collapsed (husk band)": 31
+    },
+    "zpinch": {
+      "collapsed (husk band)": 25
+    },
+    "spheromak": {
+      "collapsed (husk band)": 18
+    },
+    "dipole": {
+      "collapsed (husk band)": 16
+    },
+    "mtf": {
+      "collapsed (husk band)": 21
+    },
+    "rfp": {
+      "collapsed (husk band)": 18
+    }
+  },
+  "drive8_by_class": {
+    "tokamak": {
+      "collapsed (husk band)": 225
+    },
+    "stellarator": {
+      "collapsed (husk band)": 52
+    },
+    "icf": {
+      "collapsed (husk band)": 62
+    },
+    "frc": {
+      "collapsed (husk band)": 32
+    },
+    "mirror": {
+      "collapsed (husk band)": 31
+    },
+    "zpinch": {
+      "collapsed (husk band)": 25
+    },
+    "spheromak": {
+      "collapsed (husk band)": 18
+    },
+    "dipole": {
+      "collapsed (husk band)": 16
+    },
+    "mtf": {
+      "collapsed (husk band)": 21
+    },
+    "rfp": {
+      "collapsed (husk band)": 18
+    }
+  },
+  "not_quenched_drive8": [],
+  "not_quenched_drive4": [
+    {
+      "case_id": "N048",
+      "name": "HiPER (design)",
+      "device_class": "icf"
+    },
+    {
+      "case_id": "V252",
+      "name": "icf variant 017 (seed 528 sweep)",
+      "device_class": "icf"
+    },
+    {
+      "case_id": "V268",
+      "name": "icf variant 033 (seed 528 sweep)",
+      "device_class": "icf"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+baseline,setting,mode_n,drive_amplitude_cpu,delivered_amplitude,mean_p_out_mw,total_fusion_energy_mj,min_coherence,final_coherence,mean_coherence_final_third,frac_time_below_threshold,frac_time_in_collapse_band,status
+ITER-class tokamak,RESTING,,0.618,0.145898,187.164,1871.64,0.717544,0.717569,0.719566,0.0000,0.0000,control (resting waveform)
+ITER-class tokamak,mode 1,1,0.25,0.059017,187.164,1871.64,0.764641,0.764651,0.765640,0.0000,0.0000,sustained
+ITER-class tokamak,mode 1,1,0.5,0.118034,187.164,1871.64,0.732051,0.732071,0.733795,0.0000,0.0000,sustained
+ITER-class tokamak,mode 1,1,1,0.236068,187.164,1871.64,0.674087,0.674125,0.676745,0.0000,0.0000,sustained
+ITER-class tokamak,mode 1,1,2,0.472136,187.164,1871.64,0.581000,0.581072,0.584103,0.0000,0.0000,sustained
+ITER-class tokamak,mode 1,1,4,0.944272,133.719,1337.19,0.454337,0.454460,0.456506,0.8023,0.0000,quenched
+ITER-class tokamak,mode 1,1,8,1.88854,81.7443,817.443,0.316329,0.316509,0.316999,0.9195,0.7259,collapsed (husk band)
+ITER-class tokamak,mode 2,2,0.25,0.0265576,187.164,1871.64,0.783725,0.783738,0.784211,0.0000,0.0000,sustained
+ITER-class tokamak,mode 2,2,0.5,0.0531153,187.164,1871.64,0.768045,0.768070,0.768959,0.0000,0.0000,sustained
+ITER-class tokamak,mode 2,2,1,0.106231,187.164,1871.64,0.738357,0.738405,0.739974,0.0000,0.0000,sustained
+ITER-class tokamak,mode 2,2,2,0.212461,187.164,1871.64,0.684970,0.685060,0.687503,0.0000,0.0000,sustained
+ITER-class tokamak,mode 2,2,4,0.424922,187.164,1871.64,0.597567,0.597725,0.600685,0.0000,0.0000,sustained
+ITER-class tokamak,mode 2,2,8,0.849845,143.63,1436.3,0.475079,0.475333,0.477487,0.7670,0.0000,quenched
+ITER-class tokamak,mode 3,3,0.25,0.0129837,187.164,1871.64,0.791967,0.791973,0.792212,0.0000,0.0000,sustained
+ITER-class tokamak,mode 3,3,0.5,0.0259675,187.164,1871.64,0.784080,0.784092,0.784556,0.0000,0.0000,sustained
+ITER-class tokamak,mode 3,3,1,0.051935,187.164,1871.64,0.768730,0.768754,0.769626,0.0000,0.0000,sustained
+ITER-class tokamak,mode 3,3,2,0.10387,187.164,1871.64,0.739631,0.739678,0.741221,0.0000,0.0000,sustained
+ITER-class tokamak,mode 3,3,4,0.20774,187.164,1871.64,0.687189,0.687275,0.689692,0.0000,0.0000,sustained
+ITER-class tokamak,mode 3,3,8,0.41548,187.164,1871.64,0.600994,0.601147,0.604107,0.0000,0.0000,sustained
+ITER-class tokamak,mode 4,4,0.25,0.00649187,187.164,1871.64,0.795965,0.795968,0.796090,0.0000,0.0000,sustained
+ITER-class tokamak,mode 4,4,0.5,0.0129837,187.164,1871.64,0.791967,0.791973,0.792212,0.0000,0.0000,sustained
+ITER-class tokamak,mode 4,4,1,0.0259675,187.164,1871.64,0.784080,0.784092,0.784556,0.0000,0.0000,sustained
+ITER-class tokamak,mode 4,4,2,0.051935,187.164,1871.64,0.768730,0.768753,0.769626,0.0000,0.0000,sustained
+ITER-class tokamak,mode 4,4,4,0.10387,187.164,1871.64,0.739632,0.739677,0.741221,0.0000,0.0000,sustained
+ITER-class tokamak,mode 4,4,8,0.20774,187.164,1871.64,0.687190,0.687274,0.689692,0.0000,0.0000,sustained
+ITER-class tokamak,mode 5,5,0.25,0.00354102,187.164,1871.64,0.797795,0.797796,0.797863,0.0000,0.0000,sustained
+ITER-class tokamak,mode 5,5,0.5,0.00708204,187.164,1871.64,0.795600,0.795603,0.795736,0.0000,0.0000,sustained
+ITER-class tokamak,mode 5,5,1,0.0141641,187.164,1871.64,0.791245,0.791251,0.791511,0.0000,0.0000,sustained
+ITER-class tokamak,mode 5,5,2,0.0283282,187.164,1871.64,0.782662,0.782674,0.783178,0.0000,0.0000,sustained
+ITER-class tokamak,mode 5,5,4,0.0566563,187.164,1871.64,0.765999,0.766023,0.766965,0.0000,0.0000,sustained
+ITER-class tokamak,mode 5,5,8,0.113313,187.164,1871.64,0.734560,0.734607,0.736256,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,RESTING,,0.618,0.145898,95.7542,478.771,0.638004,0.638004,0.638270,0.0000,0.0000,control (resting waveform)
+SPARC-class compact high-field tokamak,mode 1,1,0.25,0.059017,95.7542,478.771,0.680817,0.680817,0.680964,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 1,1,0.5,0.118034,95.7542,478.771,0.651140,0.651140,0.651377,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 1,1,1,0.236068,95.7542,478.771,0.598888,0.598888,0.599207,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 1,1,2,0.472136,72.3985,361.993,0.516008,0.516008,0.516333,0.8310,0.0000,quenched
+SPARC-class compact high-field tokamak,mode 1,1,4,0.944272,25.4512,127.256,0.404089,0.404092,0.404385,0.9389,0.0000,quenched
+SPARC-class compact high-field tokamak,mode 1,1,8,1.88854,9.06607,45.3303,0.281733,0.281736,0.282082,0.9725,0.8954,collapsed (husk band)
+SPARC-class compact high-field tokamak,mode 2,2,0.25,0.0265576,95.7542,478.771,0.698313,0.698332,0.698387,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 2,2,0.5,0.0531153,95.7542,478.771,0.683934,0.683973,0.684068,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 2,2,1,0.106231,95.7542,478.771,0.656869,0.656943,0.657091,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 2,2,2,0.212461,95.7542,478.771,0.608660,0.608799,0.608969,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 2,2,4,0.424922,80.2621,401.311,0.530699,0.530943,0.531029,0.7893,0.0000,quenched
+SPARC-class compact high-field tokamak,mode 2,2,8,0.849845,31.3497,156.748,0.422415,0.422808,0.422713,0.9304,0.0000,quenched
+SPARC-class compact high-field tokamak,mode 3,3,0.25,0.0129837,95.7542,478.771,0.705895,0.705897,0.705934,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 3,3,0.5,0.0259675,95.7542,478.771,0.698639,0.698643,0.698712,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 3,3,1,0.051935,95.7542,478.771,0.684560,0.684568,0.684693,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 3,3,2,0.10387,95.7542,478.771,0.658026,0.658040,0.658246,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 3,3,4,0.20774,95.7542,478.771,0.610651,0.610679,0.610960,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 3,3,8,0.41548,81.9331,409.665,0.533737,0.533787,0.534070,0.7777,0.0000,quenched
+SPARC-class compact high-field tokamak,mode 4,4,0.25,0.00649187,95.7542,478.771,0.709580,0.709585,0.709600,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 4,4,0.5,0.0129837,95.7542,478.771,0.705896,0.705905,0.705934,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 4,4,1,0.0259675,95.7542,478.771,0.698639,0.698658,0.698712,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 4,4,2,0.051935,95.7542,478.771,0.684560,0.684598,0.684693,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 4,4,4,0.10387,95.7542,478.771,0.658026,0.658099,0.658245,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 4,4,8,0.20774,95.7542,478.771,0.610652,0.610788,0.610959,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 5,5,0.25,0.00354102,95.7542,478.771,0.711267,0.711268,0.711278,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 5,5,0.5,0.00708204,95.7542,478.771,0.709243,0.709245,0.709265,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 5,5,1,0.0141641,95.7542,478.771,0.705230,0.705232,0.705271,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 5,5,2,0.0283282,95.7542,478.771,0.697335,0.697340,0.697414,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 5,5,4,0.0566563,95.7542,478.771,0.682060,0.682069,0.682203,0.0000,0.0000,sustained
+SPARC-class compact high-field tokamak,mode 5,5,8,0.113313,95.7542,478.771,0.653418,0.653436,0.653651,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),RESTING,,0.618,0.145898,1.34718e+09,0.269437,0.801172,0.801236,0.806043,0.0000,0.0000,control (resting waveform)
+NIF-class inertial confinement shot (hot spot),mode 1,1,0.25,0.059017,1.34718e+09,0.269437,0.849249,0.849276,0.851476,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 1,1,0.5,0.118034,1.34718e+09,0.269437,0.816100,0.816152,0.820198,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 1,1,1,0.236068,1.34718e+09,0.269437,0.755811,0.755909,0.762752,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 1,1,2,0.472136,1.34718e+09,0.269437,0.655427,0.655603,0.665394,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 1,1,4,0.944272,1.33666e+09,0.267331,0.512576,0.512864,0.522899,0.4763,0.0000,quenched
+NIF-class inertial confinement shot (hot spot),mode 1,1,8,1.88854,1.14195e+09,0.228389,0.353088,0.353502,0.358767,0.8175,0.2839,collapsed (husk band)
+NIF-class inertial confinement shot (hot spot),mode 2,2,0.25,0.0265576,1.34718e+09,0.269437,0.868415,0.868427,0.869464,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 2,2,0.5,0.0531153,1.34718e+09,0.269437,0.852683,0.852707,0.854704,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 2,2,1,0.106231,1.34718e+09,0.269437,0.822560,0.822607,0.826311,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 2,2,2,0.212461,1.34718e+09,0.269437,0.767269,0.767358,0.773727,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 2,2,4,0.424922,1.34718e+09,0.269437,0.673617,0.673778,0.683201,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 2,2,8,0.849845,1.34408e+09,0.268816,0.536372,0.536641,0.546964,0.3307,0.0000,quenched
+NIF-class inertial confinement shot (hot spot),mode 3,3,0.25,0.0129837,1.34718e+09,0.269437,0.876636,0.876642,0.877158,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 3,3,0.5,0.0259675,1.34718e+09,0.269437,0.868770,0.868782,0.869796,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 3,3,1,0.051935,1.34718e+09,0.269437,0.853372,0.853396,0.855352,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 3,3,2,0.10387,1.34718e+09,0.269437,0.823862,0.823909,0.827542,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 3,3,4,0.20774,1.34718e+09,0.269437,0.769595,0.769683,0.775952,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 3,3,8,0.41548,1.34718e+09,0.269437,0.677359,0.677518,0.686855,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 4,4,0.25,0.00649187,1.34718e+09,0.269437,0.880611,0.880614,0.880875,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 4,4,0.5,0.0129837,1.34718e+09,0.269437,0.876636,0.876642,0.877158,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 4,4,1,0.0259675,1.34718e+09,0.269437,0.868770,0.868782,0.869796,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 4,4,2,0.051935,1.34718e+09,0.269437,0.853372,0.853396,0.855352,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 4,4,4,0.10387,1.34718e+09,0.269437,0.823862,0.823909,0.827542,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 4,4,8,0.20774,1.34718e+09,0.269437,0.769595,0.769683,0.775952,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 5,5,0.25,0.00354102,1.34718e+09,0.269437,0.882428,0.882429,0.882572,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 5,5,0.5,0.00708204,1.34718e+09,0.269437,0.880248,0.880252,0.880536,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 5,5,1,0.0141641,1.34718e+09,0.269437,0.875916,0.875922,0.876485,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 5,5,2,0.0283282,1.34718e+09,0.269437,0.867352,0.867365,0.868468,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 5,5,4,0.0566563,1.34718e+09,0.269437,0.850620,0.850645,0.852765,0.0000,0.0000,sustained
+NIF-class inertial confinement shot (hot spot),mode 5,5,8,0.113313,1.34718e+09,0.269437,0.818674,0.818724,0.822635,0.0000,0.0000,sustained

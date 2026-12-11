@@ -1,0 +1,86 @@
+{
+  "threshold": 0.5618,
+  "total_tests": 1564,
+  "pass": 445,
+  "fail": 1119,
+  "per_battery": {
+    "FT1": {
+      "standard": "STATIC-PASS / DYNAMIC-FAIL",
+      "title": "Fully static-certified cases run as trajectories",
+      "tests": 320,
+      "pass": 161,
+      "fail": 159
+    },
+    "FT2": {
+      "standard": "NO-OFF",
+      "title": "The resting field ('off') against all 500 design points",
+      "tests": 1000,
+      "pass": 56,
+      "fail": 944
+    },
+    "FT3": {
+      "standard": "TIME-TO-QUENCH",
+      "title": "Time to threshold crossing and to the husk band",
+      "tests": 78,
+      "pass": 73,
+      "fail": 5
+    },
+    "FT4": {
+      "standard": "TRAJECTORY INTEGRAL",
+      "title": "Post-crossing residual burn fraction",
+      "tests": 6,
+      "pass": 0,
+      "fail": 6
+    },
+    "FT5": {
+      "standard": "CERTIFICATION FRAGILITY",
+      "title": "Static certification under +/-5% design-point moves",
+      "tests": 160,
+      "pass": 155,
+      "fail": 5
+    }
+  },
+  "ft1_settings": 8,
+  "ft1_cases": 40,
+  "ft1_sustained_settings": 161,
+  "ft1_cases_sustaining_somewhere": [
+    "HiPER (design)",
+    "Ignitor (design)",
+    "LIFE (design)",
+    "LMJ",
+    "NIF",
+    "Z Machine (fuel at stagnation)",
+    "icf variant 003 (seed 528 sweep)",
+    "icf variant 005 (seed 528 sweep)",
+    "icf variant 008 (seed 528 sweep)",
+    "icf variant 009 (seed 528 sweep)",
+    "icf variant 012 (seed 528 sweep)",
+    "icf variant 015 (seed 528 sweep)",
+    "icf variant 017 (seed 528 sweep)",
+    "icf variant 018 (seed 528 sweep)",
+    "icf variant 023 (seed 528 sweep)",
+    "icf variant 024 (seed 528 sweep)",
+    "icf variant 025 (seed 528 sweep)",
+    "icf variant 027 (seed 528 sweep)",
+    "icf variant 028 (seed 528 sweep)",
+    "icf variant 030 (seed 528 sweep)",
+    "icf variant 031 (seed 528 sweep)",
+    "icf variant 032 (seed 528 sweep)",
+    "icf variant 033 (seed 528 sweep)",
+    "icf variant 038 (seed 528 sweep)",
+    "icf variant 039 (seed 528 sweep)",
+    "icf variant 041 (seed 528 sweep)",
+    "icf variant 043 (seed 528 sweep)",
+    "icf variant 044 (seed 528 sweep)",
+    "icf variant 045 (seed 528 sweep)",
+    "icf variant 047 (seed 528 sweep)",
+    "icf variant 050 (seed 528 sweep)",
+    "icf variant 053 (seed 528 sweep)",
+    "icf variant 054 (seed 528 sweep)",
+    "zpinch variant 007 (seed 528 sweep)",
+    "zpinch variant 013 (seed 528 sweep)",
+    "zpinch variant 020 (seed 528 sweep)"
+  ],
+  "ft2_resting_acted_cases": 500,
+  "ft2_resting_quenched_cases": 444
+}

@@ -1,0 +1,24 @@
+# Fusion Shield — repository hygiene.
+# The results files under results/ ARE the record and are committed;
+# only caches, temp output, and probe artefacts are ignored.
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temp / probe artefacts from local runs
+*.tmp
+*.temp
+*.log
+*.bak
+*~
+.diag-probe/
+*-probe/
+tmp/
+temp/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/

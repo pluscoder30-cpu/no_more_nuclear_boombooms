@@ -1,0 +1,501 @@
+case_id,case_kind,name,device_class,lawson_met,standards_met,standards_applicable,resting_min_coherence,resting_energy_mj,d4_status,d4_min_coherence,d4_final_coherence,d4_energy_mj,d4_energy_cut_pct,d8_status,d8_min_coherence,d8_final_coherence,d8_energy_mj,d8_energy_cut_pct
+N001,named,ITER,tokamak,True,4,5,0.619334,2191.18,collapsed (husk band),0.0557281,0.51789,569.499,74.0094,collapsed (husk band),0.0557281,0.251239,167.477,92.3567
+N002,named,SPARC,tokamak,False,4,5,0.480316,470.577,collapsed (husk band),0.0557281,0.17747,32.3394,93.1277,collapsed (husk band),0.0557281,0.0557281,8.15679,98.2666
+N003,named,ARC (CFS/MIT design),tokamak,False,4,5,0.507513,409.638,collapsed (husk band),0.0557281,0.232251,81.6636,80.0645,collapsed (husk band),0.0557281,0.0833295,28.9109,92.9423
+N004,named,CFETR,tokamak,True,3,5,0.574591,2630.42,collapsed (husk band),0.0557281,0.484179,657.137,75.0178,collapsed (husk band),0.0557281,0.305084,219.245,91.665
+N005,named,EU DEMO (DEMO1 design),tokamak,True,3,5,0.571259,3180.31,collapsed (husk band),0.0557281,0.341701,1137.94,64.2192,collapsed (husk band),0.0557281,0.0557281,614.196,80.6875
+N006,named,K-DEMO (design),tokamak,True,3,5,0.583481,3311.11,collapsed (husk band),0.0557281,0.327252,320.854,90.3098,collapsed (husk band),0.0557281,0.483058,182.765,94.4803
+N007,named,Ignitor (design),tokamak,True,5,5,0.585607,46.0999,collapsed (husk band),0.0557281,0.505384,10.3488,77.5515,collapsed (husk band),0.0557281,0.440298,8.60652,81.3307
+N008,named,FIRE (design),tokamak,True,4,5,0.598881,256.214,collapsed (husk band),0.0557281,0.471472,33.4067,86.9614,collapsed (husk band),0.0557281,0.257503,21.8213,91.4832
+N009,named,JET,tokamak,False,3,5,0.447024,15.9893,collapsed (husk band),0.0557281,0.262009,2.5887,83.8098,collapsed (husk band),0.0557281,0.211402,1.43365,91.0337
+N010,named,TFTR,tokamak,False,3,5,0.446675,13.2033,collapsed (husk band),0.0557281,0.315271,2.48209,81.201,collapsed (husk band),0.0557281,0.235622,1.24955,90.5361
+N011,named,JT-60U,tokamak,False,3,5,0.420486,19.3274,collapsed (husk band),0.192523,0.250103,5.97897,69.0648,collapsed (husk band),0.0797857,0.139528,3.18684,83.5113
+N012,named,JT-60SA,tokamak,False,1,5,0.426746,26.2932,collapsed (husk band),0.14799,0.222706,3.91598,85.1065,collapsed (husk band),0.0557281,0.230606,1.13417,95.6864
+N013,named,DIII-D,tokamak,False,2,5,0.406764,0.854406,collapsed (husk band),0.162479,0.368091,0.247083,71.0813,collapsed (husk band),0.0557281,0.320938,0.135467,84.145
+N014,named,ASDEX Upgrade,tokamak,False,2,5,0.414274,1.15189,collapsed (husk band),0.113904,0.382379,0.209145,81.8434,collapsed (husk band),0.0557281,0.360275,0.0764862,93.36
+N015,named,EAST,tokamak,False,2,5,0.411307,0.747618,collapsed (husk band),0.0994396,0.265927,0.111925,85.0291,collapsed (husk band),0.0557281,0.22402,0.0355967,95.2387
+N016,named,KSTAR,tokamak,False,2,5,0.407155,0.81383,collapsed (husk band),0.142883,0.332761,0.209495,74.2581,collapsed (husk band),0.0557281,0.30497,0.0963669,88.1588
+N017,named,WEST (Tore Supra),tokamak,False,3,5,0.398193,0.476629,collapsed (husk band),0.147289,0.327101,0.0859945,81.9578,collapsed (husk band),0.0557281,0.300545,0.0425533,91.072
+N018,named,HL-2M,tokamak,False,2,5,0.412657,0.407512,collapsed (husk band),0.0557281,0.268939,0.101932,74.9868,collapsed (husk band),0.0557281,0.227541,0.0623305,84.7046
+N019,named,T-15MD,tokamak,False,2,5,0.388272,0.611077,collapsed (husk band),0.178868,0.282355,0.137115,77.5618,collapsed (husk band),0.110018,0.201814,0.0491093,91.9635
+N020,named,FTU,tokamak,False,3,5,0.402579,0.0758409,collapsed (husk band),0.148999,0.32605,0.0127868,83.1399,collapsed (husk band),0.0557281,0.277264,0.00566628,92.5287
+N021,named,Alcator C-Mod,tokamak,False,3,5,0.40281,0.0408144,collapsed (husk band),0.124471,0.265539,0.00587729,85.6,collapsed (husk band),0.0557281,0.221967,0.00363319,91.0983
+N022,named,TCV,tokamak,False,1,5,0.400682,0.00154153,collapsed (husk band),0.0557281,0.264297,0.000335954,78.2064,collapsed (husk band),0.0557281,0.186208,0.00024248,84.2702
+N023,named,COMPASS,tokamak,False,2,5,0.387747,3.19611e-05,collapsed (husk band),0.172949,0.40603,2.77876e-05,13.0581,collapsed (husk band),0.0818758,0.376456,2.6716e-05,16.411
+N024,named,SST-1,tokamak,False,3,5,0.399566,0.000466631,collapsed (husk band),0.0557281,0.197657,3.52317e-05,92.4498,collapsed (husk band),0.0557281,0.129795,3.21821e-05,93.1033
+N025,named,ADITYA-U,tokamak,False,3,5,0.393033,3.07969e-06,collapsed (husk band),0.142561,0.350188,3.07969e-06,0,collapsed (husk band),0.0557281,0.290942,3.07969e-06,0
+N026,named,HT-7,tokamak,False,3,5,0.399566,0.000182708,collapsed (husk band),0.0557281,0.197657,6.63772e-05,63.6703,collapsed (husk band),0.0557281,0.129795,6.3846e-05,65.0557
+N027,named,J-TEXT,tokamak,False,3,5,0.377361,4.92786e-05,collapsed (husk band),0.177785,0.453544,4.92786e-05,0,collapsed (husk band),0.112791,0.419869,4.92786e-05,0
+N028,named,MAST-U (spherical),tokamak,False,2,5,0.400682,0.00401918,collapsed (husk band),0.0557281,0.264297,0.00168186,58.154,collapsed (husk band),0.0557281,0.186208,0.00126821,68.4461
+N029,named,NSTX-U (spherical),tokamak,False,2,5,0.380203,0.0596587,collapsed (husk band),0.177054,0.454842,0.0279541,53.1432,collapsed (husk band),0.111497,0.434245,0.0185558,68.8967
+N030,named,ST40 (spherical),tokamak,False,2,5,0.382182,0.00278563,collapsed (husk band),0.176399,0.229325,0.00105494,62.1293,collapsed (husk band),0.106342,0.164154,0.000651383,76.6163
+N031,named,Globus-M2 (spherical),tokamak,False,2,5,0.399226,1.78804e-05,collapsed (husk band),0.0557281,0.31607,1.06189e-05,40.6116,collapsed (husk band),0.0557281,0.273478,9.6829e-06,45.8463
+N032,named,QUEST (spherical),tokamak,False,2,5,0.398436,1.28328e-06,collapsed (husk band),0.0557281,0.296174,1.28328e-06,0,collapsed (husk band),0.0557281,0.243827,1.28328e-06,0
+N033,named,LTX-beta (spherical),tokamak,False,2,5,0.398656,3.20837e-06,collapsed (husk band),0.0557281,0.190336,3.20837e-06,0,collapsed (husk band),0.0557281,0.0885938,3.20837e-06,0
+N034,named,Pegasus (spherical),tokamak,False,2,5,0.384706,2.30989e-06,collapsed (husk band),0.172688,0.415236,2.30989e-06,0,collapsed (husk band),0.0885737,0.384303,2.30989e-06,0
+N035,named,DTT (design),tokamak,False,3,5,0.425074,30.9724,collapsed (husk band),0.168494,0.32432,4.00952,87.0545,collapsed (husk band),0.0557281,0.242767,1.14335,96.3085
+N036,named,Wendelstein 7-X,stellarator,False,1,2,0.402321,1.39163,collapsed (husk band),0.18447,0.479197,0.497092,64.2797,collapsed (husk band),0.0557281,0.470897,0.311214,77.6366
+N037,named,LHD,stellarator,False,0,2,0.411307,0.95953,collapsed (husk band),0.0994396,0.265927,0.154254,83.924,collapsed (husk band),0.0557281,0.22402,0.0621858,93.5191
+N038,named,W7-AS,stellarator,False,0,2,0.400209,0.00282414,collapsed (husk band),0.0557281,0.171276,0.000247611,91.2323,collapsed (husk band),0.0557281,0.0557281,0.000191894,93.2052
+N039,named,HSX,stellarator,False,0,2,0.391102,2.69481e-06,collapsed (husk band),0.154625,0.322878,2.69481e-06,0,collapsed (husk band),0.0557281,0.284841,2.69481e-06,0
+N040,named,TJ-II,stellarator,False,0,2,0.393044,3.42187e-06,collapsed (husk band),0.142562,0.350198,3.42187e-06,0,collapsed (husk band),0.0557281,0.290949,3.42187e-06,0
+N041,named,NCSX (design),stellarator,False,0,2,0.403301,0.0460266,collapsed (husk band),0.0557281,0.28354,0.00588936,87.2044,collapsed (husk band),0.0557281,0.225055,0.00218454,95.2537
+N042,named,CFQS,stellarator,False,0,2,0.391102,6.15957e-06,collapsed (husk band),0.154625,0.322878,6.15957e-06,0,collapsed (husk band),0.0557281,0.284841,6.15957e-06,0
+N043,named,NIF,icf,True,1,1,0.741445,0.315457,quenched,0.364382,0.695261,0.304358,3.5185,collapsed (husk band),0.161051,0.643512,0.257782,18.2831
+N044,named,LMJ,icf,True,1,1,0.736879,0.220449,collapsed (husk band),0.326396,0.654951,0.20503,6.99411,collapsed (husk band),0.0557281,0.609685,0.0091797,95.8359
+N045,named,OMEGA (direct drive),icf,False,0,1,0.549966,0.000171396,collapsed (husk band),0.32736,0.361811,0.000111817,34.7611,collapsed (husk band),0.239548,0.281214,8.2853e-05,51.6598
+N046,named,Shenguang-III,icf,False,0,1,0.506919,1.87414e-05,collapsed (husk band),0.294744,0.336548,1.16443e-05,37.8683,collapsed (husk band),0.18117,0.270773,8.51241e-06,54.5796
+N047,named,GEKKO XII,icf,False,0,1,0.458686,2.24362e-06,collapsed (husk band),0.281487,0.410084,1.60623e-06,28.4089,collapsed (husk band),0.20645,0.354059,1.31488e-06,41.3947
+N048,named,HiPER (design),icf,True,1,1,0.783865,1.62371,sustained,0.420373,0.792549,1.61619,0.463442,collapsed (husk band),0.274567,0.747816,1.58576,2.33723
+N049,named,LIFE (design),icf,True,1,1,0.781618,0.809961,collapsed (husk band),0.208868,0.36164,0.797747,1.50797,collapsed (husk band),0.0557281,0.137791,0.592898,26.7991
+N050,named,TAE C-2W (Norman),frc,False,0,2,0.38475,7.25792e-05,collapsed (husk band),0.172705,0.415289,5.12378e-05,29.4042,collapsed (husk band),0.0885744,0.384351,4.5367e-05,37.4931
+N051,named,Helion (Polaris-class design),frc,False,1,2,0.394158,0.168086,collapsed (husk band),0.177112,0.302265,0.0736232,56.199,collapsed (husk band),0.0912484,0.250898,0.0445055,73.5221
+N052,named,PFRC-2,frc,False,0,2,0.376938,2.1055e-08,collapsed (husk band),0.178084,0.325469,2.79407e-09,86.7297,collapsed (husk band),0.109752,0.269706,1.71096e-09,91.8738
+N053,named,LSX (historical),frc,False,0,2,0.399292,2.13859e-05,collapsed (husk band),0.0557281,0.321724,2.13859e-05,0,collapsed (husk band),0.0557281,0.300025,2.13859e-05,0
+N054,named,GDT (Novosibirsk),mirror,False,0,2,0.398442,8.55518e-06,collapsed (husk band),0.0557281,0.296178,8.55518e-06,0,collapsed (husk band),0.0557281,0.243831,8.55518e-06,0
+N055,named,WHAM,mirror,False,0,2,0.398569,6.61426e-07,collapsed (husk band),0.0557281,0.182496,5.34651e-08,91.9167,collapsed (husk band),0.0557281,0.0557281,5.34649e-08,91.9167
+N056,named,GAMMA 10 / PLUM,mirror,False,0,2,0.39928,0.000471545,collapsed (husk band),0.0557281,0.298516,3.07226e-05,93.4847,collapsed (husk band),0.0557281,0.245662,8.92328e-06,98.1076
+N057,named,MFTF-B (design),mirror,False,0,2,0.42607,53.674,collapsed (husk band),0.0557281,0.321198,4.26993,92.0447,collapsed (husk band),0.0557281,0.234651,1.11968,97.9139
+N058,named,TMX,mirror,False,0,2,0.398434,2.56655e-06,collapsed (husk band),0.0557281,0.296172,2.56655e-06,0,collapsed (husk band),0.0557281,0.243825,2.56655e-06,0
+N059,named,Z Machine (fuel at stagnation),zpinch,True,1,1,0.483477,5.30497,collapsed (husk band),0.0557281,0.196229,4.59958,13.2967,collapsed (husk band),0.0557281,0.0557281,4.51249,14.9385
+N060,named,MAGPIE,zpinch,False,0,1,0.327453,3.42194e-07,collapsed (husk band),0.0557281,0.22345,3.42194e-07,0,collapsed (husk band),0.0557281,0.221472,3.42194e-07,0
+N061,named,ZaP-HD (sheared-flow),zpinch,False,0,1,0.32913,8.55512e-05,collapsed (husk band),0.0557281,0.0557281,8.55512e-05,0,collapsed (husk band),0.0557281,0.0557281,8.55512e-05,0
+N062,named,SSPX,spheromak,False,0,2,0.393215,1.06939e-06,collapsed (husk band),0.13912,0.209482,1.06939e-06,0,collapsed (husk band),0.0557281,0.172259,1.06939e-06,0
+N063,named,TS-4,spheromak,False,0,2,0.397921,1.28323e-06,collapsed (husk band),0.0861583,0.173084,1.28323e-06,0,collapsed (husk band),0.0557281,0.0557281,1.28323e-06,0
+N064,named,LDX,dipole,False,0,2,0.399402,2.96153e-05,collapsed (husk band),0.0557281,0.239552,2.0543e-06,93.0634,collapsed (husk band),0.0557281,0.145957,4.55843e-07,98.4608
+N065,named,RT-1,dipole,False,0,2,0.397862,3.09235e-06,collapsed (husk band),0.0572075,0.275547,2.75234e-07,91.0995,collapsed (husk band),0.0557281,0.225457,5.17283e-08,98.3272
+N066,named,Levitated Dipole Experiment (design),dipole,False,0,2,0.381825,0.865598,collapsed (husk band),0.175895,0.256293,0.325079,62.4446,collapsed (husk band),0.0557281,0.144527,0.105381,87.8257
+N067,named,FRCHX / FRX-L,mtf,False,1,2,0.395371,0.000427759,collapsed (husk band),0.118823,0.223862,0.000427759,0,collapsed (husk band),0.0557281,0.189502,0.000427759,0
+N068,named,General Fusion MTF (PCS-class),mtf,False,0,2,0.377121,8.55484e-06,collapsed (husk band),0.176244,0.466895,8.55484e-06,0,collapsed (husk band),0.108713,0.444214,8.55484e-06,0
+N069,named,LINUS (concept),mtf,False,1,2,0.429294,3.57985,collapsed (husk band),0.189464,0.251006,1.95238,45.4621,collapsed (husk band),0.09016,0.190554,1.4467,59.5876
+N070,named,MST,rfp,False,0,2,0.398435,6.84414e-06,collapsed (husk band),0.0557281,0.296173,6.84414e-06,0,collapsed (husk band),0.0557281,0.243826,6.84414e-06,0
+N071,named,RFX-mod,rfp,False,0,2,0.398825,4.70561e-06,collapsed (husk band),0.0557281,0.195791,4.70561e-06,0,collapsed (husk band),0.0557281,0.0953539,4.70561e-06,0
+N072,named,EXTRAP T2R,rfp,False,0,2,0.398825,3.42226e-07,collapsed (husk band),0.0557281,0.195791,3.42226e-07,0,collapsed (husk band),0.0557281,0.0953539,3.42226e-07,0
+V001,variant,tokamak variant 001 (seed 528 sweep),tokamak,False,2,5,0.40798,0.281982,collapsed (husk band),0.0644348,0.317394,0.122536,56.5449,collapsed (husk band),0.0557281,0.0557281,0.0871192,69.1047
+V002,variant,tokamak variant 002 (seed 528 sweep),tokamak,False,2,5,0.454008,0.434604,collapsed (husk band),0.0557281,0.348214,0.434289,0.0723421,collapsed (husk band),0.0557281,0.259885,0.434275,0.075616
+V003,variant,tokamak variant 003 (seed 528 sweep),tokamak,False,2,5,0.398681,0.00604546,collapsed (husk band),0.0557281,0.334204,0.00222435,63.2063,collapsed (husk band),0.0557281,0.306999,0.00114214,81.1075
+V004,variant,tokamak variant 004 (seed 528 sweep),tokamak,False,2,5,0.481715,1.38451,collapsed (husk band),0.0557281,0.362035,0.188475,86.3868,collapsed (husk band),0.0557281,0.290411,0.155382,88.7771
+V005,variant,tokamak variant 005 (seed 528 sweep),tokamak,False,2,5,0.437814,1.05567,collapsed (husk band),0.0557281,0.248331,0.106529,89.9089,collapsed (husk band),0.0557281,0.139888,0.100451,90.4847
+V006,variant,tokamak variant 006 (seed 528 sweep),tokamak,False,2,5,0.46711,6.69694,collapsed (husk band),0.0557281,0.340168,4.7725,28.736,collapsed (husk band),0.0557281,0.342946,4.50424,32.7418
+V007,variant,tokamak variant 007 (seed 528 sweep),tokamak,False,2,5,0.440394,5.57455,collapsed (husk band),0.144379,0.228505,1.27316,77.1612,collapsed (husk band),0.0557281,0.168198,0.499514,91.0394
+V008,variant,tokamak variant 008 (seed 528 sweep),tokamak,False,2,5,0.402032,0.00266104,collapsed (husk band),0.0638405,0.23768,0.0018023,32.2711,collapsed (husk band),0.0557281,0.196161,0.00162815,38.8153
+V009,variant,tokamak variant 009 (seed 528 sweep),tokamak,True,4,5,0.549885,3.88759,collapsed (husk band),0.0557281,0.43355,2.95665,23.9463,collapsed (husk band),0.0557281,0.299525,2.70353,30.4573
+V010,variant,tokamak variant 010 (seed 528 sweep),tokamak,False,3,5,0.448882,7642.47,collapsed (husk band),0.0557281,0.21568,470.195,93.8476,collapsed (husk band),0.0557281,0.269868,124.779,98.3673
+V011,variant,tokamak variant 011 (seed 528 sweep),tokamak,False,3,5,0.403942,0.0344053,collapsed (husk band),0.0557281,0.265548,0.0110826,67.7882,collapsed (husk band),0.0557281,0.221847,0.00586019,82.9672
+V012,variant,tokamak variant 012 (seed 528 sweep),tokamak,False,1,5,0.417353,3.13609,collapsed (husk band),0.066588,0.340011,1.03747,66.9184,collapsed (husk band),0.0557281,0.285852,0.592575,81.1047
+V013,variant,tokamak variant 013 (seed 528 sweep),tokamak,False,1,5,0.392192,0.122721,collapsed (husk band),0.173507,0.329768,0.0465324,62.0828,collapsed (husk band),0.0742777,0.287932,0.0252547,79.4211
+V014,variant,tokamak variant 014 (seed 528 sweep),tokamak,False,2,5,0.48285,297.966,collapsed (husk band),0.115841,0.292263,44.2467,85.1504,collapsed (husk band),0.0557281,0.264723,12.3222,95.8646
+V015,variant,tokamak variant 015 (seed 528 sweep),tokamak,False,2,5,0.395696,0.00981543,collapsed (husk band),0.127062,0.372737,0.00501383,48.9189,collapsed (husk band),0.0557281,0.338257,0.00364794,62.8346
+V016,variant,tokamak variant 016 (seed 528 sweep),tokamak,True,3,5,0.578074,35.1349,collapsed (husk band),0.0557281,0.417801,35.0619,0.207913,collapsed (husk band),0.0557281,0.245526,35.0564,0.223463
+V017,variant,tokamak variant 017 (seed 528 sweep),tokamak,False,2,5,0.380648,0.404314,collapsed (husk band),0.178661,0.224476,0.199016,50.7769,collapsed (husk band),0.112713,0.161682,0.157395,61.0711
+V018,variant,tokamak variant 018 (seed 528 sweep),tokamak,False,1,5,0.399812,0.00331966,collapsed (husk band),0.0557281,0.269042,0.00107803,67.526,collapsed (husk band),0.0557281,0.217506,0.000595726,82.0546
+V019,variant,tokamak variant 019 (seed 528 sweep),tokamak,False,3,5,0.413769,1.11021,collapsed (husk band),0.140034,0.327469,0.432028,61.0859,collapsed (husk band),0.0557281,0.28821,0.23159,79.1399
+V020,variant,tokamak variant 020 (seed 528 sweep),tokamak,False,1,5,0.400371,0.00610775,collapsed (husk band),0.0557281,0.207029,0.00326604,46.5264,collapsed (husk band),0.0557281,0.119095,0.00263478,56.8618
+V021,variant,tokamak variant 021 (seed 528 sweep),tokamak,False,1,5,0.414759,0.111041,collapsed (husk band),0.11293,0.26989,0.111004,0.0333612,collapsed (husk band),0.0557281,0.0557281,0.11099,0.0459202
+V022,variant,tokamak variant 022 (seed 528 sweep),tokamak,False,2,5,0.398706,0.00465597,collapsed (husk band),0.111102,0.158701,0.00270572,41.887,collapsed (husk band),0.0557281,0.0557281,0.00228585,50.9048
+V023,variant,tokamak variant 023 (seed 528 sweep),tokamak,False,2,5,0.389936,0.0115577,collapsed (husk band),0.0691364,0.363253,0.00529049,54.2252,collapsed (husk band),0.0557281,0.331988,0.00325985,71.7949
+V024,variant,tokamak variant 024 (seed 528 sweep),tokamak,False,1,5,0.433074,0.0543835,collapsed (husk band),0.0557281,0.212761,0.03235,40.515,collapsed (husk band),0.0557281,0.0981243,0.0270286,50.3
+V025,variant,tokamak variant 025 (seed 528 sweep),tokamak,False,1,5,0.398364,0.000993922,collapsed (husk band),0.110851,0.234777,0.000524981,47.1809,collapsed (husk band),0.0557281,0.195948,0.000413219,58.4254
+V026,variant,tokamak variant 026 (seed 528 sweep),tokamak,False,4,5,0.437796,88.8516,collapsed (husk band),0.132652,0.23809,17.8458,79.915,collapsed (husk band),0.0557281,0.384835,7.41769,91.6516
+V027,variant,tokamak variant 027 (seed 528 sweep),tokamak,False,1,5,0.408103,17.1366,collapsed (husk band),0.177856,0.408077,3.5024,79.5619,collapsed (husk band),0.0587889,0.374792,1.19641,93.0184
+V028,variant,tokamak variant 028 (seed 528 sweep),tokamak,False,1,5,0.507137,309.953,collapsed (husk band),0.0557281,0.25992,67.9159,78.0883,collapsed (husk band),0.0557281,0.505668,64.509,79.1875
+V029,variant,tokamak variant 029 (seed 528 sweep),tokamak,False,1,5,0.450287,30.5132,collapsed (husk band),0.133118,0.294947,3.9863,86.9358,collapsed (husk band),0.0557281,0.315031,1.61949,94.6925
+V030,variant,tokamak variant 030 (seed 528 sweep),tokamak,False,3,5,0.431661,0.289361,collapsed (husk band),0.0557281,0.392191,0.260563,9.95216,collapsed (husk band),0.0557281,0.294856,0.255222,11.7982
+V031,variant,tokamak variant 031 (seed 528 sweep),tokamak,False,2,5,0.398318,0.839446,collapsed (husk band),0.122735,0.407084,0.315028,62.4718,collapsed (husk band),0.0557281,0.37184,0.175964,79.0381
+V032,variant,tokamak variant 032 (seed 528 sweep),tokamak,False,2,5,0.399852,0.00648442,collapsed (husk band),0.0557281,0.280213,0.00208155,67.8991,collapsed (husk band),0.0557281,0.222076,0.00102472,84.1972
+V033,variant,tokamak variant 033 (seed 528 sweep),tokamak,False,2,5,0.404296,0.376893,collapsed (husk band),0.0557281,0.238326,0.0667274,82.2954,collapsed (husk band),0.0557281,0.194355,0.0329274,91.2635
+V034,variant,tokamak variant 034 (seed 528 sweep),tokamak,False,2,5,0.399061,0.0015225,collapsed (husk band),0.116284,0.21036,0.000557183,63.4035,collapsed (husk band),0.0557281,0.170367,0.000354536,76.7136
+V035,variant,tokamak variant 035 (seed 528 sweep),tokamak,False,1,5,0.395149,2.03145,collapsed (husk band),0.173771,0.390497,0.681998,66.4281,collapsed (husk band),0.0597585,0.353791,0.363318,82.1154
+V036,variant,tokamak variant 036 (seed 528 sweep),tokamak,False,2,5,0.459014,402.032,collapsed (husk band),0.0557281,0.304461,28.9046,92.8104,collapsed (husk band),0.0557281,0.0557281,17.5956,95.6233
+V037,variant,tokamak variant 037 (seed 528 sweep),tokamak,False,1,5,0.49982,146.659,collapsed (husk band),0.1818,0.244697,25.2421,82.7885,collapsed (husk band),0.0557281,0.0749542,8.59176,94.1417
+V038,variant,tokamak variant 038 (seed 528 sweep),tokamak,False,3,5,0.386523,0.0029468,collapsed (husk band),0.0763479,0.425177,0.00271481,7.8727,collapsed (husk band),0.0557281,0.130241,0.00264584,10.2133
+V039,variant,tokamak variant 039 (seed 528 sweep),tokamak,False,1,5,0.412398,7.93624,collapsed (husk band),0.11894,0.326954,1.80568,77.2477,collapsed (husk band),0.0557281,0.290861,0.856498,89.2078
+V040,variant,tokamak variant 040 (seed 528 sweep),tokamak,False,3,5,0.401676,0.00862256,collapsed (husk band),0.0557281,0.260133,0.00326139,62.1761,collapsed (husk band),0.0557281,0.337411,0.00176221,79.5628
+V041,variant,tokamak variant 041 (seed 528 sweep),tokamak,False,3,5,0.40038,0.133959,collapsed (husk band),0.095411,0.289985,0.0444273,66.8351,collapsed (husk band),0.0557281,0.279809,0.0255353,80.9379
+V042,variant,tokamak variant 042 (seed 528 sweep),tokamak,False,2,5,0.400447,0.0829398,collapsed (husk band),0.0557281,0.294954,0.0261006,68.5307,collapsed (husk band),0.0557281,0.221336,0.0141363,82.9559
+V043,variant,tokamak variant 043 (seed 528 sweep),tokamak,False,3,5,0.381156,0.000102983,collapsed (husk band),0.1725,0.235859,9.09697e-05,11.6653,collapsed (husk band),0.0557281,0.170378,8.7282e-05,15.2461
+V044,variant,tokamak variant 044 (seed 528 sweep),tokamak,False,2,5,0.385324,0.0384054,collapsed (husk band),0.0557281,0.345491,0.0363041,5.47137,collapsed (husk band),0.0557281,0.0637338,0.0357012,7.04116
+V045,variant,tokamak variant 045 (seed 528 sweep),tokamak,False,3,5,0.410107,0.019208,collapsed (husk band),0.0557281,0.211947,0.0142955,25.5754,collapsed (husk band),0.0557281,0.120566,0.0136004,29.1942
+V046,variant,tokamak variant 046 (seed 528 sweep),tokamak,False,4,5,0.505108,11.777,collapsed (husk band),0.0557281,0.294337,5.10186,56.6793,collapsed (husk band),0.0557281,0.330712,3.77535,67.9429
+V047,variant,tokamak variant 047 (seed 528 sweep),tokamak,False,2,5,0.400361,0.00265889,collapsed (husk band),0.0557281,0.176437,0.0008737,67.1404,collapsed (husk band),0.0557281,0.0557281,0.000503481,81.0642
+V048,variant,tokamak variant 048 (seed 528 sweep),tokamak,False,1,5,0.416482,1.86989,collapsed (husk band),0.152231,0.253383,0.342936,81.6601,collapsed (husk band),0.0557281,0.100089,0.130805,93.0047
+V049,variant,tokamak variant 049 (seed 528 sweep),tokamak,False,2,5,0.382364,0.00772696,collapsed (husk band),0.178183,0.203116,0.00484025,37.3589,collapsed (husk band),0.112391,0.137416,0.00394459,48.9503
+V050,variant,tokamak variant 050 (seed 528 sweep),tokamak,False,3,5,0.382154,0.00340729,collapsed (husk band),0.0557281,0.381402,0.00340594,0.0394458,collapsed (husk band),0.0557281,0.0557281,0.00340572,0.0459803
+V051,variant,tokamak variant 051 (seed 528 sweep),tokamak,False,4,5,0.390406,0.780083,collapsed (husk band),0.161839,0.266658,0.320734,58.8846,collapsed (husk band),0.0557281,0.218965,0.189592,75.6959
+V052,variant,tokamak variant 052 (seed 528 sweep),tokamak,False,3,5,0.400304,0.00204901,collapsed (husk band),0.0934108,0.339184,0.001979,3.41676,collapsed (husk band),0.0557281,0.293992,0.00196546,4.07759
+V053,variant,tokamak variant 053 (seed 528 sweep),tokamak,False,2,5,0.391817,0.000270769,collapsed (husk band),0.152419,0.263909,0.000177761,34.3496,collapsed (husk band),0.0557281,0.147088,0.000149475,44.796
+V054,variant,tokamak variant 054 (seed 528 sweep),tokamak,False,1,5,0.424002,0.210021,collapsed (husk band),0.0557281,0.336807,0.0772769,63.2051,collapsed (husk band),0.0557281,0.292834,0.055462,73.5922
+V055,variant,tokamak variant 055 (seed 528 sweep),tokamak,False,3,5,0.447945,2.26029,collapsed (husk band),0.0557281,0.298495,0.464963,79.429,collapsed (husk band),0.0557281,0.236353,0.339362,84.9859
+V056,variant,tokamak variant 056 (seed 528 sweep),tokamak,False,4,5,0.395573,0.109282,collapsed (husk band),0.0975912,0.334,0.0440649,59.6779,collapsed (husk band),0.0557281,0.317881,0.0244326,77.6426
+V057,variant,tokamak variant 057 (seed 528 sweep),tokamak,False,3,5,0.400277,0.00401128,collapsed (husk band),0.0557281,0.229996,0.0014715,63.316,collapsed (husk band),0.0557281,0.192905,0.000823837,79.462
+V058,variant,tokamak variant 058 (seed 528 sweep),tokamak,False,2,5,0.476285,8.96511,collapsed (husk band),0.216886,0.394286,2.9368,67.2419,collapsed (husk band),0.139204,0.313175,1.55317,82.6753
+V059,variant,tokamak variant 059 (seed 528 sweep),tokamak,False,3,5,0.406554,0.61433,collapsed (husk band),0.0736949,0.326386,0.146866,76.0933,collapsed (husk band),0.0557281,0.201927,0.10499,82.9097
+V060,variant,tokamak variant 060 (seed 528 sweep),tokamak,False,3,5,0.394318,0.000715064,collapsed (husk band),0.10156,0.293849,0.000687104,3.91018,collapsed (husk band),0.0557281,0.26554,0.000678788,5.07317
+V061,variant,tokamak variant 061 (seed 528 sweep),tokamak,False,3,5,0.510326,31.4187,collapsed (husk band),0.0557281,0.429495,28.9608,7.82301,collapsed (husk band),0.0557281,0.156431,28.133,10.4579
+V062,variant,tokamak variant 062 (seed 528 sweep),tokamak,False,2,5,0.42338,2.20581,collapsed (husk band),0.106705,0.346792,0.631952,71.3505,collapsed (husk band),0.0557281,0.322779,0.361127,83.6283
+V063,variant,tokamak variant 063 (seed 528 sweep),tokamak,False,1,5,0.40541,0.908868,collapsed (husk band),0.113227,0.28486,0.232938,74.3705,collapsed (husk band),0.0557281,0.251395,0.118212,86.9935
+V064,variant,tokamak variant 064 (seed 528 sweep),tokamak,False,2,5,0.487036,200.485,collapsed (husk band),0.190879,0.465357,17.1624,91.4396,collapsed (husk band),0.0557281,0.407769,2.97252,98.5173
+V065,variant,tokamak variant 065 (seed 528 sweep),tokamak,False,2,5,0.458634,0.438864,collapsed (husk band),0.0557281,0.132513,0.400272,8.79372,collapsed (husk band),0.0557281,0.0557281,0.393182,10.4092
+V066,variant,tokamak variant 066 (seed 528 sweep),tokamak,False,2,5,0.413056,0.050127,collapsed (husk band),0.0557281,0.191786,0.0172485,65.5904,collapsed (husk band),0.0557281,0.0859845,0.0134524,73.1633
+V067,variant,tokamak variant 067 (seed 528 sweep),tokamak,False,2,5,0.416597,0.229639,collapsed (husk band),0.105843,0.222477,0.0754137,67.1598,collapsed (husk band),0.0557281,0.0576708,0.0478706,79.154
+V068,variant,tokamak variant 068 (seed 528 sweep),tokamak,False,2,5,0.400339,0.00196753,collapsed (husk band),0.0557281,0.135107,0.00149696,23.9166,collapsed (husk band),0.0557281,0.288886,0.0014005,28.8194
+V069,variant,tokamak variant 069 (seed 528 sweep),tokamak,False,1,5,0.423037,10.7789,collapsed (husk band),0.18909,0.461914,1.352,87.457,collapsed (husk band),0.10256,0.435508,0.51009,95.2677
+V070,variant,tokamak variant 070 (seed 528 sweep),tokamak,False,2,5,0.388532,0.00831714,collapsed (husk band),0.148037,0.38217,0.00384958,53.7152,collapsed (husk band),0.0557281,0.365281,0.00239935,71.1517
+V071,variant,tokamak variant 071 (seed 528 sweep),tokamak,False,3,5,0.427469,52.9218,collapsed (husk band),0.0557281,0.353977,8.01712,84.851,collapsed (husk band),0.0557281,0.197279,1.86595,96.4741
+V072,variant,tokamak variant 072 (seed 528 sweep),tokamak,False,2,5,0.488852,24.3546,collapsed (husk band),0.0598922,0.233762,5.7633,76.3359,collapsed (husk band),0.0557281,0.0557281,3.09607,87.2875
+V073,variant,tokamak variant 073 (seed 528 sweep),tokamak,False,3,5,0.429857,0.131176,collapsed (husk band),0.170313,0.45321,0.0722227,44.942,collapsed (husk band),0.0557281,0.403791,0.0537594,59.0172
+V074,variant,tokamak variant 074 (seed 528 sweep),tokamak,False,2,5,0.442469,50.8174,collapsed (husk band),0.142424,0.314342,18.2951,63.9983,collapsed (husk band),0.0557281,0.146161,9.34848,81.6038
+V075,variant,tokamak variant 075 (seed 528 sweep),tokamak,False,3,5,0.400802,0.0436578,collapsed (husk band),0.159018,0.241115,0.0314354,27.996,collapsed (husk band),0.0557281,0.219573,0.0277667,36.3992
+V076,variant,tokamak variant 076 (seed 528 sweep),tokamak,False,2,5,0.401509,0.00192399,collapsed (husk band),0.0557281,0.269715,0.000754077,60.8067,collapsed (husk band),0.0557281,0.224652,0.000496929,74.172
+V077,variant,tokamak variant 077 (seed 528 sweep),tokamak,False,2,5,0.428915,110.846,collapsed (husk band),0.0557281,0.4146,21.6928,80.4298,collapsed (husk band),0.0557281,0.265222,18.6288,83.1939
+V078,variant,tokamak variant 078 (seed 528 sweep),tokamak,False,1,5,0.40198,0.0031623,collapsed (husk band),0.0557281,0.152335,0.00185621,41.302,collapsed (husk band),0.0557281,0.0557281,0.00161348,48.9776
+V079,variant,tokamak variant 079 (seed 528 sweep),tokamak,False,3,5,0.400829,0.00265637,collapsed (husk band),0.0557281,0.1661,0.00095111,64.1952,collapsed (husk band),0.0557281,0.121704,0.00051632,80.563
+V080,variant,tokamak variant 080 (seed 528 sweep),tokamak,False,1,5,0.47843,1.41663,collapsed (husk band),0.108685,0.343471,0.171465,87.8963,collapsed (husk band),0.0557281,0.295778,0.0842658,94.0517
+V081,variant,tokamak variant 081 (seed 528 sweep),tokamak,False,2,5,0.507669,2.84812,collapsed (husk band),0.0557281,0.320689,2.84808,0.00134236,collapsed (husk band),0.0557281,0.137605,2.84808,0.00134236
+V082,variant,tokamak variant 082 (seed 528 sweep),tokamak,False,4,5,0.431133,0.8609,collapsed (husk band),0.0557281,0.221992,0.733246,14.828,collapsed (husk band),0.0557281,0.23241,0.691633,19.6616
+V083,variant,tokamak variant 083 (seed 528 sweep),tokamak,False,3,5,0.403314,0.566294,collapsed (husk band),0.0557281,0.223951,0.186064,67.1435,collapsed (husk band),0.0557281,0.184764,0.103383,81.744
+V084,variant,tokamak variant 084 (seed 528 sweep),tokamak,False,2,5,0.384598,1.50867,collapsed (husk band),0.177824,0.2185,0.618974,58.9722,collapsed (husk band),0.107158,0.148671,0.366784,75.6882
+V085,variant,tokamak variant 085 (seed 528 sweep),tokamak,False,1,5,0.475103,214.212,collapsed (husk band),0.12262,0.444552,23.5763,88.994,collapsed (husk band),0.0557281,0.40736,4.71756,97.7977
+V086,variant,tokamak variant 086 (seed 528 sweep),tokamak,False,1,5,0.399431,0.00225848,collapsed (husk band),0.070355,0.258248,0.000701696,68.9306,collapsed (husk band),0.0557281,0.140218,0.000425759,81.1484
+V087,variant,tokamak variant 087 (seed 528 sweep),tokamak,False,2,5,0.43714,2.80484,collapsed (husk band),0.178386,0.422032,1.18472,57.7617,collapsed (husk band),0.0557281,0.298742,0.738327,73.6766
+V088,variant,tokamak variant 088 (seed 528 sweep),tokamak,False,2,5,0.398412,0.00746532,collapsed (husk band),0.0557281,0.33344,0.00258948,65.3132,collapsed (husk band),0.0557281,0.308204,0.00147845,80.1957
+V089,variant,tokamak variant 089 (seed 528 sweep),tokamak,False,1,5,0.424501,27.0338,collapsed (husk band),0.183919,0.246289,2.45039,90.9358,collapsed (husk band),0.0729469,0.175275,0.883397,96.7322
+V090,variant,tokamak variant 090 (seed 528 sweep),tokamak,False,2,5,0.411827,5.03025,collapsed (husk band),0.0557281,0.207993,2.14569,57.3443,collapsed (husk band),0.0557281,0.195663,1.24655,75.219
+V091,variant,tokamak variant 091 (seed 528 sweep),tokamak,False,2,5,0.389327,0.00289378,collapsed (husk band),0.173048,0.300417,0.00127987,55.7715,collapsed (husk band),0.084435,0.185917,0.000806547,72.1283
+V092,variant,tokamak variant 092 (seed 528 sweep),tokamak,False,1,5,0.402058,0.0151255,collapsed (husk band),0.111337,0.32679,0.0117679,22.1986,collapsed (husk band),0.0557281,0.302471,0.0111764,26.1091
+V093,variant,tokamak variant 093 (seed 528 sweep),tokamak,False,4,5,0.527486,11.9436,collapsed (husk band),0.0557281,0.46064,8.0888,32.2751,collapsed (husk band),0.0557281,0.276575,6.70557,43.8565
+V094,variant,tokamak variant 094 (seed 528 sweep),tokamak,False,2,5,0.402349,0.00720949,collapsed (husk band),0.0557281,0.267897,0.00463611,35.6944,collapsed (husk band),0.0557281,0.121756,0.00403269,44.0642
+V095,variant,tokamak variant 095 (seed 528 sweep),tokamak,False,2,5,0.428162,11.7038,collapsed (husk band),0.0557281,0.312641,5.45211,53.4157,collapsed (husk band),0.0557281,0.133898,3.66101,68.7194
+V096,variant,tokamak variant 096 (seed 528 sweep),tokamak,False,3,5,0.403954,0.280986,collapsed (husk band),0.0643522,0.221453,0.0983975,64.9814,collapsed (husk band),0.0557281,0.172944,0.0613801,78.1555
+V097,variant,tokamak variant 097 (seed 528 sweep),tokamak,False,3,5,0.415543,42.9138,collapsed (husk band),0.0836787,0.376602,6.07992,85.8322,collapsed (husk band),0.0557281,0.312387,2.20882,94.8529
+V098,variant,tokamak variant 098 (seed 528 sweep),tokamak,False,2,5,0.422525,8.28331,collapsed (husk band),0.193408,0.260661,2.91894,64.7612,collapsed (husk band),0.117559,0.190363,1.66656,79.8805
+V099,variant,tokamak variant 099 (seed 528 sweep),tokamak,False,2,5,0.400057,0.000974475,collapsed (husk band),0.0557281,0.255444,0.000935799,3.96886,collapsed (husk band),0.0557281,0.21455,0.00092881,4.68606
+V100,variant,tokamak variant 100 (seed 528 sweep),tokamak,False,2,5,0.383363,0.00385731,collapsed (husk band),0.174283,0.417704,0.00150205,61.0596,collapsed (husk band),0.102526,0.378685,0.000870502,77.4324
+V101,variant,tokamak variant 101 (seed 528 sweep),tokamak,False,2,5,0.3936,0.0047645,collapsed (husk band),0.175175,0.36226,0.00254927,46.4945,collapsed (husk band),0.0816668,0.320297,0.00187155,60.7188
+V102,variant,tokamak variant 102 (seed 528 sweep),tokamak,False,3,5,0.400941,0.0353449,collapsed (husk band),0.0853506,0.269373,0.0120602,65.8786,collapsed (husk band),0.0557281,0.228637,0.00708438,79.9564
+V103,variant,tokamak variant 103 (seed 528 sweep),tokamak,True,3,5,0.557987,281.468,collapsed (husk band),0.0557281,0.345056,28.8984,89.733,collapsed (husk band),0.0557281,0.229906,17.9741,93.6142
+V104,variant,tokamak variant 104 (seed 528 sweep),tokamak,False,4,5,0.542195,3.17624,collapsed (husk band),0.0557281,0.297228,3.05937,3.67946,collapsed (husk band),0.0557281,0.310241,3.01555,5.05918
+V105,variant,tokamak variant 105 (seed 528 sweep),tokamak,False,3,5,0.403572,0.0419197,collapsed (husk band),0.0958988,0.335341,0.0150615,64.0706,collapsed (husk band),0.0557281,0.267168,0.00901691,78.4901
+V106,variant,tokamak variant 106 (seed 528 sweep),tokamak,False,4,5,0.421529,1.37996,collapsed (husk band),0.188017,0.237397,0.506086,63.326,collapsed (husk band),0.0557281,0.233813,0.326567,76.335
+V107,variant,tokamak variant 107 (seed 528 sweep),tokamak,False,0,5,0.407143,0.371729,collapsed (husk band),0.0557281,0.147271,0.0945029,74.5775,collapsed (husk band),0.0557281,0.0557281,0.0649886,82.5172
+V108,variant,tokamak variant 108 (seed 528 sweep),tokamak,False,3,5,0.38612,0.000375131,collapsed (husk band),0.154702,0.267232,0.000304787,18.7519,collapsed (husk band),0.0557281,0.0769543,0.000283253,24.4924
+V109,variant,tokamak variant 109 (seed 528 sweep),tokamak,False,4,5,0.456167,0.427776,collapsed (husk band),0.0557281,0.368658,0.425491,0.534139,collapsed (husk band),0.0557281,0.222024,0.424665,0.727212
+V110,variant,tokamak variant 110 (seed 528 sweep),tokamak,False,1,5,0.400688,0.105593,collapsed (husk band),0.0557281,0.243146,0.0372104,64.7607,collapsed (husk band),0.0557281,0.156292,0.0213184,79.8108
+V111,variant,tokamak variant 111 (seed 528 sweep),tokamak,False,3,5,0.407012,18.2992,collapsed (husk band),0.0891819,0.180427,4.73686,74.1144,collapsed (husk band),0.0557281,0.262796,1.97581,89.2027
+V112,variant,tokamak variant 112 (seed 528 sweep),tokamak,False,3,5,0.405129,0.0291116,collapsed (husk band),0.0557281,0.30133,0.013238,54.5266,collapsed (husk band),0.0557281,0.226744,0.00941472,67.6599
+V113,variant,tokamak variant 113 (seed 528 sweep),tokamak,False,3,5,0.406339,0.169329,collapsed (husk band),0.0557281,0.247907,0.0558743,67.0025,collapsed (husk band),0.0557281,0.191874,0.0296505,82.4894
+V114,variant,tokamak variant 114 (seed 528 sweep),tokamak,False,3,5,0.515501,39.1484,collapsed (husk band),0.0557281,0.528146,39.1461,0.00580177,collapsed (husk band),0.0557281,0.0557281,39.1458,0.00662739
+V115,variant,tokamak variant 115 (seed 528 sweep),tokamak,False,1,5,0.449455,0.956442,collapsed (husk band),0.10418,0.269108,0.910133,4.84173,collapsed (husk band),0.0557281,0.238545,0.905578,5.31797
+V116,variant,tokamak variant 116 (seed 528 sweep),tokamak,False,1,5,0.395119,0.290937,collapsed (husk band),0.1502,0.208689,0.0783755,73.061,collapsed (husk band),0.0557281,0.168772,0.0386747,86.7068
+V117,variant,tokamak variant 117 (seed 528 sweep),tokamak,False,3,5,0.406943,0.27551,collapsed (husk band),0.127059,0.309865,0.106017,61.5199,collapsed (husk band),0.0557281,0.269313,0.058948,78.6041
+V118,variant,tokamak variant 118 (seed 528 sweep),tokamak,False,3,5,0.430948,0.996108,collapsed (husk band),0.193027,0.502778,0.457492,54.072,collapsed (husk band),0.0674127,0.491214,0.310543,68.8244
+V119,variant,tokamak variant 119 (seed 528 sweep),tokamak,False,3,5,0.412094,0.0482908,collapsed (husk band),0.0886661,0.226741,0.0255338,47.1249,collapsed (husk band),0.0557281,0.191038,0.0232238,51.9085
+V120,variant,tokamak variant 120 (seed 528 sweep),tokamak,True,3,5,0.555814,2.09036,collapsed (husk band),0.0557281,0.378686,0.910103,56.4619,collapsed (husk band),0.0557281,0.322647,0.783798,62.5041
+V121,variant,tokamak variant 121 (seed 528 sweep),tokamak,False,1,5,0.426562,0.160888,collapsed (husk band),0.0557281,0.206405,0.0777815,51.6548,collapsed (husk band),0.0557281,0.106197,0.0602254,62.5669
+V122,variant,tokamak variant 122 (seed 528 sweep),tokamak,False,1,5,0.399985,0.00874021,collapsed (husk band),0.0557281,0.266492,0.00264732,69.7111,collapsed (husk band),0.0557281,0.189846,0.00135176,84.534
+V123,variant,tokamak variant 123 (seed 528 sweep),tokamak,False,2,5,0.382101,0.000422481,collapsed (husk band),0.173763,0.211824,0.000216312,48.7996,collapsed (husk band),0.0557281,0.116895,0.000152042,64.0121
+V124,variant,tokamak variant 124 (seed 528 sweep),tokamak,False,3,5,0.391808,0.00287143,collapsed (husk band),0.163653,0.220253,0.00272968,4.93649,collapsed (husk band),0.0557281,0.173848,0.00269043,6.3034
+V125,variant,tokamak variant 125 (seed 528 sweep),tokamak,False,2,5,0.403474,0.960415,collapsed (husk band),0.157312,0.28051,0.394393,58.9352,collapsed (husk band),0.0557281,0.216635,0.219488,77.1466
+V126,variant,tokamak variant 126 (seed 528 sweep),tokamak,False,2,5,0.391299,0.00322042,collapsed (husk band),0.163238,0.385401,0.00129467,59.798,collapsed (husk band),0.0557281,0.347655,0.000697144,78.3524
+V127,variant,tokamak variant 127 (seed 528 sweep),tokamak,False,2,5,0.507227,84.9129,collapsed (husk band),0.0557281,0.354059,9.62086,88.6697,collapsed (husk band),0.0557281,0.335114,5.21148,93.8626
+V128,variant,tokamak variant 128 (seed 528 sweep),tokamak,False,2,5,0.473299,15.547,collapsed (husk band),0.188951,0.296646,3.2864,78.8615,collapsed (husk band),0.0557281,0.255237,2.66335,82.869
+V129,variant,tokamak variant 129 (seed 528 sweep),tokamak,False,2,5,0.391782,0.0350702,collapsed (husk band),0.170618,0.377434,0.0206379,41.1528,collapsed (husk band),0.0557281,0.35648,0.0160819,54.1437
+V130,variant,tokamak variant 130 (seed 528 sweep),tokamak,False,1,5,0.45775,1.97435,collapsed (husk band),0.0980956,0.380538,1.16608,40.9384,collapsed (husk band),0.0557281,0.336953,1.12815,42.8599
+V131,variant,tokamak variant 131 (seed 528 sweep),tokamak,False,2,5,0.429227,0.118031,collapsed (husk band),0.196019,0.364158,0.0784085,33.5695,collapsed (husk band),0.120315,0.315109,0.0669031,43.3173
+V132,variant,tokamak variant 132 (seed 528 sweep),tokamak,False,3,5,0.435979,14.6264,collapsed (husk band),0.192927,0.487662,4.00396,72.6251,collapsed (husk band),0.0864382,0.441123,2.30448,84.2444
+V133,variant,tokamak variant 133 (seed 528 sweep),tokamak,False,2,5,0.465941,61.9758,collapsed (husk band),0.0557281,0.310932,8.29034,86.6233,collapsed (husk band),0.0557281,0.259984,2.97564,95.1987
+V134,variant,tokamak variant 134 (seed 528 sweep),tokamak,True,4,5,0.558862,69.6257,collapsed (husk band),0.0557281,0.45168,67.8851,2.49998,collapsed (husk band),0.0557281,0.0557281,67.5823,2.93484
+V135,variant,tokamak variant 135 (seed 528 sweep),tokamak,False,1,5,0.426794,0.166622,collapsed (husk band),0.127549,0.312242,0.151962,8.798,collapsed (husk band),0.0557281,0.273644,0.148696,10.7586
+V136,variant,tokamak variant 136 (seed 528 sweep),tokamak,False,3,5,0.400329,3.45913e-05,collapsed (husk band),0.0557281,0.316662,3.35413e-05,3.03557,collapsed (husk band),0.0557281,0.283659,3.33346e-05,3.63305
+V137,variant,tokamak variant 137 (seed 528 sweep),tokamak,False,3,5,0.394909,4.09048e-05,collapsed (husk band),0.114884,0.286142,4.03457e-05,1.36691,collapsed (husk band),0.0557281,0.240692,4.02081e-05,1.70317
+V138,variant,tokamak variant 138 (seed 528 sweep),tokamak,False,1,5,0.400779,0.00026343,collapsed (husk band),0.0557281,0.302903,0.000243959,7.39128,collapsed (husk band),0.0557281,0.203306,0.000239921,8.92419
+V139,variant,tokamak variant 139 (seed 528 sweep),tokamak,False,4,5,0.509009,28.2089,collapsed (husk band),0.0557281,0.446401,27.7862,1.4986,collapsed (husk band),0.0557281,0.272822,27.6496,1.98279
+V140,variant,tokamak variant 140 (seed 528 sweep),tokamak,False,3,5,0.400563,0.000283626,collapsed (husk band),0.0557281,0.261054,0.000235051,17.1264,collapsed (husk band),0.0557281,0.156089,0.000224022,21.0151
+V141,variant,tokamak variant 141 (seed 528 sweep),tokamak,False,3,5,0.39079,0.075857,collapsed (husk band),0.0998168,0.390154,0.0302928,60.066,collapsed (husk band),0.0557281,0.385093,0.0203241,73.2074
+V142,variant,tokamak variant 142 (seed 528 sweep),tokamak,False,2,5,0.501054,2497.88,collapsed (husk band),0.0557281,0.19327,169.553,93.2122,collapsed (husk band),0.0557281,0.252122,52.6219,97.8933
+V143,variant,tokamak variant 143 (seed 528 sweep),tokamak,False,1,5,0.492215,322.876,collapsed (husk band),0.0557281,0.384603,17.9353,94.4451,collapsed (husk band),0.0557281,0.281783,2.68123,99.1696
+V144,variant,tokamak variant 144 (seed 528 sweep),tokamak,False,2,5,0.378486,0.00222879,collapsed (husk band),0.175425,0.377542,0.00108963,51.111,collapsed (husk band),0.104543,0.22385,0.000726694,67.3952
+V145,variant,tokamak variant 145 (seed 528 sweep),tokamak,False,1,5,0.407762,0.351119,collapsed (husk band),0.0557281,0.24491,0.133596,61.9513,collapsed (husk band),0.0557281,0.0557281,0.0915721,73.9199
+V146,variant,tokamak variant 146 (seed 528 sweep),tokamak,False,2,5,0.416023,13.7717,collapsed (husk band),0.158952,0.291572,3.91988,71.5367,collapsed (husk band),0.0557281,0.249225,2.25791,83.6047
+V147,variant,tokamak variant 147 (seed 528 sweep),tokamak,False,2,5,0.494956,4.90798,collapsed (husk band),0.224036,0.569947,1.49246,69.5911,collapsed (husk band),0.144066,0.540484,1.03883,78.8338
+V148,variant,tokamak variant 148 (seed 528 sweep),tokamak,True,3,5,0.606231,22.3519,collapsed (husk band),0.0557281,0.523395,22.212,0.625836,collapsed (husk band),0.0557281,0.0557281,22.1913,0.718549
+V149,variant,tokamak variant 149 (seed 528 sweep),tokamak,False,3,5,0.467496,289.151,collapsed (husk band),0.0557281,0.447595,25.7971,91.0783,collapsed (husk band),0.0557281,0.440194,15.789,94.5395
+V150,variant,tokamak variant 150 (seed 528 sweep),tokamak,False,3,5,0.39822,0.00108637,collapsed (husk band),0.121545,0.256716,0.00100133,7.8282,collapsed (husk band),0.0557281,0.201431,0.000979377,9.84906
+V151,variant,tokamak variant 151 (seed 528 sweep),tokamak,False,2,5,0.427205,13.7136,collapsed (husk band),0.0659172,0.216328,4.04875,70.4764,collapsed (husk band),0.0557281,0.190787,2.25341,83.568
+V152,variant,tokamak variant 152 (seed 528 sweep),tokamak,False,2,5,0.393643,0.0288914,collapsed (husk band),0.0557281,0.349468,0.0187721,35.0251,collapsed (husk band),0.0557281,0.245086,0.0164077,43.2091
+V153,variant,tokamak variant 153 (seed 528 sweep),tokamak,False,2,5,0.392934,0.000333184,collapsed (husk band),0.148924,0.200401,0.000234513,29.6146,collapsed (husk band),0.0557281,0.0825784,0.000203015,39.0683
+V154,variant,tokamak variant 154 (seed 528 sweep),tokamak,False,2,5,0.424906,0.977324,collapsed (husk band),0.190815,0.464389,0.223918,77.0886,collapsed (husk band),0.110955,0.431219,0.127342,86.9704
+V155,variant,tokamak variant 155 (seed 528 sweep),tokamak,False,2,5,0.438926,0.580262,collapsed (husk band),0.0557281,0.349427,0.552038,4.86409,collapsed (husk band),0.0557281,0.245646,0.546102,5.88713
+V156,variant,tokamak variant 156 (seed 528 sweep),tokamak,False,3,5,0.415715,152.32,collapsed (husk band),0.0740129,0.435386,19.3556,87.2928,collapsed (husk band),0.0557281,0.411229,5.09573,96.6546
+V157,variant,tokamak variant 157 (seed 528 sweep),tokamak,False,1,5,0.396629,1.55948,collapsed (husk band),0.184446,0.394897,0.374595,75.9796,collapsed (husk band),0.117388,0.323673,0.12721,91.8428
+V158,variant,tokamak variant 158 (seed 528 sweep),tokamak,False,2,5,0.382122,0.107022,collapsed (husk band),0.174666,0.280551,0.0442607,58.6434,collapsed (husk band),0.102706,0.23145,0.0259957,75.71
+V159,variant,tokamak variant 159 (seed 528 sweep),tokamak,False,2,5,0.414725,0.0496783,collapsed (husk band),0.0557281,0.144029,0.0167047,66.3742,collapsed (husk band),0.0557281,0.0557281,0.0109651,77.9278
+V160,variant,tokamak variant 160 (seed 528 sweep),tokamak,False,4,5,0.480291,44.0763,collapsed (husk band),0.0557281,0.357206,9.71381,77.9614,collapsed (husk band),0.0557281,0.2631,6.06462,86.2406
+V161,variant,tokamak variant 161 (seed 528 sweep),tokamak,False,3,5,0.408435,0.0102466,collapsed (husk band),0.0557281,0.176855,0.00910798,11.112,collapsed (husk band),0.0557281,0.0665739,0.00884055,13.7219
+V162,variant,tokamak variant 162 (seed 528 sweep),tokamak,False,3,5,0.389105,0.0111402,collapsed (husk band),0.178726,0.385383,0.0105745,5.07822,collapsed (husk band),0.1075,0.29102,0.0104071,6.58089
+V163,variant,tokamak variant 163 (seed 528 sweep),tokamak,False,3,5,0.517503,33.3345,collapsed (husk band),0.0557281,0.352082,32.4665,2.604,collapsed (husk band),0.0557281,0.0557281,32.1807,3.46123
+V164,variant,tokamak variant 164 (seed 528 sweep),tokamak,False,3,5,0.432396,0.814566,collapsed (husk band),0.0557281,0.217667,0.782293,3.96192,collapsed (husk band),0.0557281,0.342024,0.770549,5.40372
+V165,variant,tokamak variant 165 (seed 528 sweep),tokamak,False,1,5,0.39667,0.0223255,collapsed (husk band),0.116909,0.344319,0.0140549,37.0459,collapsed (husk band),0.0557281,0.314772,0.0119134,46.6377
+V166,variant,tokamak variant 166 (seed 528 sweep),tokamak,False,1,5,0.428987,18.9214,collapsed (husk band),0.0557281,0.289535,4.40213,76.7346,collapsed (husk band),0.0557281,0.241376,2.39984,87.3167
+V167,variant,tokamak variant 167 (seed 528 sweep),tokamak,False,3,5,0.399201,0.00151069,collapsed (husk band),0.0557281,0.247764,0.000620206,58.9455,collapsed (husk band),0.0557281,0.191302,0.000474225,68.6087
+V168,variant,tokamak variant 168 (seed 528 sweep),tokamak,False,2,5,0.390231,0.131322,collapsed (husk band),0.178962,0.251731,0.0590442,55.0385,collapsed (husk band),0.104967,0.196815,0.0390329,70.2769
+V169,variant,tokamak variant 169 (seed 528 sweep),tokamak,False,2,5,0.484634,0.334543,collapsed (husk band),0.129106,0.241906,0.151614,54.6803,collapsed (husk band),0.0557281,0.232175,0.101732,69.5907
+V170,variant,tokamak variant 170 (seed 528 sweep),tokamak,False,2,5,0.429658,58.2142,collapsed (husk band),0.115527,0.21704,13.183,77.3544,collapsed (husk band),0.0557281,0.0557281,4.95516,91.4881
+V171,variant,tokamak variant 171 (seed 528 sweep),tokamak,False,1,5,0.512824,661.666,collapsed (husk band),0.0710186,0.317382,36.2862,94.5159,collapsed (husk band),0.0557281,0.283642,8.7172,98.6825
+V172,variant,tokamak variant 172 (seed 528 sweep),tokamak,False,2,5,0.40055,0.00720986,collapsed (husk band),0.0557281,0.229507,0.0026705,62.9604,collapsed (husk band),0.0557281,0.149544,0.0018388,74.496
+V173,variant,tokamak variant 173 (seed 528 sweep),tokamak,False,2,5,0.446934,447.225,collapsed (husk band),0.0557281,0.238557,56.1151,87.4526,collapsed (husk band),0.0557281,0.236957,24.5006,94.5216
+V174,variant,tokamak variant 174 (seed 528 sweep),tokamak,False,1,5,0.411309,2.65672,collapsed (husk band),0.13591,0.392457,0.814534,69.3406,collapsed (husk band),0.0557281,0.351757,0.631781,76.2195
+V175,variant,tokamak variant 175 (seed 528 sweep),tokamak,False,3,5,0.404097,0.102673,collapsed (husk band),0.0557281,0.288669,0.0345378,66.3615,collapsed (husk band),0.0557281,0.211369,0.0196009,80.9095
+V176,variant,tokamak variant 176 (seed 528 sweep),tokamak,False,1,5,0.400016,0.00365387,collapsed (husk band),0.0557281,0.291902,0.00148038,59.4847,collapsed (husk band),0.0557281,0.244912,0.00114228,68.7377
+V177,variant,tokamak variant 177 (seed 528 sweep),tokamak,False,3,5,0.448058,332.784,collapsed (husk band),0.0557281,0.301002,70.3219,78.8686,collapsed (husk band),0.0557281,0.28496,34.289,89.6963
+V178,variant,tokamak variant 178 (seed 528 sweep),tokamak,False,2,5,0.416382,33.7383,collapsed (husk band),0.14747,0.209406,12.5771,62.7217,collapsed (husk band),0.0557281,0.160409,6.35598,81.1609
+V179,variant,tokamak variant 179 (seed 528 sweep),tokamak,False,3,5,0.377298,0.0013617,collapsed (husk band),0.16971,0.25771,0.0013617,1.46761e-06,collapsed (husk band),0.0557281,0.246968,0.0013617,3.15481e-06
+V180,variant,tokamak variant 180 (seed 528 sweep),tokamak,False,2,5,0.398785,0.000336643,collapsed (husk band),0.0557281,0.272556,0.000206539,38.6474,collapsed (husk band),0.0557281,0.155161,0.000176997,47.4229
+V181,variant,tokamak variant 181 (seed 528 sweep),tokamak,False,3,5,0.396282,0.0370044,collapsed (husk band),0.109988,0.228715,0.0150804,59.2471,collapsed (husk band),0.0557281,0.0557281,0.0087751,76.2863
+V182,variant,tokamak variant 182 (seed 528 sweep),tokamak,False,4,5,0.497638,24.4641,collapsed (husk band),0.0557281,0.422426,4.20248,82.8219,collapsed (husk band),0.0557281,0.238749,3.24157,86.7497
+V183,variant,tokamak variant 183 (seed 528 sweep),tokamak,False,2,5,0.413838,0.0894264,collapsed (husk band),0.0557281,0.303021,0.0371709,58.434,collapsed (husk band),0.0557281,0.203042,0.0245635,72.5322
+V184,variant,tokamak variant 184 (seed 528 sweep),tokamak,False,3,5,0.40157,0.0513332,collapsed (husk band),0.0557281,0.228639,0.0178918,65.1457,collapsed (husk band),0.0557281,0.136788,0.00903605,82.3973
+V185,variant,tokamak variant 185 (seed 528 sweep),tokamak,False,1,5,0.420988,3.40892,collapsed (husk band),0.0557281,0.308582,0.33842,90.0725,collapsed (husk band),0.0557281,0.250898,0.0692041,97.9699
+V186,variant,tokamak variant 186 (seed 528 sweep),tokamak,False,2,5,0.466651,16.6818,collapsed (husk band),0.1024,0.344369,1.71558,89.7159,collapsed (husk band),0.0557281,0.302063,0.691318,95.8559
+V187,variant,tokamak variant 187 (seed 528 sweep),tokamak,False,1,5,0.387831,0.0109317,collapsed (husk band),0.173707,0.206734,0.00495569,54.667,collapsed (husk band),0.0955859,0.141757,0.00335763,69.2855
+V188,variant,tokamak variant 188 (seed 528 sweep),tokamak,False,4,5,0.466867,2.31321,collapsed (husk band),0.0557281,0.359409,1.08371,53.1511,collapsed (husk band),0.0557281,0.0557281,0.917697,60.3279
+V189,variant,tokamak variant 189 (seed 528 sweep),tokamak,False,2,5,0.377624,9.42425e-05,collapsed (husk band),0.175078,0.205673,4.63782e-05,50.7884,collapsed (husk band),0.107874,0.142192,3.19839e-05,66.0621
+V190,variant,tokamak variant 190 (seed 528 sweep),tokamak,False,2,5,0.402541,0.0218606,collapsed (husk band),0.141899,0.372287,0.0179371,17.9481,collapsed (husk band),0.0557281,0.215568,0.0167116,23.554
+V191,variant,stellarator variant 001 (seed 528 sweep),stellarator,False,0,2,0.399554,0.00492219,collapsed (husk band),0.0557281,0.20054,0.00169351,65.5944,collapsed (husk band),0.0557281,0.0557281,0.00100045,79.6747
+V192,variant,stellarator variant 002 (seed 528 sweep),stellarator,False,0,2,0.396096,0.00802425,collapsed (husk band),0.120604,0.33694,0.00102441,87.2336,collapsed (husk band),0.0557281,0.296924,0.000287095,96.4222
+V193,variant,stellarator variant 003 (seed 528 sweep),stellarator,False,0,2,0.398478,1.48165e-05,collapsed (husk band),0.0557281,0.244727,1.45934e-05,1.50531,collapsed (husk band),0.0557281,0.201356,1.45613e-05,1.7224
+V194,variant,stellarator variant 004 (seed 528 sweep),stellarator,False,0,2,0.404979,0.363707,collapsed (husk band),0.0672054,0.224492,0.0504478,86.1295,collapsed (husk band),0.0557281,0.188612,0.0202223,94.44
+V195,variant,stellarator variant 005 (seed 528 sweep),stellarator,False,0,2,0.405997,1.88253,collapsed (husk band),0.126777,0.303238,0.431326,77.088,collapsed (husk band),0.0557281,0.269617,0.0790069,95.8031
+V196,variant,stellarator variant 006 (seed 528 sweep),stellarator,False,0,2,0.394728,0.000629479,collapsed (husk band),0.141544,0.238023,0.000453328,27.9836,collapsed (husk band),0.0557281,0.178817,0.000397794,36.8058
+V197,variant,stellarator variant 007 (seed 528 sweep),stellarator,False,1,2,0.456449,17.6152,collapsed (husk band),0.0557281,0.386609,1.07353,93.9056,collapsed (husk band),0.0557281,0.363798,0.325589,98.1517
+V198,variant,stellarator variant 008 (seed 528 sweep),stellarator,False,0,2,0.400476,0.00529947,collapsed (husk band),0.0557281,0.189769,0.00527167,0.524515,collapsed (husk band),0.0557281,0.0557281,0.00526808,0.592326
+V199,variant,stellarator variant 009 (seed 528 sweep),stellarator,False,0,2,0.402291,0.000246918,collapsed (husk band),0.0557281,0.322814,0.000246918,0,collapsed (husk band),0.0557281,0.235734,0.000246918,0
+V200,variant,stellarator variant 010 (seed 528 sweep),stellarator,False,0,2,0.375549,2.3306e-05,collapsed (husk band),0.175792,0.492319,2.3306e-05,0,collapsed (husk band),0.111775,0.484297,2.3306e-05,0
+V201,variant,stellarator variant 011 (seed 528 sweep),stellarator,False,0,2,0.393637,0.0210419,collapsed (husk band),0.14626,0.182897,0.0210063,0.169344,collapsed (husk band),0.0557281,0.0952222,0.0209939,0.227921
+V202,variant,stellarator variant 012 (seed 528 sweep),stellarator,False,0,2,0.399318,8.8172,collapsed (husk band),0.16301,0.406917,1.95192,77.8624,collapsed (husk band),0.0557281,0.389666,0.316138,96.4145
+V203,variant,stellarator variant 013 (seed 528 sweep),stellarator,False,0,2,0.377722,0.00411414,collapsed (husk band),0.176242,0.249431,0.00408057,0.815805,collapsed (husk band),0.109006,0.190346,0.00407055,1.05951
+V204,variant,stellarator variant 014 (seed 528 sweep),stellarator,False,0,2,0.378284,1.30142e-05,collapsed (husk band),0.175682,0.214887,1.29943e-05,0.153254,collapsed (husk band),0.106644,0.14998,1.29891e-05,0.193073
+V205,variant,stellarator variant 015 (seed 528 sweep),stellarator,False,0,2,0.398598,0.00317897,collapsed (husk band),0.0557281,0.275807,0.00317897,0,collapsed (husk band),0.0557281,0.216634,0.00317897,0
+V206,variant,stellarator variant 016 (seed 528 sweep),stellarator,False,0,2,0.390129,2.13546e-06,collapsed (husk band),0.160493,0.324997,1.9375e-06,9.27009,collapsed (husk band),0.0557281,0.225889,1.87798e-06,12.0576
+V207,variant,stellarator variant 017 (seed 528 sweep),stellarator,False,0,2,0.399291,0.0152382,collapsed (husk band),0.0557281,0.274899,0.00479198,68.5529,collapsed (husk band),0.0557281,0.19184,0.00306973,79.8551
+V208,variant,stellarator variant 018 (seed 528 sweep),stellarator,False,0,2,0.388262,0.000143945,collapsed (husk band),0.170969,0.251456,0.000143945,0,collapsed (husk band),0.0695754,0.200321,0.000143945,0
+V209,variant,stellarator variant 019 (seed 528 sweep),stellarator,False,0,2,0.399641,0.021924,collapsed (husk band),0.0557281,0.281492,0.0117035,46.6177,collapsed (husk band),0.0557281,0.223166,0.00987897,54.9399
+V210,variant,stellarator variant 020 (seed 528 sweep),stellarator,False,0,2,0.39614,18.5567,collapsed (husk band),0.164935,0.298017,1.3739,92.5962,collapsed (husk band),0.0557281,0.198037,0.320314,98.2739
+V211,variant,stellarator variant 021 (seed 528 sweep),stellarator,False,0,2,0.398567,6.49234e-07,collapsed (husk band),0.0557281,0.319204,4.2293e-07,34.8572,collapsed (husk band),0.0557281,0.275329,3.84741e-07,40.7392
+V212,variant,stellarator variant 022 (seed 528 sweep),stellarator,False,0,2,0.399411,1.7101e-05,collapsed (husk band),0.0643267,0.310133,8.22093e-06,51.9272,collapsed (husk band),0.0557281,0.243889,6.19142e-06,63.795
+V213,variant,stellarator variant 023 (seed 528 sweep),stellarator,False,0,2,0.404733,2.40924,collapsed (husk band),0.0580118,0.25718,0.221824,90.7928,collapsed (husk band),0.0557281,0.146686,0.0546711,97.7308
+V214,variant,stellarator variant 024 (seed 528 sweep),stellarator,False,0,2,0.38103,0.000436306,collapsed (husk band),0.175669,0.34701,8.57209e-05,80.353,collapsed (husk band),0.104589,0.299647,3.68058e-05,91.5642
+V215,variant,stellarator variant 025 (seed 528 sweep),stellarator,False,0,2,0.388998,9.19681e-06,collapsed (husk band),0.166305,0.265656,6.13682e-06,33.2723,collapsed (husk band),0.0566017,0.216203,5.18215e-06,43.6527
+V216,variant,stellarator variant 026 (seed 528 sweep),stellarator,False,1,2,0.483707,50.8883,collapsed (husk band),0.0557281,0.309474,9.85719,80.6298,collapsed (husk band),0.0557281,0.300408,4.16113,91.823
+V217,variant,stellarator variant 027 (seed 528 sweep),stellarator,False,0,2,0.375359,8.67297e-06,collapsed (husk band),0.176222,0.225558,8.67297e-06,0,collapsed (husk band),0.110997,0.164562,8.67297e-06,0
+V218,variant,stellarator variant 028 (seed 528 sweep),stellarator,False,0,2,0.397499,2.1371e-06,collapsed (husk band),0.103532,0.34316,1.29868e-06,39.2316,collapsed (husk band),0.0557281,0.307763,1.13694e-06,46.7999
+V219,variant,stellarator variant 029 (seed 528 sweep),stellarator,False,0,2,0.396718,5.36864e-05,collapsed (husk band),0.112412,0.299626,5.36864e-05,0,collapsed (husk band),0.0557281,0.27125,5.36864e-05,0
+V220,variant,stellarator variant 030 (seed 528 sweep),stellarator,False,0,2,0.390029,0.0776702,collapsed (husk band),0.180775,0.459299,0.0190754,75.4405,collapsed (husk band),0.110098,0.445932,0.00674208,91.3196
+V221,variant,stellarator variant 031 (seed 528 sweep),stellarator,False,0,2,0.402082,0.00013582,collapsed (husk band),0.0557281,0.294922,5.40239e-05,60.224,collapsed (husk band),0.0557281,0.204718,3.78091e-05,72.1624
+V222,variant,stellarator variant 032 (seed 528 sweep),stellarator,False,0,2,0.379824,0.00118033,collapsed (husk band),0.174765,0.286275,0.000245429,79.2068,collapsed (husk band),0.105155,0.229784,0.000163229,86.1709
+V223,variant,stellarator variant 033 (seed 528 sweep),stellarator,False,0,2,0.379417,0.00203774,collapsed (husk band),0.179285,0.200468,0.00189887,6.81458,collapsed (husk band),0.112372,0.136595,0.00184406,9.50462
+V224,variant,stellarator variant 034 (seed 528 sweep),stellarator,False,0,2,0.421329,0.0182028,collapsed (husk band),0.0557281,0.221469,0.00787954,56.7125,collapsed (husk band),0.0557281,0.205693,0.00573164,68.5123
+V225,variant,stellarator variant 035 (seed 528 sweep),stellarator,False,0,2,0.405353,3.70266,collapsed (husk band),0.0557281,0.20892,0.250528,93.2339,collapsed (husk band),0.0557281,0.0557281,0.0790072,97.8662
+V226,variant,stellarator variant 036 (seed 528 sweep),stellarator,False,0,2,0.400099,0.000363919,collapsed (husk band),0.0557281,0.283952,0.000162638,55.3092,collapsed (husk band),0.0557281,0.226017,0.00011525,68.3309
+V227,variant,stellarator variant 037 (seed 528 sweep),stellarator,False,0,2,0.398145,0.000105917,collapsed (husk band),0.100474,0.341186,6.85672e-05,35.2633,collapsed (husk band),0.0557281,0.303726,6.17475e-05,41.7021
+V228,variant,stellarator variant 038 (seed 528 sweep),stellarator,False,0,2,0.383749,0.000236152,collapsed (husk band),0.17343,0.379137,0.000149806,36.5639,collapsed (husk band),0.0953585,0.346081,0.000121942,48.3629
+V229,variant,stellarator variant 039 (seed 528 sweep),stellarator,False,0,2,0.393393,0.00273898,collapsed (husk band),0.100027,0.245608,0.00270016,1.41747,collapsed (husk band),0.0557281,0.225204,0.00268798,1.86196
+V230,variant,stellarator variant 040 (seed 528 sweep),stellarator,False,0,2,0.378222,0.0432356,collapsed (husk band),0.177435,0.242376,0.0432171,0.0427892,collapsed (husk band),0.111356,0.174846,0.0432135,0.0511841
+V231,variant,stellarator variant 041 (seed 528 sweep),stellarator,False,1,2,0.398012,0.000348047,collapsed (husk band),0.0922525,0.328257,0.000126223,63.7339,collapsed (husk band),0.0557281,0.276983,8.50363e-05,75.5676
+V232,variant,stellarator variant 042 (seed 528 sweep),stellarator,False,0,2,0.404058,0.228853,collapsed (husk band),0.0557281,0.219841,0.0231084,89.9025,collapsed (husk band),0.0557281,0.104427,0.0135248,94.0902
+V233,variant,stellarator variant 043 (seed 528 sweep),stellarator,False,1,2,0.400177,0.0056086,collapsed (husk band),0.0557281,0.289685,0.00207454,63.0114,collapsed (husk band),0.0557281,0.224866,0.00107842,80.772
+V234,variant,stellarator variant 044 (seed 528 sweep),stellarator,False,0,2,0.409281,2.52734,collapsed (husk band),0.0557281,0.243854,2.53348,-0.242967,collapsed (husk band),0.0557281,0.197411,1.98893,21.3034
+V235,variant,stellarator variant 045 (seed 528 sweep),stellarator,False,0,2,0.398597,8.28469e-05,collapsed (husk band),0.0557281,0.336715,4.8515e-05,41.4401,collapsed (husk band),0.0557281,0.309756,4.14696e-05,49.9442
+V236,variant,icf variant 001 (seed 528 sweep),icf,False,0,1,0.532476,2.24165e-05,collapsed (husk band),0.303014,0.465204,1.3365e-05,40.3789,collapsed (husk band),0.176363,0.427476,9.41551e-06,57.9974
+V237,variant,icf variant 002 (seed 528 sweep),icf,False,0,1,0.572725,0.00018305,collapsed (husk band),0.215303,0.40658,0.000109565,40.1447,collapsed (husk band),0.0557281,0.33121,6.85589e-05,62.5464
+V238,variant,icf variant 003 (seed 528 sweep),icf,True,1,1,0.747273,0.417765,collapsed (husk band),0.36127,0.433761,0.00969492,97.6793,collapsed (husk band),0.150555,0.231198,0.00485223,98.8385
+V239,variant,icf variant 004 (seed 528 sweep),icf,False,0,1,0.638772,0.00405178,collapsed (husk band),0.333622,0.463145,0.00184537,54.4552,collapsed (husk band),0.16489,0.399439,0.000934718,76.9307
+V240,variant,icf variant 005 (seed 528 sweep),icf,True,1,1,0.760574,0.0474495,collapsed (husk band),0.0557281,0.579582,0.0460623,2.92357,collapsed (husk band),0.0557281,0.474593,0.036349,23.3943
+V241,variant,icf variant 006 (seed 528 sweep),icf,False,0,1,0.559381,0.00026485,collapsed (husk band),0.315257,0.388732,0.000143059,45.9849,collapsed (husk band),0.187656,0.324405,9.03725e-05,65.8778
+V242,variant,icf variant 007 (seed 528 sweep),icf,False,0,1,0.566005,0.000226576,collapsed (husk band),0.327294,0.349179,0.000152545,32.6739,collapsed (husk band),0.235845,0.269714,0.000115354,49.0881
+V243,variant,icf variant 008 (seed 528 sweep),icf,True,1,1,0.733671,0.248701,collapsed (husk band),0.24731,0.368959,0.222206,10.6534,collapsed (husk band),0.0557281,0.132716,0.00885309,96.4403
+V244,variant,icf variant 009 (seed 528 sweep),icf,True,1,1,0.651556,0.000911817,collapsed (husk band),0.325361,0.501047,0.000374817,58.8934,collapsed (husk band),0.126982,0.381971,0.000157392,82.7387
+V245,variant,icf variant 010 (seed 528 sweep),icf,False,0,1,0.611125,0.00115844,collapsed (husk band),0.355879,0.383017,0.000836663,27.7766,collapsed (husk band),0.259611,0.297132,0.000624093,46.1263
+V246,variant,icf variant 011 (seed 528 sweep),icf,False,0,1,0.566148,0.000242605,collapsed (husk band),0.313121,0.497503,0.00013615,43.8801,collapsed (husk band),0.16287,0.45338,8.45567e-05,65.1463
+V247,variant,icf variant 012 (seed 528 sweep),icf,True,1,1,0.640273,0.00128578,quenched,0.369379,0.483075,0.000549147,57.2909,collapsed (husk band),0.269161,0.398899,0.000328471,74.4537
+V248,variant,icf variant 013 (seed 528 sweep),icf,False,0,1,0.622127,0.000599273,collapsed (husk band),0.31245,0.37488,0.000314302,47.5528,collapsed (husk band),0.0557281,0.208996,0.000151724,74.682
+V249,variant,icf variant 014 (seed 528 sweep),icf,False,0,1,0.6374,0.0159338,collapsed (husk band),0.193421,0.466288,0.00687825,56.8324,collapsed (husk band),0.0557281,0.378268,0.00256222,83.9196
+V250,variant,icf variant 015 (seed 528 sweep),icf,True,1,1,0.711687,0.0572158,collapsed (husk band),0.319648,0.431765,0.0366209,35.9952,collapsed (husk band),0.0557281,0.348876,0.000960894,98.3206
+V251,variant,icf variant 016 (seed 528 sweep),icf,False,0,1,0.521803,0.000483255,collapsed (husk band),0.264875,0.405398,0.000257368,46.7428,collapsed (husk band),0.0557281,0.326489,0.000144053,70.1911
+V252,variant,icf variant 017 (seed 528 sweep),icf,True,1,1,0.763344,1.11495,sustained,0.425258,0.475622,1.10958,0.482199,collapsed (husk band),0.310064,0.368953,1.09022,2.21862
+V253,variant,icf variant 018 (seed 528 sweep),icf,True,1,1,0.744256,0.156885,collapsed (husk band),0.287826,0.593417,0.142178,9.37429,collapsed (husk band),0.0557281,0.538054,0.00129382,99.1753
+V254,variant,icf variant 019 (seed 528 sweep),icf,False,0,1,0.502532,5.16839e-05,collapsed (husk band),0.228216,0.398697,2.83964e-05,45.0576,collapsed (husk band),0.0557281,0.332371,1.71701e-05,66.7787
+V255,variant,icf variant 020 (seed 528 sweep),icf,False,0,1,0.609011,0.000219223,collapsed (husk band),0.351804,0.3797,0.000154735,29.4165,collapsed (husk band),0.255386,0.289752,0.000113714,48.1285
+V256,variant,icf variant 021 (seed 528 sweep),icf,False,0,1,0.559642,1.96421e-05,collapsed (husk band),0.19626,0.334341,1.27656e-05,35.0092,collapsed (husk band),0.0557281,0.214037,9.21769e-06,53.0718
+V257,variant,icf variant 022 (seed 528 sweep),icf,False,0,1,0.579296,0.000417074,collapsed (husk band),0.305598,0.390638,0.000244667,41.3372,collapsed (husk band),0.0557281,0.307564,0.00014444,65.3683
+V258,variant,icf variant 023 (seed 528 sweep),icf,True,1,1,0.714667,0.00973307,collapsed (husk band),0.12536,0.457068,0.00740876,23.8805,collapsed (husk band),0.0557281,0.371967,0.000326801,96.6424
+V259,variant,icf variant 024 (seed 528 sweep),icf,True,1,1,0.732379,0.484733,quenched,0.400075,0.480578,0.464975,4.07598,collapsed (husk band),0.273134,0.38953,0.414504,14.488
+V260,variant,icf variant 025 (seed 528 sweep),icf,True,1,1,0.805541,1.52253,collapsed (husk band),0.0557281,0.579163,1.50188,1.35644,collapsed (husk band),0.0557281,0.501302,1.30874,14.0414
+V261,variant,icf variant 026 (seed 528 sweep),icf,False,0,1,0.497862,4.33619e-05,collapsed (husk band),0.233552,0.389745,2.40434e-05,44.5517,collapsed (husk band),0.0557281,0.316755,1.45996e-05,66.3308
+V262,variant,icf variant 027 (seed 528 sweep),icf,True,1,1,0.677235,0.00834463,collapsed (husk band),0.0557281,0.509753,0.00190398,77.1832,collapsed (husk band),0.0557281,0.415845,0.000702318,91.5836
+V263,variant,icf variant 028 (seed 528 sweep),icf,True,1,1,0.657133,0.00384407,collapsed (husk band),0.280042,0.505447,0.00140861,63.3562,collapsed (husk band),0.0557281,0.44263,0.000503779,86.8946
+V264,variant,icf variant 029 (seed 528 sweep),icf,False,0,1,0.639697,0.000608008,collapsed (husk band),0.121184,0.481057,0.000397384,34.6416,collapsed (husk band),0.0557281,0.399757,0.000242291,60.15
+V265,variant,icf variant 030 (seed 528 sweep),icf,True,1,1,0.668943,0.00448537,collapsed (husk band),0.332301,0.388599,0.00273425,39.0408,collapsed (husk band),0.13946,0.314595,0.0014978,66.6071
+V266,variant,icf variant 031 (seed 528 sweep),icf,True,1,1,0.726315,0.058902,collapsed (husk band),0.29657,0.579559,0.0511565,13.1499,collapsed (husk band),0.0557281,0.480381,0.00188107,96.8064
+V267,variant,icf variant 032 (seed 528 sweep),icf,True,1,1,0.694755,0.00097385,collapsed (husk band),0.0557281,0.394318,0.000782587,19.6399,collapsed (husk band),0.0557281,0.237451,0.000573953,41.0636
+V268,variant,icf variant 033 (seed 528 sweep),icf,True,1,1,0.796905,0.333355,sustained,0.365558,0.481764,0.330927,0.728182,collapsed (husk band),0.126381,0.369921,0.317375,4.79344
+V269,variant,icf variant 034 (seed 528 sweep),icf,False,0,1,0.473061,1.35967e-05,collapsed (husk band),0.276686,0.309844,8.58715e-06,36.844,collapsed (husk band),0.150706,0.236498,6.09683e-06,55.1595
+V270,variant,icf variant 035 (seed 528 sweep),icf,False,0,1,0.512776,0.000104145,collapsed (husk band),0.303675,0.442607,5.91564e-05,43.1977,collapsed (husk band),0.218878,0.396561,4.02479e-05,61.3538
+V271,variant,icf variant 036 (seed 528 sweep),icf,False,0,1,0.600447,0.000234206,collapsed (husk band),0.15987,0.458008,0.000121143,48.2749,collapsed (husk band),0.0557281,0.372575,6.54856e-05,72.0393
+V272,variant,icf variant 037 (seed 528 sweep),icf,False,0,1,0.535758,0.000313235,collapsed (husk band),0.318906,0.487457,0.000180839,42.2674,collapsed (husk band),0.232744,0.404383,0.000122821,60.7895
+V273,variant,icf variant 038 (seed 528 sweep),icf,True,1,1,0.749443,0.210041,collapsed (husk band),0.0557281,0.469894,0.198502,5.49359,collapsed (husk band),0.0557281,0.364971,0.00279541,98.6691
+V274,variant,icf variant 039 (seed 528 sweep),icf,True,1,1,0.65431,0.00394007,collapsed (husk band),0.331616,0.447681,0.00286108,27.385,collapsed (husk band),0.149248,0.279541,0.0019072,51.5948
+V275,variant,icf variant 040 (seed 528 sweep),icf,False,0,1,0.581375,0.000178003,collapsed (husk band),0.260416,0.475427,0.000123957,30.3625,collapsed (husk band),0.0557281,0.41522,8.7287e-05,50.9631
+V276,variant,icf variant 041 (seed 528 sweep),icf,True,1,1,0.717668,0.309484,collapsed (husk band),0.321072,0.545608,0.242893,21.5168,collapsed (husk band),0.0557281,0.488094,0.00507092,98.3615
+V277,variant,icf variant 042 (seed 528 sweep),icf,False,0,1,0.519527,2.54194e-05,collapsed (husk band),0.277618,0.376656,1.56499e-05,38.4331,collapsed (husk band),0.0557281,0.294331,1.06038e-05,58.2848
+V278,variant,icf variant 043 (seed 528 sweep),icf,True,1,1,0.762224,0.607363,collapsed (husk band),0.0557281,0.377338,0.58782,3.21761,collapsed (husk band),0.0557281,0.214287,0.0111226,98.1687
+V279,variant,icf variant 044 (seed 528 sweep),icf,True,1,1,0.722281,0.0286267,collapsed (husk band),0.0557281,0.5792,0.0232476,18.7904,collapsed (husk band),0.0557281,0.508385,0.000740662,97.4127
+V280,variant,icf variant 045 (seed 528 sweep),icf,True,1,1,0.782326,0.301179,collapsed (husk band),0.343622,0.405077,0.298144,1.00762,collapsed (husk band),0.0557281,0.254747,0.274743,8.77755
+V281,variant,icf variant 046 (seed 528 sweep),icf,False,0,1,0.512538,0.000136329,collapsed (husk band),0.289258,0.367362,7.49622e-05,45.0136,collapsed (husk band),0.123534,0.26449,4.50617e-05,66.9463
+V282,variant,icf variant 047 (seed 528 sweep),icf,True,1,1,0.665251,0.000680313,quenched,0.377762,0.403004,0.000532288,21.7584,collapsed (husk band),0.274173,0.308595,0.000404548,40.535
+V283,variant,icf variant 048 (seed 528 sweep),icf,False,0,1,0.606504,0.000244238,collapsed (husk band),0.318855,0.498938,0.000147909,39.4404,collapsed (husk band),0.151421,0.450666,8.95435e-05,63.3375
+V284,variant,icf variant 049 (seed 528 sweep),icf,False,0,1,0.574782,2.62887e-05,collapsed (husk band),0.329695,0.512549,1.81782e-05,30.8515,collapsed (husk band),0.234126,0.469412,1.38735e-05,47.2263
+V285,variant,icf variant 050 (seed 528 sweep),icf,True,1,1,0.786116,0.662317,collapsed (husk band),0.353184,0.478412,0.657024,0.799204,collapsed (husk band),0.082363,0.235661,0.620491,6.31517
+V286,variant,icf variant 051 (seed 528 sweep),icf,False,0,1,0.598548,0.00167008,collapsed (husk band),0.171447,0.460039,0.0009817,41.2184,collapsed (husk band),0.0557281,0.366629,0.000581655,65.172
+V287,variant,icf variant 052 (seed 528 sweep),icf,False,0,1,0.575617,0.000690313,collapsed (husk band),0.305674,0.474576,0.000357848,48.1614,collapsed (husk band),0.0879294,0.410545,0.000191323,72.2846
+V288,variant,icf variant 053 (seed 528 sweep),icf,True,1,1,0.700513,0.0399258,quenched,0.391035,0.527185,0.0333271,16.5273,collapsed (husk band),0.283294,0.403472,0.00121611,96.9541
+V289,variant,icf variant 054 (seed 528 sweep),icf,True,1,1,0.66293,0.00152248,collapsed (husk band),0.0719068,0.512904,0.000516403,66.0814,collapsed (husk band),0.0557281,0.432125,0.000202231,86.717
+V290,variant,icf variant 055 (seed 528 sweep),icf,False,0,1,0.600247,0.000578699,collapsed (husk band),0.183334,0.423741,0.000399794,30.915,collapsed (husk band),0.0557281,0.329578,0.000278429,51.887
+V291,variant,frc variant 001 (seed 528 sweep),frc,False,0,2,0.398608,1.56495e-05,collapsed (husk band),0.0557281,0.252063,1.56495e-05,0,collapsed (husk band),0.0557281,0.202275,1.56495e-05,0
+V292,variant,frc variant 002 (seed 528 sweep),frc,False,0,2,0.396373,7.76518e-06,collapsed (husk band),0.142556,0.314386,3.0979e-06,60.1052,collapsed (husk band),0.0557281,0.270849,1.82337e-06,76.5187
+V293,variant,frc variant 003 (seed 528 sweep),frc,False,0,2,0.398999,5.37925e-07,collapsed (husk band),0.0557281,0.309421,2.56321e-07,52.35,collapsed (husk band),0.0557281,0.259186,2.00846e-07,62.6628
+V294,variant,frc variant 004 (seed 528 sweep),frc,False,0,2,0.381769,7.42601e-05,collapsed (husk band),0.173639,0.247588,4.72072e-05,36.4299,collapsed (husk band),0.103468,0.190022,3.89443e-05,47.5568
+V295,variant,frc variant 005 (seed 528 sweep),frc,False,0,2,0.378488,0.00213244,collapsed (husk band),0.175217,0.456981,0.00213244,0,collapsed (husk band),0.10666,0.434777,0.00213244,0
+V296,variant,frc variant 006 (seed 528 sweep),frc,False,0,2,0.400245,2.18666e-07,collapsed (husk band),0.0557281,0.21697,1.47577e-07,32.5102,collapsed (husk band),0.0557281,0.12276,1.32314e-07,39.4906
+V297,variant,frc variant 007 (seed 528 sweep),frc,False,0,2,0.397361,0.000502809,collapsed (husk band),0.110105,0.346178,0.000502809,0,collapsed (husk band),0.0557281,0.309884,0.000502809,0
+V298,variant,frc variant 008 (seed 528 sweep),frc,False,0,2,0.399291,1.1638e-06,collapsed (husk band),0.0557281,0.219191,1.1638e-06,0,collapsed (husk band),0.0557281,0.117524,1.1638e-06,0
+V299,variant,frc variant 009 (seed 528 sweep),frc,False,0,2,0.398832,4.89979e-06,collapsed (husk band),0.0557281,0.29117,4.55578e-06,7.02096,collapsed (husk band),0.0557281,0.231769,4.5023e-06,8.11253
+V300,variant,frc variant 010 (seed 528 sweep),frc,False,0,2,0.393845,5.60589e-07,collapsed (husk band),0.133073,0.31994,5.60589e-07,0,collapsed (husk band),0.0557281,0.280646,5.60589e-07,0
+V301,variant,frc variant 011 (seed 528 sweep),frc,False,1,2,0.40317,0.191255,collapsed (husk band),0.0557281,0.193328,0.0832584,56.4674,collapsed (husk band),0.0557281,0.0714183,0.0588154,69.2477
+V302,variant,frc variant 012 (seed 528 sweep),frc,False,0,2,0.376565,0.116133,collapsed (husk band),0.175808,0.243261,0.116133,0,collapsed (husk band),0.10932,0.182152,0.116133,0
+V303,variant,frc variant 013 (seed 528 sweep),frc,False,0,2,0.399706,0.000962566,collapsed (husk band),0.136686,0.374146,0.000265288,72.4396,collapsed (husk band),0.0557281,0.333708,0.000166678,82.684
+V304,variant,frc variant 014 (seed 528 sweep),frc,False,0,2,0.375365,1.86993e-09,collapsed (husk band),0.175432,0.326608,1.86993e-09,0,collapsed (husk band),0.110959,0.266394,1.86993e-09,0
+V305,variant,frc variant 015 (seed 528 sweep),frc,False,0,2,0.375489,1.11444e-05,collapsed (husk band),0.175712,0.288773,1.11444e-05,0,collapsed (husk band),0.110108,0.218235,1.11444e-05,0
+V306,variant,frc variant 016 (seed 528 sweep),frc,False,0,2,0.399629,6.32771e-07,collapsed (husk band),0.0557281,0.257625,4.4643e-07,29.4484,collapsed (husk band),0.0557281,0.180766,4.05693e-07,35.8863
+V307,variant,frc variant 017 (seed 528 sweep),frc,False,1,2,0.399056,0.00026984,collapsed (husk band),0.0557281,0.170635,0.000154671,42.6806,collapsed (husk band),0.0557281,0.0557281,0.000131413,51.2995
+V308,variant,frc variant 018 (seed 528 sweep),frc,False,0,2,0.393947,1.64898e-08,collapsed (husk band),0.129096,0.361763,1.11246e-08,32.5364,collapsed (husk band),0.0557281,0.334233,9.72108e-09,41.0478
+V309,variant,frc variant 019 (seed 528 sweep),frc,False,0,2,0.389219,3.48493e-06,collapsed (husk band),0.166132,0.23212,3.21631e-06,7.7079,collapsed (husk band),0.0577234,0.171763,3.13208e-06,10.1251
+V310,variant,frc variant 020 (seed 528 sweep),frc,False,0,2,0.399316,8.78922e-06,collapsed (husk band),0.0557281,0.204783,7.49812e-06,14.6896,collapsed (husk band),0.0557281,0.088799,7.21399e-06,17.9223
+V311,variant,frc variant 021 (seed 528 sweep),frc,False,1,2,0.397239,7.86326e-05,collapsed (husk band),0.112033,0.212276,7.86326e-05,0,collapsed (husk band),0.0557281,0.183554,7.86326e-05,0
+V312,variant,frc variant 022 (seed 528 sweep),frc,False,0,2,0.398446,2.63394e-06,collapsed (husk band),0.0557281,0.206738,1.04491e-06,60.3289,collapsed (husk band),0.0557281,0.167902,7.56294e-07,71.2865
+V313,variant,frc variant 023 (seed 528 sweep),frc,False,0,2,0.398241,3.88394e-08,collapsed (husk band),0.0557281,0.259077,3.82684e-08,1.47028,collapsed (husk band),0.0557281,0.214859,3.81946e-08,1.66013
+V314,variant,frc variant 024 (seed 528 sweep),frc,False,0,2,0.399955,0.000304078,collapsed (husk band),0.0557281,0.178522,0.00010736,64.6934,collapsed (husk band),0.0557281,0.0683816,7.26052e-05,76.1229
+V315,variant,frc variant 025 (seed 528 sweep),frc,False,0,2,0.398912,3.22678e-07,collapsed (husk band),0.0557281,0.184891,2.7778e-07,13.9142,collapsed (husk band),0.0557281,0.0557281,2.69519e-07,16.4743
+V316,variant,frc variant 026 (seed 528 sweep),frc,False,0,2,0.385319,7.45753e-07,collapsed (husk band),0.173128,0.260071,7.45753e-07,0,collapsed (husk band),0.0874967,0.205613,7.45753e-07,0
+V317,variant,frc variant 027 (seed 528 sweep),frc,False,0,2,0.399067,8.16211e-05,collapsed (husk band),0.0557281,0.202235,8.16211e-05,0,collapsed (husk band),0.0557281,0.104763,8.16211e-05,0
+V318,variant,frc variant 028 (seed 528 sweep),frc,False,0,2,0.397378,6.68422e-05,collapsed (husk band),0.108964,0.275278,5.36434e-05,19.7462,collapsed (husk band),0.0557281,0.166395,5.12016e-05,23.3993
+V319,variant,mirror variant 001 (seed 528 sweep),mirror,False,0,2,0.396519,5.9299e-07,collapsed (husk band),0.117064,0.295157,5.9299e-07,0,collapsed (husk band),0.0557281,0.263176,5.9299e-07,0
+V320,variant,mirror variant 002 (seed 528 sweep),mirror,False,0,2,0.400558,0.00112789,collapsed (husk band),0.0557281,0.230608,0.00112789,0,collapsed (husk band),0.0557281,0.191907,0.00112789,0
+V321,variant,mirror variant 003 (seed 528 sweep),mirror,False,0,2,0.396194,0.000316951,collapsed (husk band),0.116978,0.300715,0.000316951,0,collapsed (husk band),0.0557281,0.274821,0.000316951,0
+V322,variant,mirror variant 004 (seed 528 sweep),mirror,False,1,2,0.389585,3.23439e-05,collapsed (husk band),0.166735,0.223471,1.40815e-05,56.4631,collapsed (husk band),0.0560872,0.154784,8.39706e-06,74.0382
+V323,variant,mirror variant 005 (seed 528 sweep),mirror,False,0,2,0.394437,5.9628e-06,collapsed (husk band),0.135309,0.340497,5.9628e-06,0,collapsed (husk band),0.0557281,0.304148,5.9628e-06,0
+V324,variant,mirror variant 006 (seed 528 sweep),mirror,False,0,2,0.387358,0.00135451,collapsed (husk band),0.156666,0.215287,0.000250978,81.471,collapsed (husk band),0.0557281,0.18889,5.82974e-05,95.6961
+V325,variant,mirror variant 007 (seed 528 sweep),mirror,False,0,2,0.394409,1.06814e-05,collapsed (husk band),0.127256,0.231569,1.06814e-05,0,collapsed (husk band),0.0557281,0.163906,1.06814e-05,0
+V326,variant,mirror variant 008 (seed 528 sweep),mirror,False,0,2,0.399109,1.49602e-05,collapsed (husk band),0.0557281,0.154987,1.24329e-05,16.8935,collapsed (husk band),0.0557281,0.0557281,1.20581e-05,19.3987
+V327,variant,mirror variant 009 (seed 528 sweep),mirror,False,0,2,0.398174,5.31948e-05,collapsed (husk band),0.0727703,0.316113,5.30645e-05,0.244881,collapsed (husk band),0.0557281,0.288253,5.3044e-05,0.28343
+V328,variant,mirror variant 010 (seed 528 sweep),mirror,False,0,2,0.398649,1.92092e-05,collapsed (husk band),0.0557281,0.200669,6.36138e-06,66.8838,collapsed (husk band),0.0557281,0.102539,4.3335e-06,77.4406
+V329,variant,mirror variant 011 (seed 528 sweep),mirror,False,0,2,0.398659,2.8328e-05,collapsed (husk band),0.0557281,0.282206,2.8328e-05,0,collapsed (husk band),0.0557281,0.214172,2.8328e-05,0
+V330,variant,mirror variant 012 (seed 528 sweep),mirror,False,0,2,0.39289,8.92893e-06,collapsed (husk band),0.138722,0.211642,7.6356e-06,14.4847,collapsed (husk band),0.0557281,0.18237,7.24872e-06,18.8176
+V331,variant,mirror variant 013 (seed 528 sweep),mirror,False,0,2,0.398113,5.02697e-05,collapsed (husk band),0.0643344,0.329376,2.82475e-05,43.808,collapsed (husk band),0.0557281,0.307897,2.42295e-05,51.801
+V332,variant,mirror variant 014 (seed 528 sweep),mirror,False,0,2,0.39097,6.75317e-06,collapsed (husk band),0.151705,0.232732,6.7463e-06,0.101711,collapsed (husk band),0.0557281,0.178726,6.74435e-06,0.130669
+V333,variant,mirror variant 015 (seed 528 sweep),mirror,False,0,2,0.379592,5.35688e-05,collapsed (husk band),0.174574,0.286039,2.7354e-05,48.9367,collapsed (husk band),0.105952,0.200779,1.92771e-05,64.0143
+V334,variant,mirror variant 016 (seed 528 sweep),mirror,False,0,2,0.399523,4.25156e-05,collapsed (husk band),0.061995,0.291987,5.5725e-06,86.893,collapsed (husk band),0.0557281,0.201863,2.11305e-06,95.0299
+V335,variant,mirror variant 017 (seed 528 sweep),mirror,False,0,2,0.395599,3.12337e-07,collapsed (husk band),0.120862,0.346854,3.12337e-07,0,collapsed (husk band),0.0557281,0.312865,3.12337e-07,0
+V336,variant,mirror variant 018 (seed 528 sweep),mirror,False,0,2,0.39511,1.04203e-07,collapsed (husk band),0.125581,0.351564,6.83313e-08,34.4249,collapsed (husk band),0.0557281,0.321234,5.97099e-08,42.6985
+V337,variant,mirror variant 019 (seed 528 sweep),mirror,False,0,2,0.40088,0.000315669,collapsed (husk band),0.0557281,0.215986,0.000315173,0.156841,collapsed (husk band),0.0557281,0.184756,0.00031513,0.170713
+V338,variant,mirror variant 020 (seed 528 sweep),mirror,False,0,2,0.399743,0.000354027,collapsed (husk band),0.0557281,0.232931,0.000354027,0,collapsed (husk band),0.0557281,0.141796,0.000354027,0
+V339,variant,mirror variant 021 (seed 528 sweep),mirror,False,0,2,0.39845,8.93475e-05,collapsed (husk band),0.0557281,0.324017,8.93475e-05,0,collapsed (husk band),0.0557281,0.301253,8.93475e-05,0
+V340,variant,mirror variant 022 (seed 528 sweep),mirror,False,0,2,0.38184,1.90223e-05,collapsed (husk band),0.173668,0.271083,1.10028e-05,42.1584,collapsed (husk band),0.104268,0.216823,8.60067e-06,54.7863
+V341,variant,mirror variant 023 (seed 528 sweep),mirror,False,0,2,0.375764,0.000139871,collapsed (husk band),0.176715,0.224939,0.000139871,0,collapsed (husk band),0.111586,0.162399,0.000139871,0
+V342,variant,mirror variant 024 (seed 528 sweep),mirror,False,0,2,0.381321,1.20381e-07,collapsed (husk band),0.175938,0.349929,1.20381e-07,0,collapsed (husk band),0.104926,0.305646,1.20381e-07,0
+V343,variant,mirror variant 025 (seed 528 sweep),mirror,False,0,2,0.376634,1.36217e-05,collapsed (husk band),0.175303,0.248646,5.20875e-06,61.7613,collapsed (husk band),0.109433,0.18718,3.73428e-06,72.5857
+V344,variant,mirror variant 026 (seed 528 sweep),mirror,False,0,2,0.397426,2.81719e-05,collapsed (husk band),0.106674,0.195847,2.81719e-05,0,collapsed (husk band),0.0557281,0.0557281,2.81719e-05,0
+V345,variant,zpinch variant 001 (seed 528 sweep),zpinch,False,0,1,0.329279,1.33873e-07,collapsed (husk band),0.0557281,0.298483,8.81341e-08,34.1657,collapsed (husk band),0.0557281,0.260047,8.36666e-08,37.5028
+V346,variant,zpinch variant 002 (seed 528 sweep),zpinch,False,0,1,0.428029,836.665,collapsed (husk band),0.0557281,0.276131,706.366,15.5736,collapsed (husk band),0.0557281,0.235311,704.893,15.7497
+V347,variant,zpinch variant 003 (seed 528 sweep),zpinch,False,0,1,0.327724,0.022396,collapsed (husk band),0.0557281,0.0719318,0.0221785,0.971072,collapsed (husk band),0.0557281,0.0557281,0.022176,0.98207
+V348,variant,zpinch variant 004 (seed 528 sweep),zpinch,False,0,1,0.328424,1.43878e-07,collapsed (husk band),0.0557281,0.0557281,1.41938e-07,1.34813,collapsed (husk band),0.0557281,0.0557281,1.41868e-07,1.39686
+V349,variant,zpinch variant 005 (seed 528 sweep),zpinch,True,1,1,0.453493,3418.77,collapsed (husk band),0.0557281,0.139818,3403.45,0.447969,collapsed (husk band),0.0557281,0.0557281,3401.73,0.498432
+V350,variant,zpinch variant 006 (seed 528 sweep),zpinch,False,0,1,0.417287,190.281,collapsed (husk band),0.0557281,0.264517,190.281,0,collapsed (husk band),0.0557281,0.224731,190.281,0
+V351,variant,zpinch variant 007 (seed 528 sweep),zpinch,True,1,1,0.473768,0.0262199,collapsed (husk band),0.0557281,0.360287,0.0261932,0.101507,collapsed (husk band),0.0557281,0.328354,0.0261929,0.102878
+V352,variant,zpinch variant 008 (seed 528 sweep),zpinch,False,0,1,0.318348,0.0327093,collapsed (husk band),0.0780379,0.308031,0.0327093,0,collapsed (husk band),0.0557281,0.271663,0.0327093,0
+V353,variant,zpinch variant 009 (seed 528 sweep),zpinch,True,1,1,0.47701,2898.7,collapsed (husk band),0.0557281,0.0739681,2898.7,0,collapsed (husk band),0.0557281,0.0557281,2898.7,0
+V354,variant,zpinch variant 010 (seed 528 sweep),zpinch,False,0,1,0.349289,0.00796087,collapsed (husk band),0.0557281,0.15274,0.00793922,0.271877,collapsed (husk band),0.0557281,0.0557281,0.0079387,0.278475
+V355,variant,zpinch variant 011 (seed 528 sweep),zpinch,False,0,1,0.395834,1.46786,collapsed (husk band),0.142972,0.166686,1.42707,2.77935,collapsed (husk band),0.0557281,0.0557281,1.41706,3.46089
+V356,variant,zpinch variant 012 (seed 528 sweep),zpinch,False,0,1,0.331137,7.75306e-05,collapsed (husk band),0.0557281,0.296532,5.01973e-05,35.2548,collapsed (husk band),0.0557281,0.256899,4.76476e-05,38.5435
+V357,variant,zpinch variant 013 (seed 528 sweep),zpinch,True,1,1,0.529483,8184.01,collapsed (husk band),0.0557281,0.768717,8184.01,0,collapsed (husk band),0.0557281,0.725598,8184.01,0
+V358,variant,zpinch variant 014 (seed 528 sweep),zpinch,True,1,1,0.447918,6.65094e+06,collapsed (husk band),0.0557281,0.359943,6.65094e+06,0,collapsed (husk band),0.0557281,0.332535,6.65094e+06,0
+V359,variant,zpinch variant 015 (seed 528 sweep),zpinch,True,1,1,0.36643,115.672,collapsed (husk band),0.0557281,0.412813,115.672,0,collapsed (husk band),0.0557281,0.409961,115.672,0
+V360,variant,zpinch variant 016 (seed 528 sweep),zpinch,False,0,1,0.328504,6.35008e-08,collapsed (husk band),0.0557281,0.224267,3.6597e-08,42.3676,collapsed (husk band),0.0557281,0.223065,3.54686e-08,44.1446
+V361,variant,zpinch variant 017 (seed 528 sweep),zpinch,False,0,1,0.334057,0.460415,collapsed (husk band),0.0557281,0.079077,0.460415,0,collapsed (husk band),0.0557281,0.0777703,0.460415,0
+V362,variant,zpinch variant 018 (seed 528 sweep),zpinch,False,0,1,0.378519,0.0378287,collapsed (husk band),0.0557281,0.0557281,0.0292974,22.5524,collapsed (husk band),0.0557281,0.0557281,0.0289924,23.3588
+V363,variant,zpinch variant 019 (seed 528 sweep),zpinch,False,0,1,0.430511,6997.45,collapsed (husk band),0.0557281,0.282875,6997.45,0,collapsed (husk band),0.0557281,0.245691,6997.45,0
+V364,variant,zpinch variant 020 (seed 528 sweep),zpinch,True,1,1,0.528131,1483.85,collapsed (husk band),0.0557281,0.67697,1483.85,0,collapsed (husk band),0.0557281,0.592788,1483.85,0
+V365,variant,zpinch variant 021 (seed 528 sweep),zpinch,False,0,1,0.324235,1.48353e-06,collapsed (husk band),0.0557281,0.174318,1.48353e-06,0,collapsed (husk band),0.0557281,0.123132,1.48353e-06,0
+V366,variant,zpinch variant 022 (seed 528 sweep),zpinch,False,0,1,0.333848,5.78722e-05,collapsed (husk band),0.0557281,0.154218,3.15651e-05,45.4573,collapsed (husk band),0.0557281,0.0796206,2.88015e-05,50.2326
+V367,variant,spheromak variant 001 (seed 528 sweep),spheromak,False,0,2,0.381332,2.7234e-07,collapsed (husk band),0.173825,0.410442,2.7234e-07,0,collapsed (husk band),0.104606,0.382907,2.7234e-07,0
+V368,variant,spheromak variant 002 (seed 528 sweep),spheromak,False,0,2,0.399422,1.44064e-06,collapsed (husk band),0.0557281,0.213035,1.44064e-06,0,collapsed (husk band),0.0557281,0.127411,1.44064e-06,0
+V369,variant,spheromak variant 003 (seed 528 sweep),spheromak,False,0,2,0.393873,0.000111127,collapsed (husk band),0.132483,0.218411,0.000111127,0,collapsed (husk band),0.0557281,0.18531,0.000111127,0
+V370,variant,spheromak variant 004 (seed 528 sweep),spheromak,False,0,2,0.378071,5.50868e-06,collapsed (husk band),0.174963,0.294615,5.50868e-06,0,collapsed (husk band),0.106268,0.239391,5.50868e-06,0
+V371,variant,spheromak variant 005 (seed 528 sweep),spheromak,False,0,2,0.382156,6.0803e-06,collapsed (husk band),0.174373,0.347519,6.0803e-06,0,collapsed (husk band),0.100188,0.30541,6.0803e-06,0
+V372,variant,spheromak variant 006 (seed 528 sweep),spheromak,False,0,2,0.376811,2.88682e-05,collapsed (husk band),0.1757,0.467127,2.88681e-05,0.000420978,collapsed (husk band),0.108191,0.451247,2.8868e-05,0.000660111
+V373,variant,spheromak variant 007 (seed 528 sweep),spheromak,False,0,2,0.382441,2.13811e-06,collapsed (husk band),0.173552,0.371348,2.13811e-06,0,collapsed (husk band),0.100135,0.333913,2.13811e-06,0
+V374,variant,spheromak variant 008 (seed 528 sweep),spheromak,False,0,2,0.375518,3.92627e-07,collapsed (husk band),0.175909,0.19857,3.92627e-07,0,collapsed (husk band),0.11167,0.134779,3.92627e-07,0
+V375,variant,spheromak variant 009 (seed 528 sweep),spheromak,False,0,2,0.396961,3.27705e-06,collapsed (husk band),0.108588,0.28898,3.27705e-06,0,collapsed (husk band),0.0557281,0.190581,3.27705e-06,0
+V376,variant,spheromak variant 010 (seed 528 sweep),spheromak,False,0,2,0.398825,6.53344e-08,collapsed (husk band),0.0557281,0.28214,6.53344e-08,0,collapsed (husk band),0.0557281,0.224808,6.53344e-08,0
+V377,variant,spheromak variant 011 (seed 528 sweep),spheromak,False,0,2,0.384414,7.67902e-07,collapsed (husk band),0.172128,0.226653,7.67902e-07,0,collapsed (husk band),0.0887562,0.166098,7.67902e-07,0
+V378,variant,spheromak variant 012 (seed 528 sweep),spheromak,False,0,2,0.396708,1.67736e-07,collapsed (husk band),0.108978,0.343573,1.67736e-07,0,collapsed (husk band),0.0557281,0.314475,1.67736e-07,0
+V379,variant,spheromak variant 013 (seed 528 sweep),spheromak,False,0,2,0.384019,6.87341e-06,collapsed (husk band),0.172956,0.20963,6.87341e-06,0,collapsed (husk band),0.0909007,0.152185,6.87341e-06,0
+V380,variant,spheromak variant 014 (seed 528 sweep),spheromak,False,0,2,0.375344,1.5008e-05,collapsed (husk band),0.175857,0.340189,1.5008e-05,0,collapsed (husk band),0.11141,0.273989,1.5008e-05,0
+V381,variant,spheromak variant 015 (seed 528 sweep),spheromak,False,0,2,0.398717,6.29077e-08,collapsed (husk band),0.0557281,0.247395,6.29077e-08,0,collapsed (husk band),0.0557281,0.193517,6.29077e-08,0
+V382,variant,spheromak variant 016 (seed 528 sweep),spheromak,False,0,2,0.398842,2.48847e-05,collapsed (husk band),0.0557281,0.288294,2.48847e-05,0,collapsed (husk band),0.0557281,0.222934,2.48847e-05,0
+V383,variant,dipole variant 001 (seed 528 sweep),dipole,False,0,2,0.398384,1.0376e-07,collapsed (husk band),0.0557281,0.283586,8.98684e-08,13.3881,collapsed (husk band),0.0557281,0.220774,8.71917e-08,15.9679
+V384,variant,dipole variant 002 (seed 528 sweep),dipole,False,0,2,0.387325,1.97588e-05,collapsed (husk band),0.12083,0.171294,3.09747e-06,84.3236,collapsed (husk band),0.0557281,0.221327,5.72823e-07,97.1009
+V385,variant,dipole variant 003 (seed 528 sweep),dipole,False,0,2,0.391538,0.00262118,collapsed (husk band),0.156947,0.365322,0.00187133,28.6072,collapsed (husk band),0.0557281,0.321133,0.00163184,37.7439
+V386,variant,dipole variant 004 (seed 528 sweep),dipole,False,0,2,0.383973,3.91971e-07,collapsed (husk band),0.172798,0.368472,6.54992e-08,83.2898,collapsed (husk band),0.08477,0.341987,3.18489e-08,91.8747
+V387,variant,dipole variant 005 (seed 528 sweep),dipole,False,0,2,0.38806,3.06487e-06,collapsed (husk band),0.168755,0.25089,3.59977e-07,88.2547,collapsed (husk band),0.0557281,0.147105,8.13297e-08,97.3464
+V388,variant,dipole variant 006 (seed 528 sweep),dipole,False,0,2,0.395017,7.482e-06,collapsed (husk band),0.126269,0.362515,5.71361e-06,23.6352,collapsed (husk band),0.0557281,0.296706,5.25468e-06,29.769
+V389,variant,dipole variant 007 (seed 528 sweep),dipole,False,0,2,0.397764,3.93824e-07,collapsed (husk band),0.103756,0.271356,3.93824e-07,0,collapsed (husk band),0.0557281,0.162128,3.93824e-07,0
+V390,variant,dipole variant 008 (seed 528 sweep),dipole,False,0,2,0.400129,0.000159155,collapsed (husk band),0.0557281,0.215901,0.000159155,0,collapsed (husk band),0.0557281,0.20311,0.000159155,0
+V391,variant,dipole variant 009 (seed 528 sweep),dipole,False,0,2,0.399801,9.6001e-09,collapsed (husk band),0.0557281,0.277053,9.2853e-09,3.27907,collapsed (husk band),0.0557281,0.222287,9.2248e-09,3.90933
+V392,variant,dipole variant 010 (seed 528 sweep),dipole,False,0,2,0.395032,3.18443e-09,collapsed (husk band),0.122116,0.205382,3.18443e-09,0,collapsed (husk band),0.0557281,0.177294,3.18443e-09,0
+V393,variant,dipole variant 011 (seed 528 sweep),dipole,False,0,2,0.399961,0.000850725,collapsed (husk band),0.0557281,0.19054,0.000423548,50.2133,collapsed (husk band),0.0557281,0.0980143,0.000333803,60.7625
+V394,variant,dipole variant 012 (seed 528 sweep),dipole,False,0,2,0.3907,1.48568e-05,collapsed (husk band),0.149577,0.207445,1.44509e-05,2.73164,collapsed (husk band),0.0557281,0.148514,1.43278e-05,3.56024
+V395,variant,dipole variant 013 (seed 528 sweep),dipole,False,0,2,0.396485,4.02668e-05,collapsed (husk band),0.110923,0.211599,3.41719e-05,15.1364,collapsed (husk band),0.0557281,0.180917,3.25784e-05,19.0936
+V396,variant,mtf variant 001 (seed 528 sweep),mtf,False,1,2,0.421291,36.1385,collapsed (husk band),0.0557281,0.349458,13.4626,62.7472,collapsed (husk band),0.0557281,0.327234,9.59391,73.4524
+V397,variant,mtf variant 002 (seed 528 sweep),mtf,False,0,2,0.374947,1.1477e-06,collapsed (husk band),0.175626,0.213255,1.1477e-06,0,collapsed (husk band),0.110974,0.150767,1.1477e-06,0
+V398,variant,mtf variant 003 (seed 528 sweep),mtf,False,1,2,0.392675,0.135189,collapsed (husk band),0.146759,0.30457,0.0637697,52.8293,collapsed (husk band),0.0557281,0.256456,0.0426009,68.4879
+V399,variant,mtf variant 004 (seed 528 sweep),mtf,False,0,2,0.385666,4.51388e-05,collapsed (husk band),0.172102,0.204931,3.72254e-05,17.5313,collapsed (husk band),0.0818459,0.152218,3.48119e-05,22.8779
+V400,variant,mtf variant 005 (seed 528 sweep),mtf,False,0,2,0.39937,0.000133107,collapsed (husk band),0.0557281,0.290945,6.84634e-05,48.5651,collapsed (husk band),0.0557281,0.238224,5.43997e-05,59.1308
+V401,variant,mtf variant 006 (seed 528 sweep),mtf,False,0,2,0.397789,3.14582e-07,collapsed (husk band),0.0557281,0.277473,1.62427e-07,48.3674,collapsed (husk band),0.0557281,0.225539,1.34479e-07,57.2515
+V402,variant,mtf variant 007 (seed 528 sweep),mtf,False,1,2,0.407894,25.5828,collapsed (husk band),0.122339,0.288359,25.58,0.0107741,collapsed (husk band),0.0557281,0.247529,25.579,0.014722
+V403,variant,mtf variant 008 (seed 528 sweep),mtf,False,1,2,0.398515,0.00142709,collapsed (husk band),0.0557281,0.297103,0.00132273,7.31281,collapsed (husk band),0.0557281,0.244883,0.00130755,8.37603
+V404,variant,mtf variant 009 (seed 528 sweep),mtf,False,0,2,0.391638,5.30567e-07,collapsed (husk band),0.148706,0.188749,5.30567e-07,0,collapsed (husk band),0.0557281,0.157894,5.30567e-07,0
+V405,variant,mtf variant 010 (seed 528 sweep),mtf,False,1,2,0.415439,0.0756506,collapsed (husk band),0.184636,0.32423,0.0464447,38.6063,collapsed (husk band),0.0742749,0.276488,0.0377427,50.1092
+V406,variant,mtf variant 011 (seed 528 sweep),mtf,False,1,2,0.375565,0.00174716,collapsed (husk band),0.175369,0.223101,0.000872801,50.0447,collapsed (husk band),0.110579,0.159095,0.000604314,65.4117
+V407,variant,mtf variant 012 (seed 528 sweep),mtf,False,0,2,0.39859,7.68729e-05,collapsed (husk band),0.0557281,0.192569,6.94947e-05,9.59789,collapsed (husk band),0.0557281,0.0787552,6.79967e-05,11.5466
+V408,variant,mtf variant 013 (seed 528 sweep),mtf,False,1,2,0.391604,0.0054808,collapsed (husk band),0.146458,0.247713,0.0054808,0,collapsed (husk band),0.0557281,0.193001,0.0054808,0
+V409,variant,mtf variant 014 (seed 528 sweep),mtf,False,0,2,0.390765,4.05783e-08,collapsed (husk band),0.152107,0.230944,3.19474e-08,21.2697,collapsed (husk band),0.0557281,0.1666,2.93846e-08,27.5854
+V410,variant,mtf variant 015 (seed 528 sweep),mtf,False,1,2,0.407701,1.38862,collapsed (husk band),0.117143,0.311067,1.38862,0,collapsed (husk band),0.0557281,0.279049,1.38862,0
+V411,variant,mtf variant 016 (seed 528 sweep),mtf,False,0,2,0.398714,3.516e-05,collapsed (husk band),0.0557281,0.242208,3.26443e-05,7.15485,collapsed (husk band),0.0557281,0.19338,3.21747e-05,8.49042
+V412,variant,mtf variant 017 (seed 528 sweep),mtf,False,0,2,0.398746,9.84182e-05,collapsed (husk band),0.0557281,0.257558,9.84182e-05,0,collapsed (husk band),0.0557281,0.206568,9.84182e-05,0
+V413,variant,mtf variant 018 (seed 528 sweep),mtf,False,0,2,0.386354,0.000135179,collapsed (husk band),0.172362,0.32091,0.000135179,0,collapsed (husk band),0.082353,0.276354,0.000135179,0
+V414,variant,rfp variant 001 (seed 528 sweep),rfp,False,0,2,0.39463,1.42566e-06,collapsed (husk band),0.125204,0.361734,1.42566e-06,0,collapsed (husk band),0.0557281,0.324485,1.42566e-06,0
+V415,variant,rfp variant 002 (seed 528 sweep),rfp,False,0,2,0.398446,1.18527e-05,collapsed (husk band),0.0557281,0.185939,1.18527e-05,0,collapsed (husk band),0.0557281,0.0557281,1.18527e-05,0
+V416,variant,rfp variant 003 (seed 528 sweep),rfp,False,0,2,0.398118,2.51955e-07,collapsed (husk band),0.0557281,0.33324,2.51955e-07,0,collapsed (husk band),0.0557281,0.308937,2.51955e-07,0
+V417,variant,rfp variant 004 (seed 528 sweep),rfp,False,0,2,0.391508,8.45728e-06,collapsed (husk band),0.152081,0.242616,8.45728e-06,0,collapsed (husk band),0.0557281,0.182338,8.45728e-06,0
+V418,variant,rfp variant 005 (seed 528 sweep),rfp,False,0,2,0.384916,2.8647e-06,collapsed (husk band),0.172628,0.20102,2.8647e-06,0,collapsed (husk band),0.0883704,0.136802,2.8647e-06,0
+V419,variant,rfp variant 006 (seed 528 sweep),rfp,False,0,2,0.398456,1.05552e-05,collapsed (husk band),0.0557281,0.227154,1.05552e-05,0,collapsed (husk band),0.0557281,0.188739,1.05552e-05,0
+V420,variant,rfp variant 007 (seed 528 sweep),rfp,False,0,2,0.398628,5.59716e-07,collapsed (husk band),0.0557281,0.17516,5.59716e-07,0,collapsed (husk band),0.0557281,0.0557281,5.59716e-07,0
+V421,variant,rfp variant 008 (seed 528 sweep),rfp,False,0,2,0.381624,1.99255e-06,collapsed (husk band),0.173979,0.200599,1.99255e-06,0,collapsed (husk band),0.104909,0.140676,1.99255e-06,0
+V422,variant,rfp variant 009 (seed 528 sweep),rfp,False,0,2,0.397669,3.69839e-07,collapsed (husk band),0.0710786,0.335124,3.69839e-07,0,collapsed (husk band),0.0557281,0.294939,3.69839e-07,0
+V423,variant,rfp variant 010 (seed 528 sweep),rfp,False,0,2,0.377086,6.77573e-05,collapsed (husk band),0.177498,0.296486,6.77573e-05,0,collapsed (husk band),0.111814,0.232555,6.77573e-05,0
+V424,variant,rfp variant 011 (seed 528 sweep),rfp,False,0,2,0.396224,9.84714e-06,collapsed (husk band),0.114813,0.298067,9.84714e-06,0,collapsed (husk band),0.0557281,0.267066,9.84714e-06,0
+V425,variant,rfp variant 012 (seed 528 sweep),rfp,False,0,2,0.384093,0.000142936,collapsed (husk band),0.173075,0.30515,0.000142936,0,collapsed (husk band),0.0916333,0.257425,0.000142936,0
+V426,variant,rfp variant 013 (seed 528 sweep),rfp,False,0,2,0.378157,1.98994e-05,collapsed (husk band),0.175099,0.23546,1.98994e-05,0,collapsed (husk band),0.106463,0.175223,1.98994e-05,0
+V427,variant,rfp variant 014 (seed 528 sweep),rfp,False,0,2,0.381657,3.85693e-06,collapsed (husk band),0.174132,0.214448,3.85693e-06,0,collapsed (husk band),0.103993,0.154008,3.85693e-06,0
+V428,variant,rfp variant 015 (seed 528 sweep),rfp,False,0,2,0.38136,1.05846e-05,collapsed (husk band),0.175973,0.254317,1.05846e-05,0,collapsed (husk band),0.104425,0.184693,1.05846e-05,0

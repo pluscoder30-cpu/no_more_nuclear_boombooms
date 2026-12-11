@@ -1,0 +1,44 @@
+{
+  "total": 118,
+  "pass": 118,
+  "fail": 0,
+  "steps_verified_ch5": 253440,
+  "per_battery": {
+    "CH1": {
+      "title": "SPECTRAL \u2014 Eq 001 streaming carrier",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "CH2": {
+      "title": "SPECTRAL \u2014 carrier magnitude",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "CH3": {
+      "title": "SPECTRAL \u2014 mode phase frequencies + golden walk",
+      "tests": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "CH4": {
+      "title": "SPECTRAL \u2014 composite delivered field",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0
+    },
+    "CH5": {
+      "title": "CONTINUITY \u2014 engine + daemon",
+      "tests": 64,
+      "pass": 64,
+      "fail": 0
+    },
+    "CH6": {
+      "title": "LADDER \u2014 drive-to-delivered mapping",
+      "tests": 29,
+      "pass": 29,
+      "fail": 0
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "cases": 500,
+  "named": 72,
+  "variants": 428,
+  "drive4": {
+    "quenched": 92,
+    "collapsed (husk band)": 401,
+    "sustained": 7
+  },
+  "drive8": {
+    "collapsed (husk band)": 487,
+    "quenched": 13
+  },
+  "drive4_by_class": {
+    "tokamak": {
+      "quenched": 36,
+      "collapsed (husk band)": 189
+    },
+    "stellarator": {
+      "collapsed (husk band)": 52
+    },
+    "icf": {
+      "quenched": 47,
+      "collapsed (husk band)": 11,
+      "sustained": 4
+    },
+    "frc": {
+      "collapsed (husk band)": 32
+    },
+    "mirror": {
+      "collapsed (husk band)": 31
+    },
+    "zpinch": {
+      "quenched": 9,
+      "collapsed (husk band)": 13,
+      "sustained": 3
+    },
+    "spheromak": {
+      "collapsed (husk band)": 18
+    },
+    "dipole": {
+      "collapsed (husk band)": 16
+    },
+    "mtf": {
+      "collapsed (husk band)": 21
+    },
+    "rfp": {
+      "collapsed (husk band)": 18
+    }
+  },
+  "drive8_by_class": {
+    "tokamak": {
+      "collapsed (husk band)": 225
+    },
+    "stellarator": {
+      "collapsed (husk band)": 52
+    },
+    "icf": {
+      "collapsed (husk band)": 55,
+      "quenched": 7
+    },
+    "frc": {
+      "collapsed (husk band)": 32
+    },
+    "mirror": {
+      "collapsed (husk band)": 31
+    },
+    "zpinch": {
+      "collapsed (husk band)": 19,
+      "quenched": 6
+    },
+    "spheromak": {
+      "collapsed (husk band)": 18
+    },
+    "dipole": {
+      "collapsed (husk band)": 16
+    },
+    "mtf": {
+      "collapsed (husk band)": 21
+    },
+    "rfp": {
+      "collapsed (husk band)": 18
+    }
+  },
+  "not_quenched_drive8": [],
+  "not_quenched_drive4": [
+    {
+      "case_id": "N048",
+      "name": "HiPER (design)",
+      "device_class": "icf"
+    },
+    {
+      "case_id": "V252",
+      "name": "icf variant 017 (seed 528 sweep)",
+      "device_class": "icf"
+    },
+    {
+      "case_id": "V260",
+      "name": "icf variant 025 (seed 528 sweep)",
+      "device_class": "icf"
+    },
+    {
+      "case_id": "V268",
+      "name": "icf variant 033 (seed 528 sweep)",
+      "device_class": "icf"
+    },
+    {
+      "case_id": "V357",
+      "name": "zpinch variant 013 (seed 528 sweep)",
+      "device_class": "zpinch"
+    },
+    {
+      "case_id": "V359",
+      "name": "zpinch variant 015 (seed 528 sweep)",
+      "device_class": "zpinch"
+    },
+    {
+      "case_id": "V364",
+      "name": "zpinch variant 020 (seed 528 sweep)",
+      "device_class": "zpinch"
+    }
+  ],
+  "elapsed_s": 187.00386595726013
+}

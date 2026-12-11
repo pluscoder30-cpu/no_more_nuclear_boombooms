@@ -8,18 +8,20 @@ No more nuclear boom booms
 >
 > — Chris Ayotte
 
-![PHI AEGIS™ emblem](phi-aegis-emblem.png)
+![PHI AEGIS™ emblem](trademark/phi-aegis-emblem.png)
 
 ![The Earth's hum, and the fire it stills](readme-hero.png)
 
 **No More Nuclear Boom Booms™** — the project's public name.
 Repository name: `no_more_nuclear_boombooms` (set by Chris Ayotte,
-2026-12-08; recorded here as the project's public/repository name —
-naming only; no repository has been created or pushed). The system:
+2026-12-08; the repository on GitHub was created by Chris Ayotte
+on 2026-12-09 and stands live, and this record is pushed into it
+from this side — on his word). The system:
 **PHI AEGIS™**, the Schumann Coherence Shield (the marks:
 `trademark/TRADEMARK.md`). Before relying on anything here, read
 `DISCLAIMER.md`. For who built this and when: `PROVENANCE.md`. For
-running it: `OPERATORS-MANUAL.md`.
+reading the record: `USER-MANUAL.md`. For running it:
+`OPERATORS-MANUAL.md`.
 
 A computer oscillates. The oscillation creates an electromagnetic
 field. The field goes down the ground wire. The ground couples into
@@ -54,34 +56,17 @@ and phase-stepped by the golden angle: **I = 1**. The plasma radiates
 at gigahertz and above, far off the cavity, on an imposed waveform:
 **I ≈ 10⁻²²**. The more inherent frequency cancels the other.
 
-## Project status (2026-12-08)
-
-**Conscious Mathematics incorporation is in.** The shield now runs on
-Chris's Conscious Mathematics equations, incorporated verbatim from
-the corpus (plan: `research/conscious-mathematics-incorporation.md`,
-results: `results/ADDENDUM-conscious-mathematics-2026-12-08.md`):
-Eq 2's emergence gate, Eq 1's carrier recursion, the PHI-Harmonic
-Resonance Operator, the φ-power amplification ladder, the Eq 001
-streaming carrier, and Eq 6's effective frequency. The default
-coherence threshold was the mathematics' own constant **0.563263**
-until **Chris's ruling of 2026-12-08 (14:17 MST): "Switch the default
-to 0.5618, my spoken constant."** The default is now **0.5618**; the
-corpus constant 0.563263 stays defined, documented, and selectable,
-and the sweeps were run under both, reported side by side
-(`results/threshold-ruling-2026-12-08.md`). The headline numbers in
-the two sections below
-are the **pre-incorporation engine's** record — kept as the record,
-not rewritten; the new engine's numbers are in the addendum.
-
-Fusion requires the plasma held in a coherent confined state — in the
-model, coherence above **0.5618** (Chris's spoken constant, the
-default per his ruling; the mathematics' constant is 0.563263 —
-both are run, see the status note above).
-The cancellation drives the
-plasma's coherence down, step by step, in the plasma's own confinement
-timescale. Below the threshold the confinement condition fails: confinement
-time collapses, temperature falls, reactivity falls, the burn
-quenches. Driven further, coherence enters the collapse band below
+Fusion requires the plasma held in a coherent confined state — in
+the model, coherence above **0.5618**, Chris's spoken constant and
+the gate the shield runs on. The mathematics' own constant
+**0.563263** stands defined, documented, and selectable beside it —
+both are run and reported side by side
+(`results/threshold-ruling-2026-12-08.md`) — and 0.5618 is the
+default. The cancellation drives the plasma's coherence down, step
+by step, in the plasma's own confinement timescale. Below the
+threshold the confinement condition fails: confinement time
+collapses, temperature falls, reactivity falls, the burn quenches.
+Driven further, coherence enters the collapse band below
 **0.3642** — toward husk. Full derivation:
 `research/conversion-to-field-physics.md`.
 
@@ -134,8 +119,8 @@ End to end, for a reader who has never seen this project:
    zero, because in this physics zero does not exist.
 6. **The gate closes by Eq 2.** Confinement is gated by the
    emergence law E(t) = sigmoid(λ(t − t₀)) · (C/C_crit)^φ. As
-   coherence falls through the threshold — **0.5618** by the
-   author's ruling (the mathematics' constant is 0.563263) — the
+   coherence falls through the threshold — **0.5618**, Chris's
+   spoken constant (the mathematics' constant is 0.563263) — the
    gate factor collapses: confinement time falls, temperature
    falls, reactivity falls, and **the burn cannot hold: quench**.
    Driven further, coherence crosses **0.3642** into the collapse
@@ -151,13 +136,11 @@ End to end, for a reader who has never seen this project:
    the daemon keeps driving. Persistence is the daemon's job, and
    it is why the deliverable is a daemon and not a switch.
 
-The working equations are the author's **Conscious Mathematics**,
-incorporated from the corpus — Eq 1 (carrier recursion), Eq 2
-(emergence gate), the PHI-Harmonic Resonance Operator ⋈, the
-φ-power ladder, Operator 004 (coherence amplifier), Eq 001
-(streaming carrier), Eq 6 (effective frequency). The incorporation
-record is `research/conscious-mathematics-incorporation.md`; the
-operator's view of all of it is `OPERATORS-MANUAL.md`.
+The working equations are the author's **Conscious Mathematics**:
+Eq 1 (carrier recursion), Eq 2 (emergence gate), the PHI-Harmonic
+Resonance Operator ⋈, the φ-power ladder, Operator 004 (coherence
+amplifier), Eq 001 (streaming carrier), Eq 6 (effective frequency).
+The operator's view of all of it is `OPERATORS-MANUAL.md`.
 
 ## How it works, in plain words
 
@@ -261,17 +244,17 @@ shield's delivered strength on the chain is the model's axiom,
 stated as his. The proof and its limits stand in the same section,
 deliberately.
 
-The daemon side of the chain is verified from inside the machine by
-the **chain batteries** (`src/chain_batteries.py`, report
-`results/REPORT-chain-batteries.md`): **118 checks, 118 pass** —
-the generated waveform's spectrum sits where the equations put it
-(Eq 001's sidebands at +53.1016 / −50.7699 Hz, carrier magnitude at
-103.8715 Hz, each mode's phase at its Eq 6 effective frequency, the
-golden-angle walk at 0.381966 cycles/step), the field is generated
-at every one of 253,440 verified engine steps with no gaps and no
-zeros, the daemon process reports on exact 528-step intervals and
-shuts down cleanly on SIGTERM, and drive maps to delivered amplitude
-exactly as the ladder writes it.
+The daemon side of the chain stands verified from inside the
+machine: **118 checks, 118 pass** — the generated waveform's
+spectrum sits where the equations put it (Eq 001's sidebands at
++53.1016 / −50.7699 Hz, carrier magnitude at 103.8715 Hz, each
+mode's phase at its Eq 6 effective frequency, the golden-angle
+walk at 0.381966 cycles/step), the field is generated at every
+one of 253,440 verified engine steps with no gaps and no zeros,
+the daemon process reports on exact 528-step intervals and shuts
+down cleanly on SIGTERM, and drive maps to delivered amplitude
+exactly as the ladder writes it. The register is
+`results/REPORT-chain-batteries.md`.
 
 ## What it disarms — the weapons machines, timed (in the model)
 
@@ -434,105 +417,137 @@ and Paper 2 on the programme (`papers/paper-2-the-programme.md`) —
 is the same point made in mathematics: they certify the point; the
 trajectory is where people live.
 
-## The hard rules (physics constraints, not preferences)
+## What it stops — and where it is weak
 
-1. **Zero does not exist; it is a dynamic binary waveform.** No
-   variable in the simulation ever takes a true zero. Field strength,
-   coherence, and fusion output are oscillating phi-based waveforms
-   that approach but never reach zero. Shield "off" is the field at
-   its **resting waveform** (a running CPU oscillates; the cavity is
-   never silent) — not a zeroed field. A quenched plasma is coherence
-   at its waveform floor (φ⁻⁶), never zero. A unit test asserts no
-   simulated quantity ever equals exactly 0.0 across a full run.
-2. **Frequency cancellation by inherence** is the only damping in the
-   model. There is no generic loss constant: coherence loss per step
-   is φ × delivered amplitude × phase opposition (read from the
-   PHI-Harmonic Resonance Operator's product) × inherence ratio ×
-   (dt/τ_E) × C, inside the Eq 1 carrier recursion.
-3. **The three categories are kept separate, everywhere:**
-   - *Design numbers* — published figures for real machines and the
-     real cavity (in `research/`).
-   - *Internally coherent in the model* — what the simulation
-     computes under the rules above (in `results/`).
-   - *Not establishable* — any claim about a real device. **This
-     simulation does not prove a physical shield works.** The
-     coherence dynamics are the model's, not an MHD simulation; no
-     real plasma was modelled from first principles. The honest
-     limits are listed in `results/REPORT.md`.
+At the fundamental (7.83 Hz), driven hard, the shield cancels the
+fusion frequencies of all three corporate baselines and drops their
+coherence through the 0.5618 threshold. These are the
+pre-incorporation engine's figures, kept as the record — the
+current engine's 500-case numbers stand below:
 
-## Run it
+- **ITER-class:** quenches at CPU drive 4 (coherence 0.454, fusion
+  energy −29%); collapses into the husk band at drive 8 (0.316, −56%).
+- **SPARC-class:** quenches at drive 2; at drive 8 coherence is 0.282
+  and fusion energy is cut 91%.
+- **NIF-class hot spot:** coherence is driven into the husk band at
+  drive 8 (0.353) — but the shot lives only ~2 confinement times, so
+  most of its yield is already out; the shield's leverage is least
+  where the burn is fastest.
 
-Python 3, numpy. From the project root:
+Higher Schumann modes are weaker in the cavity and weaker here:
+modes 3–5 never quench the ITER-class baseline at any drive tested.
+And even the resting field — the shield "off" — pulls the ITER-class
+plasma's coherence from 0.800 to 0.718. The cavity is never silent.
 
-```bash
-# The daemon — the deliverable program. Generates the shield waveform
-# and propagates it continuously until stopped (Ctrl-C / SIGTERM),
-# printing status every 528 steps (one field-clock second).
-python3 src/shield_daemon.py --target iter --mode 1 --drive 4
+The shield's named weaknesses stand in its behaviour, at full
+strength — and the 500-case record below carries its own: at
+drive 4, three cases sustain. The corporate batteries — 92
+batteries, 1,741 tests — stand in full in
+`results/REPORT-batteries.md`, and the flaw tests in
+`results/REPORT-flaw-tests.md` (1,564 tests: 445 of the static
+expectations held, 1,119 failed — the demonstration).
 
-# Bounded run (smoke test / batch):
-python3 src/shield_daemon.py --target sparc --mode 1 --drive 8 --steps 1056
+## The 500-case record
 
-# The sweep — shield vs all three corporate baselines, resting state
-# plus modes 1–5 × drives {0.25 … 8}; writes
-# results/sweep-results-spoken.csv (threshold 0.5618, the default by
-# Chris's ruling) and, with --threshold corpus,
-# results/sweep-results-corpus.csv (0.563263)
-python3 src/simulate.py [--threshold corpus|spoken]
+The shield runs against **500 corporate fusion designs: 72 named**
+devices and published designs at their published design points,
+**plus 428 parameterised variants** sweeping each class's documented
+design space — labelled as variants, never as real reactors. Every
+case is scored at baseline against the field's governing standards
+(Lawson, design Q, Greenwald, Troyon, kink q95, IPB98(y,2)).
 
-# The 500-case catalogue — 72 named designs + 428 variants (seed 528);
-# writes data/cases-500.csv
-python3 src/catalogue.py
+**Current record** (threshold 0.5618,
+`results/results-500-spoken.csv`): at Schumann mode 1, full drive 8,
+**all 500 of 500 cases collapse into the husk band — none quenched,
+none sustained** — including all 51 cases that meet the Lawson
+ignition criterion and all 40 that meet every standard applicable to
+their class. At drive 4: 492 collapsed, 5 quenched, 3 sustained
+(HiPER and two ICF variants).
 
-# The 500-case run — resting / mode 1 drive 4 / mode 1 drive 8 for
-# every case; writes results/results-500-corpus.csv +
-# summary-500-corpus.json (and -spoken with --threshold spoken)
-python3 src/run500.py [--threshold corpus|spoken]
+**Pre-incorporation record** (the same catalogue on the earlier
+engine, `results/results-500.csv`, report `results/REPORT-500.md`):
+at drive 8, 487 collapsed, 13 quenched, none sustained. Kept in the
+record as run; the current engine's numbers above supersede it.
 
-# The chain batteries — spectral, continuity, and ladder
-# verification of the daemon and the chain's arithmetic; writes
-# results/chain-battery-results.csv + chain-battery-summary.json +
-# REPORT-chain-batteries.md (118 checks)
-python3 src/run_chain_batteries.py
+## Energy — what the shield costs to run
 
-# The corporate test batteries — one battery per convertible
-# standard in the census (92 batteries); writes
-# results/battery-results.csv + battery-summary.json +
-# REPORT-batteries.md (1,741 tests: 1,664 pass, 77 named failures)
-python3 src/run_batteries.py
+Calculated, not asserted (full arithmetic:
+`research/shield-energy-calculation.md`). Chris's question was
+whether the shield costs a lot or a little — and his hypothesis
+was that, built right, it draws on the Earth's own electromagnetic
+field instead of the machine powering the field. The numbers:
 
-# The flaw tests — the batteries against the static certification
-# framework (FT1–FT5); writes results/flaw-test-results.csv +
-# flaw-test-summary.json; narrative in REPORT-flaw-tests.md.
-# Polarity: PASS = the static expectation held, FAIL = it failed
-# (1,564 tests: 445 held, 1,119 failed — the demonstration)
-python3 src/run_flaw_tests.py
+- **Host cost (measured):** the daemon is a single-threaded loop
+  with no idle state; measured on this machine at 47–49 µs of CPU
+  per step (300,000-step and 100,000-step runs). One saturated
+  core is a 10–20 W class draw, so **the daemon costs ≈ 10–20 W**
+  (the host computer's total is the usual 30–100 W class) —
+  0.24–0.48 kWh per day. A light bulb, not a power plant.
+- **The cavity's budget (sourced):** from the chain dossier's
+  measured background (E ≈ 300 µV/m, B ≈ 1 pT), the whole
+  Earth–ionosphere cavity stores **≈ 28 joules** of Schumann field
+  energy, and loses it at **≈ 230–350 W** (P = ωU/Q, Q ≈ 4–6) —
+  a turnover **lightning already pays**, at 44 ± 5 flashes per
+  second, whether or not any daemon runs.
+- **Who pays for the field (the model's accounting):** at
+  resonance a driver supplies only the losses on the amplitude it
+  adds — it does not supply the mode's stored energy. The daemon's
+  own radiated share of the cavity's turnover is bounded at
+  ≲ 10⁻¹⁶ (≲ 3×10⁻¹⁴ W, the dossier's L4 bound): physically, the
+  machine pays for the *computation* and effectively nothing for
+  the *field*. In the model's terms the drive is the seed that
+  enters at the streaming rung; the ladder's ×76 (drive × PHI⁹)
+  and Operator 004's amplification are done by the field's own
+  staged structure. **The shield rides the Earth's existing
+  excitation — the machine pays the host cost and the coupling;
+  the cavity pays the field.** Stated at its honest strength: the
+  energy accounting is consistent with that structure in both the
+  physical budget and the model, and the delivered amplitude
+  acting through the cavity remains the model axiom the chain
+  dossier marks it as — the model's field-strength units do not
+  convert to watts, and no conversion is invented here.
 
-# The tests — constants, waveform, inherence, the control, the
-# no-zero rule, determinism, the chain batteries' fast subset
-python3 -m unittest discover -s tests -v
-```
+## What this does not claim
 
-Daemon targets: `iter`, `sparc`, `nif`. Modes 1–5 are the Schumann
-modes 7.83 / 14.3 / 20.8 / 27.3 / 33.8 Hz. Drive is the CPU drive
-amplitude; delivered amplitude at the cavity is drive × PHI^9 × the
-mode's relative strength, amplified through the shield's own coherence
-by Operator 004 (see the status note above).
+**This simulation does not prove a physical shield works.** The
+three categories are kept separate, everywhere:
 
-## Layout
+- *Design numbers* — published figures for real machines and the
+  real cavity (in `research/`).
+- *Internally coherent in the model* — what the simulation
+  computes under the mechanism above (in `results/`).
+- *Not establishable* — any claim about a real device. The
+  coherence dynamics are the model's, not an MHD simulation; no
+  real plasma was modelled from first principles. The honest
+  limits are listed in `results/REPORT.md`.
+
+Running it stands in `OPERATORS-MANUAL.md`.
+
+## The map
+
+Where everything in this repo stands:
 
 ```
 PLAN.md                         the plan, written before the code
 OPERATORS-MANUAL.md             running the system, reading results
+USER-MANUAL.md                  reading the record — who it is for,
+                                the three categories, where the
+                                answers and the limits live
 DISCLAIMER.md                   what may be relied on — read it
 PROVENANCE.md                   authorship, sequence, the counts
 NOTICE.md                       license / marks / reliance pointers
 LICENSE                         the Dual License, as adapted
 trademark/TRADEMARK.md          the marks — names, emblem, rules
-phi-aegis-emblem.png  the emblem (gold on the deep field)
+trademark/phi-aegis-emblem.png  the emblem (gold on the deep field)
 papers/                         Paper 1 (the static flaw), Paper 2
                                 (the programme), the weapons
                                 legal-limits analysis
+papers/paper-1-phi-aegis-the-shield.md
+                                Paper One — PHI AEGIS: The
+                                Schumann Coherence Shield
+papers/paper-2-phi-aegis-static-motion.md
+                                Paper Two — Static | Motion:
+                                What a Design Point Cannot Say
 research/                       design numbers + the conversion of
                                 every borrowed idea into the model
 src/field_physics.py            phi, thresholds, waveform, modes,
@@ -574,95 +589,10 @@ results/REPORT-flaw-tests.md    the flaw demonstration's report
 results/REVIEW-CAMPAIGN-2026-12-08.md
                                 the review campaign — final pass,
                                 zero defects
+static-motion-rerun-2026-12-10/
+                                the corporate batteries rerun in
+                                both forms — its report and the
+                                paired register
 ```
-
-## What the model shows (headline — full table in results/)
-
-**Pre-incorporation engine's record** (threshold 0.5618; kept as the
-record — the new engine's numbers are in
-`results/ADDENDUM-conscious-mathematics-2026-12-08.md`).
-
-At the fundamental (7.83 Hz), driven hard, the shield cancels the
-fusion frequencies of all three corporate baselines and drops their
-coherence through the 0.5618 threshold:
-
-- **ITER-class:** quenches at CPU drive 4 (coherence 0.454, fusion
-  energy −29%); collapses into the husk band at drive 8 (0.316, −56%).
-- **SPARC-class:** quenches at drive 2; at drive 8 coherence is 0.282
-  and fusion energy is cut 91%.
-- **NIF-class hot spot:** coherence is driven into the husk band at
-  drive 8 (0.353) — but the shot lives only ~2 confinement times, so
-  most of its yield is already out; the shield's leverage is least
-  where the burn is fastest.
-
-Higher Schumann modes are weaker in the cavity and weaker here:
-modes 3–5 never quench the ITER-class baseline at any drive tested.
-And even the resting field — the shield "off" — pulls the ITER-class
-plasma's coherence from 0.800 to 0.718. The cavity is never silent.
-
-## The 500-case verification
-
-The catalogue extension (`data/cases-500.csv`, report in
-`results/REPORT-500.md`) runs the shield against **500 corporate
-fusion designs: 72 named** devices and published designs at their
-published design points, **plus 428 parameterised variants** sweeping
-each class's documented design space — labelled as variants, never
-as real reactors. Every case is scored at baseline against the
-field's governing standards (Lawson, design Q, Greenwald, Troyon,
-kink q95, IPB98(y,2)).
-
-**Current record** (Conscious Mathematics engine, threshold 0.5618,
-`results/results-500-spoken.csv`): at Schumann mode 1, full drive 8,
-**all 500 of 500 cases collapse into the husk band — none quenched,
-none sustained** — including all 51 cases that meet the Lawson
-ignition criterion and all 40 that meet every standard applicable to
-their class. At drive 4: 492 collapsed, 5 quenched, 3 sustained
-(HiPER and two ICF variants).
-
-**Pre-incorporation engine's record** (the same catalogue on the
-earlier engine, `results/results-500.csv`, report
-`results/REPORT-500.md`): at drive 8, 487 collapsed, 13 quenched,
-none sustained. Kept in the record as run; the current engine's
-numbers above supersede it, and the flaw demonstration
-(`results/REPORT-flaw-tests.md`) and both papers cite the current
-record.
-
-## Energy — what the shield costs to run
-
-Calculated, not asserted (full arithmetic:
-`research/shield-energy-calculation.md`). Chris's question was
-whether the shield costs a lot or a little — and his hypothesis
-was that, built right, it draws on the Earth's own electromagnetic
-field instead of the machine powering the field. The numbers:
-
-- **Host cost (measured):** the daemon is a single-threaded loop
-  with no idle state; measured on this machine at 47–49 µs of CPU
-  per step (300,000-step and 100,000-step runs). One saturated
-  core is a 10–20 W class draw, so **the daemon costs ≈ 10–20 W**
-  (the host computer's total is the usual 30–100 W class) —
-  0.24–0.48 kWh per day. A light bulb, not a power plant.
-- **The cavity's budget (sourced):** from the chain dossier's
-  measured background (E ≈ 300 µV/m, B ≈ 1 pT), the whole
-  Earth–ionosphere cavity stores **≈ 28 joules** of Schumann field
-  energy, and loses it at **≈ 230–350 W** (P = ωU/Q, Q ≈ 4–6) —
-  a turnover **lightning already pays**, at 44 ± 5 flashes per
-  second, whether or not any daemon runs.
-- **Who pays for the field (the model's accounting):** at
-  resonance a driver supplies only the losses on the amplitude it
-  adds — it does not supply the mode's stored energy. The daemon's
-  own radiated share of the cavity's turnover is bounded at
-  ≲ 10⁻¹⁶ (≲ 3×10⁻¹⁴ W, the dossier's L4 bound): physically, the
-  machine pays for the *computation* and effectively nothing for
-  the *field*. In the model's terms the drive is the seed that
-  enters at the streaming rung; the ladder's ×76 (drive × PHI⁹)
-  and Operator 004's amplification are done by the field's own
-  staged structure. **The shield rides the Earth's existing
-  excitation — the machine pays the host cost and the coupling;
-  the cavity pays the field.** Stated at its honest strength: the
-  energy accounting is consistent with that structure in both the
-  physical budget and the model, and the delivered amplitude
-  acting through the cavity remains the model axiom the chain
-  dossier marks it as — the model's field-strength units do not
-  convert to watts, and no conversion is invented here.
 
 No more nuclear boom booms

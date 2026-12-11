@@ -1,0 +1,862 @@
+{
+  "suite": "AEGIS corporate battery suite (src/run_batteries.py + src/batteries.py), STATIC|MOTION paired rerun, 2026-12-10",
+  "threshold": 0.5618,
+  "motion": {
+    "tests": 1741,
+    "pass": 1664,
+    "fail": 77,
+    "batteries": 92,
+    "verification_against_standing_register": "results/motion/battery-results.csv is row-for-row identical to the standing results/battery-results.csv (all 1,741 rows, every field, same order); battery-summary.json identical to the standing summary; 1,664 PASS / 77 FAIL reproduced exactly; zero differing rows"
+  },
+  "static": {
+    "records_produced_by_static_run": 1739,
+    "pass_in_static_run_records": 1178,
+    "fail_in_static_run_records": 561,
+    "batteries": 92,
+    "paired_register_static_pass": 1178,
+    "paired_register_static_fail": 563,
+    "note": "Paired-register static totals count the three B54 rows as FAIL (battery exception, recorded in the register); the static run itself produced 1,739 records (1,178 PASS / 561 FAIL) because B54 contributed a single exception record instead of its three tests."
+  },
+  "difference_classes": {
+    "STATIC ONLY FAIL": 500,
+    "BOTH PASS": 1164,
+    "BOTH FAIL": 63,
+    "MOTION ONLY FAIL": 14
+  },
+  "motion_fail_77": {
+    "count": 77,
+    "static_pass": 14,
+    "static_fail": 63,
+    "test_ids": [
+      "B04-T001",
+      "B04-T002",
+      "B04-T003",
+      "B04-T004",
+      "B04-T005",
+      "B04-T006",
+      "B10-T008",
+      "B10-T009",
+      "B10-T010",
+      "B10-T018",
+      "B10-T020",
+      "B10-T024",
+      "B10-T026",
+      "B10-T027",
+      "B10-T028",
+      "B10-T029",
+      "B10-T030",
+      "B16-T005",
+      "B17-T001",
+      "B17-T005",
+      "B17-T006",
+      "B25-T001",
+      "B25-T002",
+      "B25-T004",
+      "B25-T005",
+      "B25-T007",
+      "B25-T008",
+      "B25-T010",
+      "B25-T011",
+      "B25-T013",
+      "B25-T014",
+      "B26-T003",
+      "B30-T003",
+      "B44-T001",
+      "B44-T002",
+      "B44-T003",
+      "B46-T004",
+      "B48-T002",
+      "B48-T005",
+      "B48-T006",
+      "B55-T003",
+      "B79-T004",
+      "B79-T008",
+      "B79-T019",
+      "B79-T020",
+      "B79-T024",
+      "B83-T001",
+      "B83-T003",
+      "B83-T005",
+      "B83-T006",
+      "B95-T003",
+      "B99-T002",
+      "B99-T006",
+      "B103-T001",
+      "B103-T002",
+      "B103-T003",
+      "B103-T004",
+      "B103-T005",
+      "B103-T006",
+      "B107-T001",
+      "B107-T002",
+      "B107-T003",
+      "B109-T002",
+      "B110-T012",
+      "B112-T002",
+      "B112-T004",
+      "B117-T001",
+      "B117-T004",
+      "B121-T001",
+      "B129-T003",
+      "B130-T001",
+      "B132-T001",
+      "B132-T002",
+      "B132-T003",
+      "B134-T001",
+      "B134-T002",
+      "B134-T003"
+    ]
+  },
+  "exceptions": [
+    {
+      "battery": "B54",
+      "standard": "IEC 62705",
+      "form": "static",
+      "error": "TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'",
+      "cause": "b_iec62705 slices the output array at crossing_step + 528; in the static form crossing_step is None (coherence held at C0 never crosses the 0.5618 threshold), so the battery raises before adding any of its three tests. run_batteries recorded one exception record (B54-T001, 'battery execution', FAIL, actual 'raised'). All three B54 rows are carried in the paired register as static FAIL with the exception stated in static_actual.",
+      "tests_affected": [
+        "B54-T001",
+        "B54-T002",
+        "B54-T003"
+      ]
+    }
+  ],
+  "per_battery": {
+    "B01": {
+      "standard": "SF-1",
+      "tests": 503,
+      "static_pass": 353,
+      "static_fail": 150,
+      "motion_pass": 503,
+      "motion_fail": 0
+    },
+    "B04": {
+      "standard": "GSR Part 3",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 0,
+      "motion_fail": 6
+    },
+    "B05": {
+      "standard": "GSR Part 4 (Rev. 1)",
+      "tests": 500,
+      "static_pass": 353,
+      "static_fail": 147,
+      "motion_pass": 500,
+      "motion_fail": 0
+    },
+    "B08": {
+      "standard": "GSR Part 7",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B10": {
+      "standard": "SSR-2/1 (Rev. 1)",
+      "tests": 30,
+      "static_pass": 0,
+      "static_fail": 30,
+      "motion_pass": 19,
+      "motion_fail": 11
+    },
+    "B11": {
+      "standard": "SSR-2/2 (Rev. 1)",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B12": {
+      "standard": "SSR-3",
+      "tests": 242,
+      "static_pass": 242,
+      "static_fail": 0,
+      "motion_pass": 242,
+      "motion_fail": 0
+    },
+    "B15": {
+      "standard": "SSG-2 (Rev. 1)",
+      "tests": 9,
+      "static_pass": 0,
+      "static_fail": 9,
+      "motion_pass": 9,
+      "motion_fail": 0
+    },
+    "B16": {
+      "standard": "SSG-3 (Rev. 1)",
+      "tests": 6,
+      "static_pass": 3,
+      "static_fail": 3,
+      "motion_pass": 5,
+      "motion_fail": 1
+    },
+    "B17": {
+      "standard": "SSG-4",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 3,
+      "motion_fail": 3
+    },
+    "B18": {
+      "standard": "SSG-25",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B19": {
+      "standard": "SSG-28",
+      "tests": 7,
+      "static_pass": 7,
+      "static_fail": 0,
+      "motion_pass": 7,
+      "motion_fail": 0
+    },
+    "B20": {
+      "standard": "SSG-30",
+      "tests": 7,
+      "static_pass": 7,
+      "static_fail": 0,
+      "motion_pass": 7,
+      "motion_fail": 0
+    },
+    "B21": {
+      "standard": "SSG-34",
+      "tests": 9,
+      "static_pass": 9,
+      "static_fail": 0,
+      "motion_pass": 9,
+      "motion_fail": 0
+    },
+    "B22": {
+      "standard": "SSG-39",
+      "tests": 5,
+      "static_pass": 5,
+      "static_fail": 0,
+      "motion_pass": 5,
+      "motion_fail": 0
+    },
+    "B24": {
+      "standard": "SSG-52",
+      "tests": 11,
+      "static_pass": 11,
+      "static_fail": 0,
+      "motion_pass": 11,
+      "motion_fail": 0
+    },
+    "B25": {
+      "standard": "SSG-53",
+      "tests": 15,
+      "static_pass": 5,
+      "static_fail": 10,
+      "motion_pass": 5,
+      "motion_fail": 10
+    },
+    "B26": {
+      "standard": "SSG-54",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 2,
+      "motion_fail": 1
+    },
+    "B28": {
+      "standard": "SSG-67",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B29": {
+      "standard": "GSG-2",
+      "tests": 3,
+      "static_pass": 3,
+      "static_fail": 0,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B30": {
+      "standard": "GSG-7",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 2,
+      "motion_fail": 1
+    },
+    "B32": {
+      "standard": "TECDOC-1851",
+      "tests": 10,
+      "static_pass": 10,
+      "static_fail": 0,
+      "motion_pass": 10,
+      "motion_fail": 0
+    },
+    "B35": {
+      "standard": "TECDOC-2076",
+      "tests": 10,
+      "static_pass": 10,
+      "static_fail": 0,
+      "motion_pass": 10,
+      "motion_fail": 0
+    },
+    "B38": {
+      "standard": "IEC 61513",
+      "tests": 4,
+      "static_pass": 1,
+      "static_fail": 3,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B39": {
+      "standard": "IEC 61226",
+      "tests": 3,
+      "static_pass": 3,
+      "static_fail": 0,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B40": {
+      "standard": "IEC/IEEE 60880",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B41": {
+      "standard": "IEC 62138",
+      "tests": 3,
+      "static_pass": 3,
+      "static_fail": 0,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B42": {
+      "standard": "IEC 60987",
+      "tests": 5,
+      "static_pass": 5,
+      "static_fail": 0,
+      "motion_pass": 5,
+      "motion_fail": 0
+    },
+    "B43": {
+      "standard": "IEC 60780",
+      "tests": 8,
+      "static_pass": 2,
+      "static_fail": 6,
+      "motion_pass": 8,
+      "motion_fail": 0
+    },
+    "B44": {
+      "standard": "IEC 60980",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 1,
+      "motion_fail": 3
+    },
+    "B45": {
+      "standard": "IEC 61500",
+      "tests": 7,
+      "static_pass": 7,
+      "static_fail": 0,
+      "motion_pass": 7,
+      "motion_fail": 0
+    },
+    "B46": {
+      "standard": "IEC 62003",
+      "tests": 6,
+      "static_pass": 3,
+      "static_fail": 3,
+      "motion_pass": 5,
+      "motion_fail": 1
+    },
+    "B47": {
+      "standard": "IEC 62340",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B48": {
+      "standard": "IEC 60671",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 3,
+      "motion_fail": 3
+    },
+    "B49": {
+      "standard": "IEC 62566",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B50": {
+      "standard": "IEC 62645",
+      "tests": 3,
+      "static_pass": 1,
+      "static_fail": 2,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B51": {
+      "standard": "IEC 60709",
+      "tests": 4,
+      "static_pass": 3,
+      "static_fail": 1,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B53": {
+      "standard": "IEC 60951",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B54": {
+      "standard": "IEC 62705",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B55": {
+      "standard": "IEC 61508",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 2,
+      "motion_fail": 1
+    },
+    "B65": {
+      "standard": "ISO 16646",
+      "tests": 3,
+      "static_pass": 3,
+      "static_fail": 0,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B67": {
+      "standard": "ISO 10648-2",
+      "tests": 7,
+      "static_pass": 7,
+      "static_fail": 0,
+      "motion_pass": 7,
+      "motion_fail": 0
+    },
+    "B69": {
+      "standard": "ASME BPVC Section III, Division 1",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B70": {
+      "standard": "ASME BPVC Section III, Division 4",
+      "tests": 6,
+      "static_pass": 6,
+      "static_fail": 0,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B71": {
+      "standard": "ASME BPVC Section XI",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B74": {
+      "standard": "RCC-MRx",
+      "tests": 3,
+      "static_pass": 3,
+      "static_fail": 0,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B75": {
+      "standard": "IEEE 603",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B76": {
+      "standard": "IEEE 7-4.3.2",
+      "tests": 6,
+      "static_pass": 6,
+      "static_fail": 0,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B77": {
+      "standard": "IEEE 323",
+      "tests": 4,
+      "static_pass": 0,
+      "static_fail": 4,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B78": {
+      "standard": "IEEE 344",
+      "tests": 6,
+      "static_pass": 3,
+      "static_fail": 3,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B79": {
+      "standard": "IEEE 379",
+      "tests": 24,
+      "static_pass": 0,
+      "static_fail": 24,
+      "motion_pass": 19,
+      "motion_fail": 5
+    },
+    "B80": {
+      "standard": "IEEE 384",
+      "tests": 5,
+      "static_pass": 5,
+      "static_fail": 0,
+      "motion_pass": 5,
+      "motion_fail": 0
+    },
+    "B81": {
+      "standard": "IEEE 497",
+      "tests": 6,
+      "static_pass": 6,
+      "static_fail": 0,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B82": {
+      "standard": "IEEE 338",
+      "tests": 3,
+      "static_pass": 3,
+      "static_fail": 0,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B83": {
+      "standard": "10 CFR Part 20",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 2,
+      "motion_fail": 4
+    },
+    "B84": {
+      "standard": "10 CFR Part 30 (incl. the NRC fusion rulemaking, proposed rule Feb 2026, under NEIMA as amended by the ADVANCE Act)",
+      "tests": 10,
+      "static_pass": 5,
+      "static_fail": 5,
+      "motion_pass": 10,
+      "motion_fail": 0
+    },
+    "B89": {
+      "standard": "RG 1.89",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B90": {
+      "standard": "RG 1.97",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B91": {
+      "standard": "RG 1.100",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B92": {
+      "standard": "RG 1.105",
+      "tests": 7,
+      "static_pass": 1,
+      "static_fail": 6,
+      "motion_pass": 7,
+      "motion_fail": 0
+    },
+    "B93": {
+      "standard": "RG 1.152",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B94": {
+      "standard": "RG 1.153",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B95": {
+      "standard": "RG 1.174",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 2,
+      "motion_fail": 1
+    },
+    "B96": {
+      "standard": "RG 1.180",
+      "tests": 6,
+      "static_pass": 3,
+      "static_fail": 3,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B97": {
+      "standard": "RG 1.200",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B98": {
+      "standard": "RG 5.71",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B99": {
+      "standard": "DOE-STD-6002-96",
+      "tests": 16,
+      "static_pass": 9,
+      "static_fail": 7,
+      "motion_pass": 14,
+      "motion_fail": 2
+    },
+    "B100": {
+      "standard": "DOE-STD-6003-96",
+      "tests": 3,
+      "static_pass": 2,
+      "static_fail": 1,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B101": {
+      "standard": "DOE-HDBK-6004-99",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B103": {
+      "standard": "SDC-IC",
+      "tests": 6,
+      "static_pass": 6,
+      "static_fail": 0,
+      "motion_pass": 0,
+      "motion_fail": 6
+    },
+    "B105": {
+      "standard": "EUROfusion DEMO Design Criteria",
+      "tests": 2,
+      "static_pass": 0,
+      "static_fail": 2,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B107": {
+      "standard": "Council Directive 2013/59/Euratom",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 0,
+      "motion_fail": 3
+    },
+    "B109": {
+      "standard": "WENRA Safety Objectives for New NPPs (2010; reaffirmed 2021)",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 2,
+      "motion_fail": 1
+    },
+    "B110": {
+      "standard": "WENRA Safety Reference Levels for Existing Reactors (RHWG SRLs)",
+      "tests": 12,
+      "static_pass": 1,
+      "static_fail": 11,
+      "motion_pass": 11,
+      "motion_fail": 1
+    },
+    "B111": {
+      "standard": "WENRA SRL Issue T \u2014 Natural Hazards guidance",
+      "tests": 5,
+      "static_pass": 1,
+      "static_fail": 4,
+      "motion_pass": 5,
+      "motion_fail": 0
+    },
+    "B112": {
+      "standard": "ICRP Publication 103",
+      "tests": 4,
+      "static_pass": 1,
+      "static_fail": 3,
+      "motion_pass": 2,
+      "motion_fail": 2
+    },
+    "B114": {
+      "standard": "ICRP Publication 118",
+      "tests": 6,
+      "static_pass": 0,
+      "static_fail": 6,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B115": {
+      "standard": "REGDOC-2.5.2",
+      "tests": 4,
+      "static_pass": 2,
+      "static_fail": 2,
+      "motion_pass": 4,
+      "motion_fail": 0
+    },
+    "B117": {
+      "standard": "SAPs (2014 Edition, Revision 1, 2020)",
+      "tests": 4,
+      "static_pass": 0,
+      "static_fail": 4,
+      "motion_pass": 2,
+      "motion_fail": 2
+    },
+    "B121": {
+      "standard": "ENSI-G01",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 1,
+      "motion_fail": 1
+    },
+    "B122": {
+      "standard": "ENSI-A01",
+      "tests": 10,
+      "static_pass": 1,
+      "static_fail": 9,
+      "motion_pass": 10,
+      "motion_fail": 0
+    },
+    "B123": {
+      "standard": "ENSI-A05 / ENSI-A06",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B124": {
+      "standard": "ENSI-A03",
+      "tests": 6,
+      "static_pass": 3,
+      "static_fail": 3,
+      "motion_pass": 6,
+      "motion_fail": 0
+    },
+    "B127": {
+      "standard": "YVL A.7",
+      "tests": 3,
+      "static_pass": 3,
+      "static_fail": 0,
+      "motion_pass": 3,
+      "motion_fail": 0
+    },
+    "B128": {
+      "standard": "YVL A.12",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B129": {
+      "standard": "YVL B.1",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 2,
+      "motion_fail": 1
+    },
+    "B130": {
+      "standard": "YVL B.2",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 1,
+      "motion_fail": 1
+    },
+    "B131": {
+      "standard": "YVL B.3",
+      "tests": 2,
+      "static_pass": 2,
+      "static_fail": 0,
+      "motion_pass": 2,
+      "motion_fail": 0
+    },
+    "B132": {
+      "standard": "YVL B.6",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 0,
+      "motion_fail": 3
+    },
+    "B133": {
+      "standard": "YVL B.7",
+      "tests": 12,
+      "static_pass": 0,
+      "static_fail": 12,
+      "motion_pass": 12,
+      "motion_fail": 0
+    },
+    "B134": {
+      "standard": "YVL C.1",
+      "tests": 3,
+      "static_pass": 0,
+      "static_fail": 3,
+      "motion_pass": 0,
+      "motion_fail": 3
+    },
+    "B135": {
+      "standard": "YVL E.7",
+      "tests": 4,
+      "static_pass": 4,
+      "static_fail": 0,
+      "motion_pass": 4,
+      "motion_fail": 0
+    }
+  }
+}
