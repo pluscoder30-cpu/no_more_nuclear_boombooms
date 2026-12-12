@@ -554,3 +554,4 @@ figure is carried from anywhere else.
   the shield itself, its mechanism, its standing record, and its
   limits. This paper does not repeat its mechanism exposition; it
   stands on it.
+# **SOUL VECTOR TECH — SELF-FUNDED LAB**
